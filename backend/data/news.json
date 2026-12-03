@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 18:24",
+  "updated": "2026-12-03 22:14",
   "count": 50,
   "items": [
     {
@@ -31,6 +31,20 @@
       "query": "Amazon sellers news"
     },
     {
+      "title": "Mercury foundation models from Inception Labs are now available in Amazon Bedrock Marketplace and Amazon SageMaker JumpStart | Amazon Web Services - Amazon Web Services",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOM2tOUkV0Qk5HRlhDUGRrejhndzc5UlYybVlKYXR2ZjhHeVg5WU9Fc05Rd0ItUWpGUG5DcjJocF9FNlBNMXhMWWhjTlJaWW5GU3JkbThZdEhCRWsxc2p4a2pHWE5KczJJa1llNXItS29zLU5mX3FGZjI1MHhnTER5VmxTXy1OYVpHOGl6U2VqZ3pIa3BJcGFXMEE3elRNLUxpUlF3N1N1NVZDaDN0eGppQ1lLLWlvZ1d3eUlKem1PN3N0Qm93SERZcFptSGtWbEFZX0RET01rY0VLT2VWQm4yRE1HdFM4SzNfWTZZTmtDRDR6bFU3ZlQ5Xzk0XzdlR081?oc=5",
+      "source": "Amazon Web Services",
+      "pubDate": "Wed, 27 Aug 2025 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "Amazon introduces AI-powered Interests feature for its e-commerce marketplace - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMFhIVWhrYW13dENibUE3Qk1SQnZ0N0VvWGMyZVJITXhVdHVhOEZuNFNMUWdSX2Zna2hWZmx5Z0lHU0oyRXBSaE0tYjd4YTNBNE52SnI1Z1BBWTJKQWY5QUM4T3pmUkhzNjdDT3dHNzRqeGQyUktPSUZXNlFndzJ6ak5LSzE1X2NVbXNZa1ZUdzFMUVYxWVA4blUyQ0JnUjEtSHpIbmdIWGZhZw?oc=5",
+      "source": "SiliconANGLE",
+      "pubDate": "Wed, 26 Mar 2025 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
       "title": "Amazon offers to change Marketplace rules to address CMA concerns - GOV.UK",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOERXRDBpUS1RR19RUnJjYWxHYlJrODhsYkVUOEF6eWhfS1Q4djhIUnN4REdyRGNhb0xSdTBfQkY4UFdCb3lrU0s5N2ZFc0xudktWeUFPV0wtY3hRR3hiZVlrZFNzTGF3UWdMVXVMMXF6Ymd6dHlHU2NHdjc5VUN3SXdGZmdHMlNBLTg2ZzVVSUhNLXVJQ2ZpVUtFR0xHZHJybXc?oc=5",
       "source": "GOV.UK",
@@ -38,11 +52,53 @@
       "query": "Amazon seller policy"
     },
     {
+      "title": "Amazon’s Banned China Sellers Turn to Walmart’s Marketplace - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXdzb2Q3VnVoaWprUzVhR0lXSENZRVVJbUpwVl9Vc0pKZTdDRGlNZDA2ZWxQTXQzLVJzNGtFSGN1WmF1N3BOc0U0bWJYS29GRW9NUGF4RUJuQnZzU0RSVnNLQWJsNkpNa0RPTDJIMndBdWkybzY2enB2eEhib19HVHdVOGVLblVFV2FJYkhpNU5yenlpUjVUNHI4ZUg0NkxkdUhjUXJwX1p1cmx5cU5TVEUybXRCcVNyQUpBNkJkeGk3Zw?oc=5",
+      "source": "Bloomberg.com",
+      "pubDate": "Wed, 26 Jan 2022 08:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "Amazon Fees Increases Pushed Books Sellers to eBay - Marketplace Pulse",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTWYtS3pRZlVxSnFraFpQWDhWOGN6T2RvUXl6UDNGOHhhaG02dmdLYmNoOWdBam1TU0VPRFE2R3duaEJFRVlZM2FFcm15QkZPVUYyWXZ5NHloT3Q0ZXNXaFVEVlN0Tk04ZGtOemQxcmxvdS1wN2dkQ3Vla1pkNmstVFd0T1BDRXlQWmJvRXlRVVdYdXphR2hj?oc=5",
+      "source": "Marketplace Pulse",
+      "pubDate": "Wed, 26 Apr 2017 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "13,547 Sellers on Amazon Handmade vs. 1,003,822 on Etsy - Marketplace Pulse",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbEZqRl9QV0lMa3lCMnlXMUF6MThvUkJrVGdna3hRLWFuR2FXZjktNm1DSWRIbjN5eHVOYWV3c3VKWmg0akRXVE01RUs1OUVuVGY4MmpfZlY0VHpMdEdUcVd5QzhQSVJiaDlFWUREWnJKeW4xU2xUWHViNzFuaUY4aFNVX1c4bDBVYU0yb1U2TW5wdTZsd2xFaGswX0U2b083OHQ0?oc=5",
+      "source": "Marketplace Pulse",
+      "pubDate": "Wed, 25 Oct 2017 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "Prime Video Leaders Pitch the Benefits of Amazon Channels Marketplace - Variety",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHU1TkNJenJLLWpoeENpNmNuX1l5N0RrX3NEYkgyVWYxbWR2em14UG1EeXV2cXJINjJwZUV6MnpDbVk3WHJ6d1I3TzBHb2tqZmVJc1FmZmgtUTNKT0JTZUFFaFRyWkNvcEF4MjdwbTNDUkEzOUxKTS02M01YVE1jSWVkVzFhUk1HOFpHd2tYRU9jRDVJSzhWUTcxcWJCSGVfT2o4Rw?oc=5",
+      "source": "Variety",
+      "pubDate": "Wed, 25 Jun 2025 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "Amazon - statistics & facts - Statista",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PRHRLcnpmUzBlckpCMzdyWUlMTFdHdlIzRWVSX3FycHZZX203a095ODRXVjctOVdUZ3VfUGdQMm4ySkVENHJnRHJoM3JJU1ExY002Z3dR?oc=5",
+      "source": "Statista",
+      "pubDate": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
       "title": "Amazon seller reveals rare glimpse of shadow bribery market - The Mercury News",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0U1X083eFBoU1Q5NmNxZm1vbm5EbnJmTFdxUHhBbFpoUW1WRlVWVzZPX21BMTl5Tk1sU1lBQXhoQnNpNC05dnpoTzNWc2ZDRmJ6ZkVqb1hqdTVEY3VoSks4dG9XVjJESFFTeXB0VE8yd2ZlOFNWb09SYmVnaVdlQmhwR0gxbE1oT2FxbnltdDF1NzdmNFlzZjdlamQ3U2t6?oc=5",
       "source": "The Mercury News",
       "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
       "query": "Amazon sellers news"
+    },
+    {
+      "title": "AWS GenAIIC Partner Agent Factory: New AI agents now in AWS Marketplace - Amazon Web Services",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEhqRlBQSEJZUTBoeG9vRnBRNnVSTE9vYkVLYVRUajE4cGMybUFLRG9HY1FhbjA3LUlzZDN0RThBU284d1EzOXNnVWtDQ19Hc2p5SnNmYmRIWG9jVG9kYWFZblJPZjBHQnIxV0dyRENUck1RaWJLeTNJX1QzaGNJNndKQy02bkJweExqM21UTGJGeURncG5nSjNkNkxjNU8tU0lSZFFCeVRiLWl2VmhsNEE2NE1rZw?oc=5",
+      "source": "Amazon Web Services",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "query": "amazon.com marketplace"
     },
     {
       "title": "Some Amazon Sellers Are Paying $10,000 A Month To Trick Their Way To The Top Of The Marketplace - BuzzFeed News",
@@ -87,11 +143,39 @@
       "query": "Amazon Seller Central"
     },
     {
+      "title": "Your guide to Amazon’s A-to-z Guarantee - About Amazon",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZkw5UThvVFhVOF9wd2NobWY4cHc4Q3BlNFEybVNwczg1bXo1VDRVQmY4QUVRcUhQbEJ0ZVBjQXpYTzdDZ0lRRjlNVUF6X2FKRE1IaDBHU3NBeUdtdnREc2lfcmlPNF9FcllqemRrSzFTTzBhREdRXzlvUlgwc3A5aHExYzJtSXIzUUNYZjc3ZGpUTFVKRUtmWWswM19tV1g4MHljbHkwTE4?oc=5",
+      "source": "About Amazon",
+      "pubDate": "Wed, 22 May 2024 07:00:00 GMT",
+      "query": "Amazon seller policy"
+    },
+    {
+      "title": "A Senate panel says it has compelling evidence of Chinese influence inside Amazon's marketplace - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHh5R2pLQkhNeG1JX0x2aEM0bUVMLTU1U3V6NTFaYTJDRnFSRm0tOUtvdDVUbnQ1WTlFMVA3aGdaZUQ1Z2hHMkFUdXhqQVlVTVZHdjVYUmIyM2FPTDhXVEROanhzZjM1VzFzV2hlbkhSeDFQLVYxN25EOU0wbXlYVi1FTzItc1pySDdBVFJGNU5yb24yVlFILXBGcy1hdERiQ0RMc3lTRVp6UzIxR0xLcGlaek94WTVpTkZUQXFxdw?oc=5",
+      "source": "Startup Fortune",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
       "title": "Supply Chain by Amazon increases independent seller sales 20% on average - About Amazon",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZVM2X3VaSEdYdVdzRUdsdXViNXd1cUgyazNqOWswMVk2c2MtRTFrSWVpZXEtcjVoalBuN1RxaDRDd2NHWTgzZlFwR3JTcGw4WlBFVVhDeHJWQVU1ZE5wOGItYW54enE0blM3QTN4ZnhqVHNManVDMWRCTVdYWUpkT1diTUFhem9oVUxPZnRkTk5mVkJ6cHdSUEx5V0dMRWVGa1FvbnNwNmVhbWRvWllDN0ZBdUNfVVdQVFN6T2UyZzl4SzBrTWdMRkdlYkhXdw?oc=5",
       "source": "About Amazon",
       "pubDate": "Wed, 18 Sep 2024 07:00:00 GMT",
       "query": "Amazon sellers news"
+    },
+    {
+      "title": "Walmart beefs up its third-party marketplace as it challenges bigger online rival Amazon - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUVVSa3hQX0U2QTg1aTRWUzc0amdZZWlXVnpiakNxS2pYazhCRkZ6amQ4bHdpOVRZZGRpUVNFMllNdWEtMTdVeDE5RTAzQ0lJTnRFU2dDd3FhNU5XdEhaWUFRSzdiYVYwZl9RWVM2STZsRFFSMFRJZGYtdnliNHpHNVJNZEJnSGs4M2MyLU1VcDhFTzFyeW130gGcAUFVX3lxTE92bUJWSTVMM3M5YTlFMUZWNnlOZXZpMFJoYk1GakJLRXptY2w5WUROTWRrenczeVhnRTZHVHFwV2E5cWNyelBJZ0FiMHdBRW40T0YwNzg5MFlDUklyN2c3THNKSmVveU9hdldzRkpyajR0Q1pST283TFdBUVE4MUhSZm1kSlFHLUIyaXppUE9VQjRldXRpWWo3eDBDZg?oc=5",
+      "source": "CNBC",
+      "pubDate": "Wed, 18 Oct 2023 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "Amazon resumes intake of ‘all products’ into fulfillment centers - Retail Dive",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVpHQW5LdUpqS0h3MGN6T1Ytd2pLa05nQm1ZdDR2bHNKclNZb1V3X0htOXgyLXdFUG4ySlBEeUFrWE9GM2VRLUlHOFBtSGRTa3JNZzRrTjB5eW04d3RxSU8tYXRwTEhEemJlYVJVNnFUWjB3eHJoU3lCdVVfaVUtNVBCUUxxOXZQU3JQZDNJX0ZXSk1vLVlEaG1Cb2pzdUNtMmpDeUY1Z1pqU1FCN18zSUM1Z1NUZw?oc=5",
+      "source": "Retail Dive",
+      "pubDate": "Wed, 18 Mar 2020 07:00:00 GMT",
+      "query": "Amazon FBA update"
     },
     {
       "title": "Amazon introduces AI agent to help sellers with tedious tasks - CNBC",
@@ -115,11 +199,39 @@
       "query": "Amazon FBA update"
     },
     {
+      "title": "Amazon launches AI agent to help sellers complete tasks and manage their businesses - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2NNalVRem9pSFg3dkVhSXlHQ3lGdWVHTC0tMmh6VGh2M3FpV2hRTE9SUnphNHU0Q1FWcHdRbXZhdXA4Y1VzSGYxdjNpVmhSOTRMLVd3UnE1TjAtRzFKbnlTQTlWMFRqS295Ny1vTmsxUy12ZjRBZFlLM1FReWcyNFYyRmpVVkpTQlY1V0Z5Vm9MM0xMSEdpdU1jQWdpZjE0VWxjVXJMTEVFbzJiOUlsaGQ2UWxjSkJHYkE?oc=5",
+      "source": "TechCrunch",
+      "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
+      "query": "Amazon FBA update"
+    },
+    {
       "title": "CEO Andy Jassy says Amazon’s partnership with independent sellers is the most 'substantial collaboration in the history of retail' - About Amazon",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPUUhSVUJNWm9aMVptTmVmYmRleGxYd2I1QUtYaTBFeUxGczhIZ3g1SFB2QTJTdTJkdGdkdzh4T3FYUjlXUG5hcHR2MkdUWVdNb1hNaHd3eGlfalg0Z3Jsam8xaFNYSnprRWI3eWNabTZpWk9pY3JZUg?oc=5",
       "source": "About Amazon",
       "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
       "query": "Amazon sellers news"
+    },
+    {
+      "title": "Amazon India expands AI tools for marketplace sellers ahead of Prime Day - Social Samosa",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNblQwTm5ReTdfZ2NsdHpCTHEyNDB1V3ZEVFUzZkE4OUs0X2pMQXVCRi1hV0NVMmRNdy1EdXZxWDFuR2EweExUSTQ1bFkxcjEzeEZib29pY3NiMHViVnRTc2JKRFJMd3o2Wk43ZHVET3RnUkliNjRNeXdOZ1dGa2Rab19ZY3VFZnl3WTRhUm14TU9GUnFSUUgzZjFCNzNEMF9oT2pJT1RRSlZQQdIBqgFBVV95cUxNblQwTm5ReTdfZ2NsdHpCTHEyNDB1V3ZEVFUzZkE4OUs0X2pMQXVCRi1hV0NVMmRNdy1EdXZxWDFuR2EweExUSTQ1bFkxcjEzeEZib29pY3NiMHViVnRTc2JKRFJMd3o2Wk43ZHVET3RnUkliNjRNeXdOZ1dGa2Rab19ZY3VFZnl3WTRhUm14TU9GUnFSUUgzZjFCNzNEMF9oT2pJT1RRSlZQQQ?oc=5",
+      "source": "Social Samosa",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "Marketplace Checklist: How Amazon Built The Largest Marketplace In The United States - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORmY1N3lRV2l2MUJkSmM5UklHSFhkbi1qZUgwLW00TU9zNDA2dDFQR2NqM2ZuMVoteHlTcGlvVnNWOTZlcmVKdUItNzNhSi05X0tEVGVvS3MyRDF2bGlFNmtCd2pfZlRLYktncDZOdVZIQUZpeHVMemhaNHdxWndhQjFaM2dvU3JTRlpsWF9VV3dkTnM4YmxyR3ZxMjZ3bmtkYTAtbmJKcVdtdF8zOHNnb2JHbjlqZC1VeFpUQWplOE0waDIxVXlHOVIzX285WUhIZmlr?oc=5",
+      "source": "Forbes",
+      "pubDate": "Wed, 17 Jul 2019 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "Amazon documents reveal company’s secret strategy to dodge India’s regulators - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWt2dS1CRjAzVkdfYVNldzJnc1NrR1BDU2dDSEloRThSVnBiNDJFY0tnMHVncEg3SmZXbElJcm9Nb2d0MnRGeS1aZ3p0RjUwbUdXVjU2dG5qTGF0eTdiYm80eXRncmVhbE9pMHUydkFmejA1c3h1ZGZCbncwX2R5ag?oc=5",
+      "source": "Reuters",
+      "pubDate": "Wed, 17 Feb 2021 08:00:00 GMT",
+      "query": "Amazon seller policy"
     },
     {
       "title": "Fulfillment by Amazon uses AWS Quick Sight Embedded to deliver key reporting insights to Amazon Marketplace sellers - Amazon Web Services",
@@ -150,27 +262,6 @@
       "query": "Amazon sellers news"
     },
     {
-      "title": "Amazon S3 is now available on the Vercel Marketplace and v0 by Vercel - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lR2FkS3BlVjdzcGxvNkxCRmpxYm9aX2pSRVZMTlhBOUc3azVOM29HdjNKVkhka1NUVDZnakdITHdCMFI4Ym5taG5TQzZHOFE0dkxBT3UtOEk2ektzV0Ruc0g2MHlkQUxwbGgwMzc0NGhOWVE?oc=5",
-      "source": "Amazon Web Services (AWS)",
-      "pubDate": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "query": "amazon.com marketplace"
-    },
-    {
-      "title": "Amazon Buy Box: What Is It & How to Win in 2024 (Step-by-Step Guide) - Jungle Scout",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBTGZESkR6NDRVTjN2c0VCaTlRS1ZHU3J3UVJrQ3ZURVlyOFFUNmlMUGJHejlGeHAxNnNGZ3NaUFVwQzQzekZTNFM0eWtjVGhHOC1qSDJtR0M3U0k1RXhIWjl4QUc0QkpOXzRuR0R0aw?oc=5",
-      "source": "Jungle Scout",
-      "pubDate": "Wed, 14 Feb 2024 23:13:50 GMT",
-      "query": "Amazon Seller Central"
-    },
-    {
-      "title": "Deploy third-party software add-ons from AWS Marketplace to Amazon EKS clusters - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTUVKQVlUMXNSRXpRY0NPaldzTG5XcFRsM1cwUHNZdmtGcGdpbG1GMlJBWmtJaUg1WTI5d1JqVmlHLUliOFoteXZteHBaWUh2NUtQZmlRcmFCZ0xjSHFWQklNckN3TElvV1JyZndFZFlmT2hDMURoWEx6NzY5XzFjNVRmZVlGTUxjMjJLLUVaM0VmU0s1N2pnQldYb3NmNW4yXzNLLWhTQTBnTHpkaC1XdEpKZURtSjA?oc=5",
-      "source": "Amazon Web Services (AWS)",
-      "pubDate": "Wed, 14 Dec 2022 08:00:00 GMT",
-      "query": "amazon.com marketplace"
-    },
-    {
       "title": "Amazon launches generative AI to help sellers write product descriptions - About Amazon",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3VnZ2ctNFFDTE9uY29LalNsUHBXbHdmWm9PMENjZWZqRVAyeU9BZzNDSnJ3SGdPa3ZMaTNreHNJZU1iNkMwUlM5cjVkaVVPSVdHLTRqMTlRQ2VOZkwtUzk3aEhfVV8tdFlhRzVtZmJYejc0ZERaSGItSmd1M1gtNHh5QjE3U0U2?oc=5",
       "source": "About Amazon",
@@ -185,10 +276,10 @@
       "query": "Amazon sellers news"
     },
     {
-      "title": "Introducing usage-based pricing for Amazon SageMaker AI bidirectional streaming | Artificial Intelligence - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzZTanFqd01aNTZ4SEFTck1wNjlkaV9Yc2lSZlc0RXVCSm4yUTJNaUEycGxPN0x3R2JlRy1yX3EtellfNEJ3SldFVThnbG13ZVpMMGNqOTN1eFBVUnJqTU9GNkQ3OElkQUlYazlNNnZ0cGhsc250V29ZX1BOMXhHZ2EtcnFtNEVQMVg0aVpfVGlubmp3SkZmSjd5MF9uQlc1QjZ1WEFNdll4R3gwNGJaU3RhLThlNWM0YTVBX3lHU3o3eTJC?oc=5",
-      "source": "Amazon Web Services (AWS)",
-      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "title": "Align with Amazon’s strategy for marketplace success - Practical Ecommerce",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdFA1QjBZUUF5S0NOcWdYOGw5V3hpdl9NSFZlaHNvc0RrMjdBUWhiUVhxT1RwbWpIcWJkVVJxaWNfSndJbEhqc05GS3laM3Y3aWVNSW5KVDJZeURfRTNtcExwdThVc19sUGNFVWJGUV9EdVBZbnlTcGRLMEc4Ny10LVF6NjBFdzM4Tld1dUd3?oc=5",
+      "source": "Practical Ecommerce",
+      "pubDate": "Wed, 13 Dec 2017 08:00:00 GMT",
       "query": "amazon.com marketplace"
     },
     {
@@ -206,6 +297,13 @@
       "query": "amazon.com marketplace"
     },
     {
+      "title": "TII Falcon-H1 models now available on Amazon Bedrock Marketplace and Amazon SageMaker JumpStart - Amazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeUZhSXVRTDJRdzV0Y1AtNEx0UUpCTmZ1Nk9uSDJsbE1uVjY0SEJydEpwYmNUMFZFbTFIaEtUZlpuRTFKRV9McjFXbkZvczZROE0wclpBbkstZTU0aUROdHNTb29KVXgyR2tGYmNUUEJBcTQzeFRHdm5Wd2dNd3lYOVBiaHc2VDFSV1VpWHJCcHA1QlBxVGxpYzlLZ1kwcHFzeFJSSktYX1lsby1CZGRYUG9QcXRkZTNSZDFNbmN6V3N3WmFfRFdGUS1VbWxYdDNoZ2xqc1ZDU3FFZw?oc=5",
+      "source": "Amazon Web Services (AWS)",
+      "pubDate": "Wed, 10 Sep 2025 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
       "title": "Amazon uses robots that sort, lift, and carry packages—see them in action - About Amazon",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbllaRWF2aFFIdl9DZEt1bmdYWnJxUmFBdmxISEJfZkRjd21KcERNN1VOWlJ3ZWl1QmNxVmI4M0c4WVQ2RGRublVXeGJwdnF6NmRPSmtmdE9yZ0NXbDFsOHBiY3VqeVpMSnR1bjJGcEJTenVnVmZPYk1Tb0sycUE1LThPSXhwNmg4X3lkNzZB?oc=5",
       "source": "About Amazon",
@@ -220,6 +318,13 @@
       "query": "Amazon Seller Central"
     },
     {
+      "title": "Amazon (AMZN) to Launch NFT Marketplace & 15 Collectibles - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2tHcWtKbWs2amI1OWdHbmhlVXRvRVpBREtYSVBveEhYOVQ5UUVZak9UM2FwNDRqaDgwV0VYQWIxcWY4aFpkdkhwaFFuYUtSWUM2M2tQMk1KQmJ0Q0RXTXFxV21faGdrZTB6VWU0a2t4dHpnaTdSQjdSS0ZBelVsV2NaTHNQak0?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "Wed, 08 Mar 2023 08:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
       "title": "Amazon sellers in the U.S. will have to list their names and addresses - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUQ2TVY1SExUVnNqbkFtVVdHdGZudks5STVENjRsN292dzZ1Q01oajFHUEgtZjVOYkdCZklCT1FHYk5Td3RXc0w2Tm1VTDdqSzI1THRydXFuM2pEMFZPamRZU3p5V3hHNDRHaHdfUjVQaFJNa2tXVWtwQzZnYy10M2dZcTBtaVZ4Y20yX215N25fcUlvMjZkS1p1clhEQ3RUZEdwdXlfV2bSAa4BQVVfeXFMTVpiVEV0ajlGNy01d3owUURYcERXOWFBSG96QzJ4bDlReGlTUDg0eW9HLW9EZ20tVE9GTEk0YmUxQkpKQWpNODNObV81UnhiM2x6YnFySlJFeXlEUkxGbW56aVp1b1pjcTRXbVVrY25xa3hGOVNwSWtDYnhIeEh5MFpBdC13eDZZajVLeC0zYkcybWdaQ0g4M3BPYzI3blRnZE5ubVV1clktaS1CNG9B?oc=5",
       "source": "CNBC",
@@ -227,10 +332,10 @@
       "query": "Amazon seller policy"
     },
     {
-      "title": "Create SaaS Product Listing AWS Marketplace - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUVZIVk5DTVl3MXI1b3ZvZFdjMnZ5SkgtRFEzN0UwcjREci1aNzhSckl0emJuaFpYZFBPVzl3YkQxbV9sbGpNa1N3Y2VpMGJfSFdlbHhjcFpLQUU?oc=5",
-      "source": "Amazon Web Services (AWS)",
-      "pubDate": "Wed, 07 Jan 2026 18:59:26 GMT",
+      "title": "American Sellers Lost Amazon to China - Marketplace Pulse",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOczBSYUtRQmVqSUNsZnhmMlRUVjVNZ0Rmb1ZXOWI4dFd1NVZzOWotVklTbmVqNGpLNE5vZGFCajF3VUs4WG1tYS1abGFiYUhrYkYwMmVpbUE4dTJnUi1uaUlueGE2MklCazMwMEg4WGFoTnRYUTRrbUZfU3lxb1ZkR1p0am1RUQ?oc=5",
+      "source": "Marketplace Pulse",
+      "pubDate": "Wed, 08 Jan 2025 08:00:00 GMT",
       "query": "amazon.com marketplace"
     },
     {
@@ -246,111 +351,6 @@
       "source": "About Amazon",
       "pubDate": "Wed, 04 Feb 2026 08:00:00 GMT",
       "query": "Amazon sellers news"
-    },
-    {
-      "title": "Amazon Bedrock Marketplace: Access over 100 foundation models in one place | Amazon Web Services - Amazon Web Services",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkZqLVI0aG9EZDNQTnpjY0hPaDNSNkVZcnVpQkkyc183LTA5Ykx5bTdnTGY0emhNdUxKUC1MSU9Bcl9WU3p3RHlxTng0VWRVVjlTd0VIRkdtSFVTemppQ0dMbTBRSHVENTd5czdhUDdWdmVqTllFcUdvS1RkX3QtbE8zdmVHSU13eG9HREVLaHRZOFdRRERxMTRicnNuOXY1cS1JdnFocVZJWTg?oc=5",
-      "source": "Amazon Web Services",
-      "pubDate": "Wed, 04 Dec 2024 08:00:00 GMT",
-      "query": "amazon.com marketplace"
-    },
-    {
-      "title": "Introducing Buy with AWS: an accelerated procurement experience on AWS Partner sites, powered by AWS Marketplace | Amazon Web Services - Amazon Web Services",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNERiSTJ0NFdvOWR3MEY4V0I0cVkwcDY0OXhsTUFDSDAxSWJaZm9qUWk0QmlLUlpXd1VoVU5UNVpEOG5vRmxUZWJiTjZmYUFPaVFIa056ODZhRmVObnlzbldBR2RTZXhiQWI2V0tDRXVzb0pabVgyd09PbXdLeDg2QmxITm56VV9QaHdfY2RKd2x2ajU3cWI0bVp2cFZ1Y3g0dFB2anZGXzdycGJVeExlUWxvY1d5ZFB1N3JNNC0wNWJEUF9abS1lMjNGaUQxWU9KeDJjTjZmVFVwbURT?oc=5",
-      "source": "Amazon Web Services",
-      "pubDate": "Wed, 04 Dec 2024 08:00:00 GMT",
-      "query": "amazon.com marketplace"
-    },
-    {
-      "title": "UPDATE: Judge Partially Dismisses FTC Suit Claiming Amazon Illegally Maintains Monopoly Power - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3UzbXBuRnE3Z3ZGMUFoQm9oTHBLdkZHeXdGM2tkU2FuTUVQbzYtMl9uc045V2hwMlBDMUNZaDNtenRReUk5QkRNd0p2UUl2UHF5UjJrUEhEOVhJc1pnQy14UjJDMFdfd055b25QZDVSX3I4WUZhNERRZXhndXZBeFVRYzJVaF9ObTJXQUhjVEprUUdiZzRVU2hsUk1nYVFDZHBRZUFLUQ?oc=5",
-      "source": "Retail TouchPoints",
-      "pubDate": "Wed, 02 Oct 2024 07:00:00 GMT",
-      "query": "Amazon FBA update"
-    },
-    {
-      "title": "What Bezos Is Really Selling With Amazon's AI Model That Trails a Chinese Rival - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VMUFYSm92VTRBR3c4b21Ldy1WMDh6dmJVbjh0aW93b0lvekxldEFxRXNKNTc0LUNhWUVlMF9tNG5YeUhVUkVYc3R2d1k0d1Q1Undjc29LdS1XTWJFbjRyT3JKTUFpT2tDdW1Z?oc=5",
-      "source": "BeInCrypto",
-      "pubDate": "Wed, 02 Dec 2026 16:21:43 GMT",
-      "query": "Amazon sellers news"
-    },
-    {
-      "title": "Physical PS5 and Switch 2 Game Sales Go Live at Amazon and Best Buy Right After Cyber Monday - IGN",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlNsc3V3UlNxX1RuMHFRVjdyR2x0dXZrZHFxN01pMUpmcDdSVjI1N3dfU1VaWkxWLVZOYTc1bHpjNExOVXQwdHBMTi1xcF90eEJHbFJ1WGptSG9KY0tNbnlTY0wxbEVBU2toZGtPQUFaWUhjTnFmWDFHdnlqUjRwWmptWl96dFBxRFZ5cU9MOUtxWlFVVEhz?oc=5",
-      "source": "IGN",
-      "pubDate": "Wed, 02 Dec 2026 15:26:35 GMT",
-      "query": "Amazon sellers news"
-    },
-    {
-      "title": "Meet the small business sellers behind some of this season’s most unique stocking stuffers - About Amazon",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZUFKeFpkbk83R3BMMVJId1FhVGVybDhXaC1BX2lkWmdyT0FLemhfOGRSSmlKWDlPbE5NcjcxSjdsT1JiVkExSkRpNjl4cTVUSWw5cXZYRDJFd1o5bDlZRms0Q1VELU1TQUJQRUV4SlFyTlpXYjhkbjJhclRoT1k0OHZZWkRkUQ?oc=5",
-      "source": "About Amazon",
-      "pubDate": "Wed, 02 Dec 2026 14:00:13 GMT",
-      "query": "Amazon sellers news"
-    },
-    {
-      "title": "Council plans £4.5m Amazon-style marketplace for spending - Oxford Mail",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHAtaHduQmdXMTZ6aXdRdEt0bkVFQzRMS0F3YjJNdjY3RldDQ0lUeFFsUGU4d1ZSbU5Td3ltOW5FS1poYjQtVU5fVENLaWNNRjNvbTR2Ul9fcTAyU2lFR0NBa2laa2R3eEFidzk3UmhDbWcyOFROenQ5M3Rndm9jc2ExdS1hS2VzM1VaZHJtLXVEeWFEVDVzeEREd016QQ?oc=5",
-      "source": "Oxford Mail",
-      "pubDate": "Wed, 02 Dec 2026 12:30:00 GMT",
-      "query": "amazon.com marketplace"
-    },
-    {
-      "title": "Council plans £4.5m Amazon-style marketplace for spending - Herald Series",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWVHSnMzYXZ5TV8ySUNFMGxlMzFXNy1UTjRRR29CZzU2V1dDb1F4Q0tPUWZ6a3ctYm9tcHpodWUxYS04MGZFcWZZVDdWbXBnRU1yQmNDWHJDU29mNndiU0oxZF9wR2t3dGZjU0NaWDVERTQwYjEyTzAtcmVXVTEzVFJ6cUlkNXVFVHVBQWVUNTk0czkxazRRWEVqTFZQYTlN?oc=5",
-      "source": "Herald Series",
-      "pubDate": "Wed, 02 Dec 2026 12:30:00 GMT",
-      "query": "amazon.com marketplace"
-    },
-    {
-      "title": "Astera Labs Soars 18% in a Week. Is Amazon Selling Trainium to Outsiders Really That Good? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmpHSmVoY3h2MHR2MG9LT2VjcE55cHJaanlhLWluUFFFY01YU2RiNEtVUUIyRXJqVE1qX0trbWVfVDM2R2lTNUV2T2JRNTJmZGlaMDR5b25mQ1p6bzd0dHRvM1lmd2RBbHZpMjZLTUlWc0R3TUFydE9ZUkE4SHVJN1dTellUZC1vVGZyVmhmREw3eWxH?oc=5",
-      "source": "Yahoo Finance",
-      "pubDate": "Wed, 02 Dec 2026 12:06:17 GMT",
-      "query": "Amazon sellers news"
-    },
-    {
-      "title": "Holiday gift return policies stocked with plenty of what-if scenarios - Detroit Free Press",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVXJMaFJ3bExIMTE4NllDWXVLdVN1RlhPallSNEIzeXRnMVNEY0xXb01JdGR5b0NVN01DYTdoVDdlb3pVZzVpaWlTbHlndUV4ei1ZTVJzdVJhUWJqX0JKaF9XUUkySjV5eVFSOU51dDd2ZkQzbnZ0T2VyTjdIVUE5U2hGc3h3VFl3M0d3UzA2Z21kQmJBVF9SX0UxUFNKY2Z1dTBHbmxxLUFINmViNHdJMVdLQW5fejJCMWNsblI0UEJfZXJhdHFnelV0NUlMX2xnYUhvelNGdk90RlNKNllMYi13c1A?oc=5",
-      "source": "Detroit Free Press",
-      "pubDate": "Wed, 02 Dec 2026 12:02:00 GMT",
-      "query": "Amazon seller policy"
-    },
-    {
-      "title": "Amazon stops selling Kindle e-books via India website; shifts sale to US - Indian Broadcasting World",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBidHBzdEVPdUdXa2pOLVFhQnFZbGFtaVg0cGdNT2l3dHNzam5rVnU1cHhiQ1hvenRZWXdXUzJ4ZGY2SGE3a01xMDZnYXd3WDEtSnU0Wk1PYy1fNTRocW1Zd3NxUngtOG1TSDRYLTB4aTgyRjNiaUlkLWlnNjk?oc=5",
-      "source": "Indian Broadcasting World",
-      "pubDate": "Wed, 02 Dec 2026 10:19:47 GMT",
-      "query": "Amazon sellers news"
-    },
-    {
-      "title": "Helium 10 Coupon Codes Compared: Monthly or Annual Billing for Amazon Sellers Planning 2027 - openPR.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQU1wcUlnWHdOMmE1S0JQV2lWUnJnaUJhbm1YVEhOdU5qSGMwdnlYUElTX2NVSTM1OFVmS3F6UlJSOGRubm1iN3ZSYmN2Qng1WFlkNkxjaUNteUNQU2xRNFY5MjFZd0FkVUcxeU9aSGw0aXdGcFNTTFVSQTdBM3RXMnlYZ01QZHFOM0tCTklwb0pNY0cteXVuOQ?oc=5",
-      "source": "openPR.com",
-      "pubDate": "Wed, 02 Dec 2026 08:54:04 GMT",
-      "query": "Amazon sellers news"
-    },
-    {
-      "title": "Amazon’s strategy to squeeze marketplace sellers and maximize its own profits is evolving - vox.com",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TZVlwcktkVjFOYjR6Sy1BemVlRWFoLVlvalRWcGdQOW45ZkI5YkRnMkZHamo0bVhaUG5uQnQ0Rk55Zms2YUdlYmQ5eUZtazUwc3lsRm1OZU0zUFJpRXRHUWZSVlljTXRoT29lUm12djBSN2VsUEE?oc=5",
-      "source": "vox.com",
-      "pubDate": "Wed, 01 Dec 2021 08:00:00 GMT",
-      "query": "Amazon seller policy"
-    },
-    {
-      "title": "Amazon's fake discount crackdown: List Price rules tighten April 23 - PPC Land",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUYxRnU3RGVJNEltUjBLenhOR20ybi1Idk1nbGdTcWtqMExCMS05TlpBMFlQMWY0Ri1xSUZsMnh6bXc2TXItMGVVMl9VekZNSHdyWi1iQTV5RDNXMWRHRE9Nb1FQUlFnbnAtaG9hVWdhX3BCRUFqUU5tTUF1N1VKeGZOZFJaZEtQV0U0?oc=5",
-      "source": "PPC Land",
-      "pubDate": "Wed, 01 Apr 2026 07:00:00 GMT",
-      "query": "Amazon seller policy"
-    },
-    {
-      "title": "The Total Economic Impact™ of using AWS Marketplace, a commissioned study by Forrester Consulting - Amazon Web Services",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUkxDY083Z2pvc25EaHJXeDZ3YndJb3piUWdYYlBoTW1Nb3VXRHhDLXR4RWpFV3JBcHBucGRfWGRjQnVlZ05SRzI4SVJnNEZRVXdXTnVGM0VUQS1EaEVPakV1RWFCQUhqZTNVbGVNa0VoYUs2azQ3d1Bhckx6SDZPUlBfNXliQjVJX1ZtSUd0cmVzWDVWT25XUzM0cWxzZzUyenRzM3FROHI3dUVpaEdwLXg5SFBFVno3WDNLSDcxOHZpZHEwWkdGRlB3?oc=5",
-      "source": "Amazon Web Services",
-      "pubDate": "Tue, 27 May 2025 07:00:00 GMT",
-      "query": "amazon.com marketplace"
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-09 07:49",
+  "updated": "2026-12-10 11:26",
   "count": 50,
   "items": [
+    {
+      "title": "Super intelligence - NIST (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQnN0U1VjRWY5TUFWRElmZzJMZFl5VjM2UGlmanFnSnp4bzF6dnNXZnNYYkpsSk1HeWZqMk5nY2ZzRVhWdVF4LU4wWkJXUXd0?oc=5",
+      "source": "NIST (.gov)",
+      "pubDate": "Wed, 30 Sep 2026 19:12:46 GMT",
+      "query": "AI model update"
+    },
     {
       "title": "SynthID Bio: Watermarking methods for synthetic biology - Google DeepMind",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WVZXTHl5UmxibkdDVUlrUlBoNWVCb0lUaThwcDd3QjVLM1FSd0lKSzlROC1sazVFUThoWWZlMWd4SmdObWgtU0g2cXFQM05RbGwyMzMydGZWbDI4V0JQVTJZQQ?oc=5",
       "source": "Google DeepMind",
       "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
       "query": "Google DeepMind"
-    },
-    {
-      "title": "DeepSeek Builds for Huawei Ascend - Geopolitechs",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdmdBMVNucGYtYVNLQlljN040Q0FITV9TSVh3QWVFbk1aNVRfRnZHWmNpMXdMdy1aT0diOFVlZ1hndmpJOHlrbkRLWWlTN21ZOXU1U3c1Vm1QNElPaU9zZW1UZkxVSlNqaG53b0lSdHo4UQ?oc=5",
-      "source": "Geopolitechs",
-      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "query": "DeepSeek"
     },
     {
       "title": "NVIDIA Releases Nemotron 3.5 Transcribe: An Open 30B MoE Model for 40-Language Transcription with ~4B Active Parameters - MarkTechPost",
@@ -108,13 +108,6 @@
       "query": "Google DeepMind"
     },
     {
-      "title": "What to know before using AI agents for holiday shopping - NPR",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDlWaVNLMGhDTHpmeHc1MmJNNDVIcVZ0WVNDUnhyYlZlS3BGR1lGdThQYWppcW5NSkxpbXhscG4tZkttMUJqZmhRNmI2OHNYbjBJSnRjdG1fNXpxelg0dm5kTFJjOVhCQ255VWhNYmkydHpmRnlaRnh0aWFvZHhLVmVfSVBMLVh4Q2tPVUNJUjloT3NJLXFsTExDcGUzbF9TeXRxMDg0dFJJUQ?oc=5",
-      "source": "NPR",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "query": "AI agent platform"
-    },
-    {
       "title": "I built an AI agent. It broke my assumptions about my own team - CIO",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTBMd3BqMkcxZTF5VXM3RkU1UVZ6czdKRmQ1ejE4OFprSnk2TjU0UmRCdVB4OWJyamFQMEgzZ0liOEJGd3pvWE9uWGZ0amk2cUNoWUFpdl9JblVOZnl4Nl9ldG5ZTExfdU5rbVJsdUNDdEw4Qk5Qc1lXcXNZdFVBTktDSndoNUktNFg1c2EzZGNYLXNNVGJ1YWNVOE9NTUhhMEEzSA?oc=5",
       "source": "CIO",
@@ -122,18 +115,25 @@
       "query": "AI agent platform"
     },
     {
+      "title": "How people are using AI agents to handle annoying tasks and save money - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTHJrdkhLR3RIdTRMUzc1UE1Haldja2xkMHNiT2JYamNVRXhPeG83SHdYUHFNWWpUMDJHb0RydGZVek5xZXY4NU1WbUx5Q3ZlcjlMQVVtcENSWDVUU0R2dlRDN3ppdmxP?oc=5",
+      "source": "CBS News",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "AI agent platform"
+    },
+    {
+      "title": "What Is the Best Kling AI Alternative for Fast, High-Quality Creator Visuals? - quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTF0cjR0NEtVZ3dwOXdBclZ5Y3p4WFRqclROWmlwSmNHdGJlQTVRbVVQZVhiSkVMVGdJd1FENkN1cDZUMW9sTFR1anltMDJ2bHNKTzVjYWFMZVlhdjduYy16dVNqcUxmWlZFQUlTeng5emtsOWxHdV8wVDY0eUJScU9seEVhSGIyY19KLUdWamZ6MkhtVm0yd19Sb3lUcmFhY3c?oc=5",
+      "source": "quasa.io",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
       "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future - The Verge",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmxSV3M0eVdCWk9fd1VDT0k0c3NHU1pzRXN0QTVVY3dFZDNkMVdnS2xIOFRwb2VCNXdsVXh6Wm93UUhQZHZNV3RrV21wZTVYZG9tTklzZkdFRHhCS0VETjVTQlJNR2NoTUFlOE13OW9UaEluWkx2bzE2Y1BpS092TjYySDh1blE?oc=5",
       "source": "The Verge",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
       "query": "AI video generation"
-    },
-    {
-      "title": "Google DeepMind’s Gemini agents cut estimated quantum simulation costs by up to 11.8× - EdTech Innovation Hub",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZWdSOVQtbzA2TERjN3ZXNUhBd1ZiZkdyVkJhQklSYWZCck0zOWwtV0xZeGdUaS1GVXkzNUZDcGJ4a1RneXhxa0M0LUxCWElMSVRtaU5iakJZY2hNMTNYNnFhWXM2TWlXWm1Gb3V4anFsREMyZUdxZV9OcDlhQUNoOU9MR3g5TGIyckxhV3FHUWM5NHgyR3p0TWlFUDZXX3JVN004U29hUXE0d0NWR3ZBZzdDbjRpVENYX3BoTE9mYWw?oc=5",
-      "source": "EdTech Innovation Hub",
-      "pubDate": "Wed, 25 Nov 2026 06:07:29 GMT",
-      "query": "Google DeepMind"
     },
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip - OpenAI",
@@ -148,13 +148,6 @@
       "source": "TechRepublic",
       "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
       "query": "Midjourney"
-    },
-    {
-      "title": "AI Video Generator/Editor Market Set for Explosive Growth as Generative AI Revolutionizes Content Creation - EIN Presswire",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVWpiM3VUdUZablNSVGV6Q0hhRE0wMnVSam5JSWQ1YWttMEZKcndCTF9SRjBVd2dSVVNlcjZLa0M0Q3d1THdJcVE3VDViMUlVMTkxMERKdnlKVmh5REFkcjJONlVnZDZ2SUZ4ZWZVY0JSUEJoaVZMSHUzMVhRS0xIRnNsNG10c012NXhqTTJxTUVmVHFiR2RrWURUSVZ3alVlNDMxczljVHpSMGF2a0tjLXV5OEFEdVNTYkJmX19CREZUZWxLdGVZRlBXSUFIUEpxbHhEOTVWOGxoYnNhb2ZKdjgtbENMczZt?oc=5",
-      "source": "EIN Presswire",
-      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
-      "query": "AI video generation"
     },
     {
       "title": "Advancing Private AI Compute with secure, server-side memory - Google DeepMind",
@@ -197,13 +190,6 @@
       "source": "Runway",
       "pubDate": "Wed, 22 Jul 2026 04:16:44 GMT",
       "query": "AI video generation"
-    },
-    {
-      "title": "Partnering with industry leaders to accelerate AI transformation - Google DeepMind",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSG9reURjdGdPLVdNeWpvQ3pZcVNMVmc2VzlzRFJFM3RpMmNudW5rckVGS09CZks2aWVqek5CNU5YeWdQV1hNT2ppZXVhYTVNRlp3UHRybFA0TE82WHVkbl8tdU1qMkdPSmp4THVmZUdxSHNmaGhsMDRmc1ZpQThnTlpPUTl5MThMZ3dZMWdtYTNhRlp5QUNvY2t3?oc=5",
-      "source": "Google DeepMind",
-      "pubDate": "Wed, 22 Apr 2026 07:00:00 GMT",
-      "query": "Google DeepMind"
     },
     {
       "title": "Intel LLM-Scaler vllm-0.14.0-b8.2 Released With Official Arc Pro B70 Support - Phoronix",
@@ -269,27 +255,6 @@
       "query": "DeepSeek"
     },
     {
-      "title": "U.S. Orders DeepSeek Removed From Federal Civilian Systems, Bans New Purchases - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVllBWEktMzdicFV0SnpNQTVyZUJMSEo5cUoxOXF3Y3FObUFkblhKN0lKMnhlLVE0Sm5kYlkzejQ1cmpPWnFMZFJObnlVVHJCRThlYTZ4UUxPOWVnLWNXQjMxM21GdEFYdnVKZUJfWG5XZTJtNFVwOFo5alJqZWd0eDREcGU?oc=5",
-      "source": "The Hacker News",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "The Huawei-DeepSeek Symbiosis - SemiAnalysis",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wZER2cWEyekhiQ3c5MWI1NzRlWW5QM3RfcVFfdF81bXhReHh5a0x3a2l4WlFtbWlNbkZFal9YMkR1SkYwQUc4OHpVZzl4MXVIOHR6Ql9OTHlMcm11MUhSeWRGOA?oc=5",
-      "source": "SemiAnalysis",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "China’s DeepSeek Raises $15 Billion to Challenge Top US AI Labs - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbV8yRlI5QUgtclQ1Y25PbklMNW5ITlNyUm9udEYwQkFaRmoxZ3R4bVdKOEItVVpLX3lXejBfSzllSVZUTFZuRDVSckkzcHJrUnZwRVhCamxrMzh6cjVPYk04N0thbjRlenFlLXZpT0E3TUtsSzFlS1VBY2NHRTh2Rk5NNDhXRVVoYnJHMWFPbFVPbzZoQm5VMzBpREs5b183eE9PQTZ1SGgySkVxTFE?oc=5",
-      "source": "Bloomberg.com",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "DeepSeek"
-    },
-    {
       "title": "Intel llm-scaler-vllm PV 1.4 Released With Updated Components, Arc Pro B70 Support - Phoronix",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5ZFhhR0EwMWl5NE5RQ3pQWEIxaHQwZDhyUGJOZWItaUJGQ0hBdW5FY3cwYktBeWdoSmpvN25XcWFOOTg3UGxKNEhWeHRlQmxKN3U2RFBxRE93S0poaWJLN0dfdXhZSzAwQWc?oc=5",
       "source": "Phoronix",
@@ -311,20 +276,6 @@
       "query": "OpenAI"
     },
     {
-      "title": "Genie 4 is now available - blog.google",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFJhV3ZyQ05iWllkRDVUaHVjX3RhUGpwUUFnVVVScEpjT0ZSR2VaekRZa2c4ZTNfNkFxNGRaYTdWV2owd1ItRmpkTWllY0hFVjI5XzNTcG1GbUotaV82cHpOMFVNQ193V0JhSndMcGp3RTZWMnUyUFZBMzY4czd2cnZtNFkzRS1sT3VjQkp6ci1rSUk0aGtPcUdMU2F2RHBJTTJQcDk3WFEwTk1lVnU4?oc=5",
-      "source": "blog.google",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "query": "Google DeepMind"
-    },
-    {
-      "title": "U.S. School Districts Weigh Breaking Up With Google Search Over A.I. - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaFZTcW1oQlltWWRFUy1hUzY4ODVqZXFKcl9McGNhUDZqam90WE9YQ3RqclV1czZJOVdKZURXeUxpTkRVM2FONklyQ2ZiS215WTBLTE14RFVZOWY1cnZUQTR5cDVNRlJ3bTVrWkJ5aGdxMG83NURiTjk1V0NLclhVM1NFcWctSVA0bUhad2dMYjg0czFSTk1KVUQyZXZTUQ?oc=5",
-      "source": "The New York Times",
-      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "query": "Gemini AI"
-    },
-    {
       "title": "OVHcloud unveils Olala mini, its first in-house LLM - IT Brief UK",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkZtNDFaM0hydkp4dXhndG1uS3Z0cEdzaGxFcFNuclMzSlAtckR5Mk1DSkZyS1E5eU9oQ25tenFUWEw4elhldVVPcFNYdS1uVjZnODhKa21Kbkl6Z3RVYmlkRTh5ajZFUHVHZ2R0QXFXckFBRFdyZkZmMkpmQ2VZajY3XzE?oc=5",
       "source": "IT Brief UK",
@@ -335,6 +286,13 @@
       "title": "Opinion | I Spent a Year Talking to Anthropic Employees. Here’s What They Believe. - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hR0p1eTMya0NpcWxrVWhoRFFfQTF4S3pqaWdrc0xNei1rSGdmNFhoSThIaXc4cW1vaW5sTnpGYTlMdGxPeWZIeHBvMGt6TlNLcUQwby1BRDI2Z0JyU2dmZFU5bm9USkVJM1lyQnZjeUFqMndRQVE?oc=5",
       "source": "The New York Times",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "AI model update"
+    },
+    {
+      "title": "Genie 4 is now available - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFJhV3ZyQ05iWllkRDVUaHVjX3RhUGpwUUFnVVVScEpjT0ZSR2VaekRZa2c4ZTNfNkFxNGRaYTdWV2owd1ItRmpkTWllY0hFVjI5XzNTcG1GbUotaV82cHpOMFVNQ193V0JhSndMcGp3RTZWMnUyUFZBMzY4czd2cnZtNFkzRS1sT3VjQkp6ci1rSUk0aGtPcUdMU2F2RHBJTTJQcDk3WFEwTk1lVnU4?oc=5",
+      "source": "blog.google",
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
       "query": "AI model update"
     },
@@ -351,6 +309,48 @@
       "source": "blog.google",
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
       "query": "AI model update"
+    },
+    {
+      "title": "Hacks, AI or just overdue updates - why have there been so many outages? - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XUVdJMTFGMzgwRkstWHdGZUFyNllaUmRjbnVWalFzN1lyenUyWGZORUEwVkhOX1B1WEFpOU5hc2VXcHhUaHd4MmhYWjNjMDdkSXh0YW9SYW40ZFU?oc=5",
+      "source": "BBC",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "AI model update"
+    },
+    {
+      "title": "India Startup Sells DeepSeek Access While Pursuing Sovereign AI - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXctc0ZCcnJ4X3Nqcm1qTGEzM0dHY29CX0dkYXNOcnBSdHdFR211RXh6SFR1LXhVMGNZbVJJZUVnX0Nyc0c4UjREa0I0SmZxOG5zc20yWFdJMy1FMTVma0VDakdtZkUwMVhUT1VjS0k4dmJGV0tWbFFkTnB0MHNFdEQtYzhnczQzczBFMld3Q1NRM0dVbmJKQUVWRTVmWEU0bnR6NWhEMFktOVBvSHFXbXBDRjI?oc=5",
+      "source": "Bloomberg",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "DeepSeek"
+    },
+    {
+      "title": "How To Find The Best AI Video Generators - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54UEZFQXY2OU42d0h5ZzgzNEtheGM4SFNVSkVnSHhxcHBJd29yTDJYNFJoMDA2cXJQbTA0b2d3aVdkVExLRVkyem40UVQ0cG9vUndIRlVPNmk4cmRKeUFfaGhSam4zY2dKX0RhYVJfb2lWclo2ZnZhT1hRTDB2QQ?oc=5",
+      "source": "Forbes",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
+      "title": "The Technology Behind AI Video Generation: How Artificial Intelligence Is Changing Digital Content Production - Technology Org",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaGxfbVNISi0xMTEwRHN3UGxoTFhOOHZwQzliVEZxWXF3MVhUSEdyRl9aTW1iTjUyREQtczB2ZnpOdm5ILTIxX0JOQ1Y2NTlHU0xzSTZvbUh5cUFRS0VMY2JMaDJQcUdvN0w3WFNBeVl2dmhRTVdOaHc1QVR5SjNvcXotMEpoYTZwaGJxX0w1SE5YdkQzd2J6eVJfNHc2anktbXNpLVdMVmlDZW9oTllnWHhoWGhpQ1BXQkJ4ZTRMZ0JQZkVqemVtNXBESTVnQU93TmhxaXpuTGY4LWN5ajZLWg?oc=5",
+      "source": "Technology Org",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
+      "title": "AI image firm Midjourney spins up health division, unveils ‘Ultrasonic CT’ - R&D World",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORkkzd2xrWFFoTVI4WEhxTXBZbFMxQ3BWdXBHVlBtM0RUYUlGbDBYT2RUNUZqazRNMFJSNVdYdUFuRXViU296NW9FOFl4ZndERDVnYUNnUDZEaGpsdkZZZ3hTdE1ubjh6U0NrcGllY0pYWmxKMXBrR1BQWm4xb2loVXJfZnNvZi1sMXBnd0dCT0lvYXBXeS1SMjFUc1ZsTWVFZmg1bjh3?oc=5",
+      "source": "R&D World",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "query": "Midjourney"
+    },
+    {
+      "title": "Midjourney is betting its next act on a full-body ultrasonic scanner and a spa chain - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3pvSUp6cmRDeEthdWNDZW5vV3ZwUDM3ZUQ1VkJlMzhyZzJNLUVsRnc3UF9GZFBFWDJlM2pxcnNIMC02eHN2NVE0NmxZSFg5TFdlN29lU29nc3VTbldodGdqV3hXdWVNRVg4U0I4MkdSMURrQ3ZiLUdSYmZxbWo5ZDJtS1pKQ25LYncydHdKei0xd1g1TzhjbkZKUk5ldEVLajN0NFJRYl8xTnB4NjdCLVBB?oc=5",
+      "source": "Startup Fortune",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "query": "Midjourney"
     }
   ]
 }

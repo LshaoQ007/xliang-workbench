@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 16:56",
+  "updated": "2026-12-16 10:15",
   "count": 50,
   "items": [
     {
@@ -8,6 +8,13 @@
       "source": "JumpFly, Inc.",
       "pubDate": "Wed, 31 Jan 2024 08:00:00 GMT",
       "query": "Amazon seller policy"
+    },
+    {
+      "title": "Amazon rolls out new capabilities for bulky package shippers - Supply Chain Dive",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjNidW94OWp2NWhhQkNiZ0daM3BlLU1NaDJZczRzVnJsVEQwUWs1TnZRWUxfeFJ3c2ZrZmFFUnJnYWxLZkpOUDlLV0oyaW5xMkNETFJQQnZGWXVVZzg3UWpMTEF2R3hZMVF0WlJyY0cwenRnUGVrVEsxS0x3a0toaFlJTUN5RHlRUzYydk5KRlhuenBqanpYMVQ0WnVNc2U5dmh1dmpIMUU?oc=5",
+      "source": "Supply Chain Dive",
+      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "query": "Amazon sellers news"
     },
     {
       "title": "Amazon warms up to outside AI agents - Retail Brew",
@@ -27,13 +34,6 @@
       "title": "Amazon Accelerate 2026: New Tools Give Small Sellers More Capacity, Simplicity, and Global Reach - Small Business & Entrepreneurship Council",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUkpBaUVvMzl5bExua2JnYU5mX05wTEtGR0ZPekVBdVVfaEVuR1R6Qk1Qc3ZwS1NpVkM3V2gwV0UxM045Ymd1aGR1dFZWb2pLaDlXcGFvbTh4VXRLSGZLMWF1cDhtUTVvRDdIcmFNdnhtLWhqNnBiNjhjV3BNYUxVcEt3cUlvbDVCS2tBZ0tTVFhxU3hHaTRGOXNuNWhzbnZOZDFLOXFONkpMbERsZkZIY1A5bDU5VlRHb3l6UTJ6R1JlZU5kTERF?oc=5",
       "source": "Small Business & Entrepreneurship Council",
-      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "query": "Amazon Seller Central"
-    },
-    {
-      "title": "Amazon rolls out new capabilities for bulky package shippers - Supply Chain Dive",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjNidW94OWp2NWhhQkNiZ0daM3BlLU1NaDJZczRzVnJsVEQwUWs1TnZRWUxfeFJ3c2ZrZmFFUnJnYWxLZkpOUDlLV0oyaW5xMkNETFJQQnZGWXVVZzg3UWpMTEF2R3hZMVF0WlJyY0cwenRnUGVrVEsxS0x3a0toaFlJTUN5RHlRUzYydk5KRlhuenBqanpYMVQ0WnVNc2U5dmh1dmpIMUU?oc=5",
-      "source": "Supply Chain Dive",
       "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
       "query": "Amazon Seller Central"
     },
@@ -66,18 +66,25 @@
       "query": "Amazon sellers news"
     },
     {
+      "title": "SellerAmp and ArbiSource Team Up to Help America's Independent Amazon Sellers Source Smarter - Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUkxJUUJ5MG9LY0dTUzctY2ZxTU1SanF5akRFUks2ZnFaOExMUDFYUkYtdUh4WEwzOUdnMlctV0FjdGt0R2E1blZHM0tTejg4YzFVVmFiZldUQTlaTDYxTjJiMWxzbzhRb1hreEgxbU9zUlc0ZEpZSDR4QUxUTlNoQlFpSjM1RDRsS3ZkczgwWFpxZGVBem5CcUh1V0lOdHI4T1UxV3pPc19SRm9McWdjcFRnU2l0Qm1mZEh0bkp5d1ZUMWp2Z0stVDA2ODRvUXQ0cFZEdEY5QkFhbnJvSFB1dUdB?oc=5",
+      "source": "Business Wire",
+      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "query": "Amazon sellers news"
+    },
+    {
+      "title": "Merchandising: Amazon Selling ‘DC Villains’ Steelbook Collection - Media Play News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzd2QkxmT1ZWeHFFQzE3SDNpTF9iNUpwMEJqaV9tQVU2dEdDSExYTjBIZE9TVzdQRkhuaVpVS1NnOG1XQnhNdEVjRjFPSlNXbHZ4Z0FUTEZ6Vk11WU1obWo1S1FkWWpuZVkwT01udlI0TjVpUkwxSXpzYW5FRkVlUHlqalVEM1JJUURrSTZHMDBZZTI4OWxn?oc=5",
+      "source": "Media Play News",
+      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "query": "Amazon sellers news"
+    },
+    {
       "title": "Amazon requires testing for all supplements - SupplySide Supplement Journal",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVpWbWJBNG1Yc0lHclB4dGJzaEpSOGRkWHZ6VXlReW9nRF9DUTlDOFhnQ3FEbDRiYlhyWHBpamYwd0g2by1uOHR1VlJnMl9GcG1BSmdoZnQ2TlFGYkVucHBrWWhqZHhpQkR1VWFfcWlBSFYtc2NVWDZESDdEMlRIekZ5YUk0dw?oc=5",
       "source": "SupplySide Supplement Journal",
       "pubDate": "Wed, 28 Jan 2026 08:00:00 GMT",
       "query": "Amazon seller policy"
-    },
-    {
-      "title": "How AWS is helping retailers build their own AI-powered shopping experiences - About Amazon",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbHNkSVpVTnJ0SGFrRXByRFUyTWpKa3NLbWJ3ck5sMGRTbHdreWhXU3FsSmkzb05EajBMTnJsZWF4MDlLd0d3NlU5dlR5RFUwVDJHd1RIRW9TVlVqVVphbFdXVC1DX2NZQXZaR3k1ak1CanAtX0dOVkotaUlZNnMtRUNPVQ?oc=5",
-      "source": "About Amazon",
-      "pubDate": "Wed, 27 May 2026 07:00:00 GMT",
-      "query": "Amazon Seller Central"
     },
     {
       "title": "Amazon merging marketplace and retail operations - Retail Dive",
@@ -178,6 +185,13 @@
       "query": "Amazon seller policy"
     },
     {
+      "title": "Amazon Seller Reveals Rare Glimpse of Shadow Bribery Market - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkZ5enFtZVJqT2tDTG9UUmJveHhJQk94bjJIWDJfa0NVSlVreFl0T2xHNkdfYWhmMDh3SndUVkl1TGxUOWtXTzZPT2dFNk9XTDVLR2lTTURTWUtqNjZUdkJTNVd0cUMzd08za3FaWEp2bmtNWlBfUWVOb0cxUnFpLTFOVm5DaXluVGJMbFNfMEJlZlZjUS1TZ0lrM3hiRGNYaFZGNTkwMWVZb3lBbGJz?oc=5",
+      "source": "Bloomberg.com",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "query": "Amazon sellers news"
+    },
+    {
       "title": "Amazon seller reveals rare glimpse of shadow bribery market - The Mercury News",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0U1X083eFBoU1Q5NmNxZm1vbm5EbnJmTFdxUHhBbFpoUW1WRlVWVzZPX21BMTl5Tk1sU1lBQXhoQnNpNC05dnpoTzNWc2ZDRmJ6ZkVqb1hqdTVEY3VoSks4dG9XVjJESFFTeXB0VE8yd2ZlOFNWb09SYmVnaVdlQmhwR0gxbE1oT2FxbnltdDF1NzdmNFlzZjdlamQ3U2t6?oc=5",
       "source": "The Mercury News",
@@ -220,9 +234,9 @@
       "query": "Amazon sellers news"
     },
     {
-      "title": "Amazon rolls out new agentic AI for third-party sellers - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNno1MXBaZ3JtY05ZWHpfU2RsV0JuU3Zlb3hlN2RiaExrSHdEbE5wNGZjZUhINUNJQkdBR0pTM0xQUFhHZjdMdmEwSGtOcDRVcjJ1dFJNU1ZqMWlzbFpDZFhUVTlGaDFpTENaRjhKSDk0YWFiX05VOUZNbVVqRGhSemt6MHpabV8xbHNHSkZwbGRWVy1XdFdGZlVUVS1iMEJCNUNkd2stYUU2TnZ6Ny1LSXZB?oc=5",
-      "source": "Reuters",
+      "title": "Amazon Moves to Power the Agents That Power Commerce - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2NDNFhhdUVjOURGdVF6Mzh0RlZ3aUlpWGlueC13clhYemx0dmlrdTRVUzNkcUNuMjdGMl9xTm1WaExVTms1dHFaZHpRdkk4cVBPRGZXNFBPQkNCdTh5cHdlYlhvSFlubktuUGotTzVacVFObTZaWnhRdTdXTFExTHYxbE5ZZDJ1WWYyTWtEWmZkcEt4Q0NWRzFoVUsyQzhYdGxaSlRlV1ROSEp0STlycWtCYmU?oc=5",
+      "source": "PYMNTS.com",
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "query": "Amazon sellers news"
     },
@@ -234,9 +248,9 @@
       "query": "Amazon sellers news"
     },
     {
-      "title": "Amazon Moves to Power the Agents That Power Commerce - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2NDNFhhdUVjOURGdVF6Mzh0RlZ3aUlpWGlueC13clhYemx0dmlrdTRVUzNkcUNuMjdGMl9xTm1WaExVTms1dHFaZHpRdkk4cVBPRGZXNFBPQkNCdTh5cHdlYlhvSFlubktuUGotTzVacVFObTZaWnhRdTdXTFExTHYxbE5ZZDJ1WWYyTWtEWmZkcEt4Q0NWRzFoVUsyQzhYdGxaSlRlV1ROSEp0STlycWtCYmU?oc=5",
-      "source": "PYMNTS.com",
+      "title": "Amazon rolls out new agentic AI for third-party sellers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNno1MXBaZ3JtY05ZWHpfU2RsV0JuU3Zlb3hlN2RiaExrSHdEbE5wNGZjZUhINUNJQkdBR0pTM0xQUFhHZjdMdmEwSGtOcDRVcjJ1dFJNU1ZqMWlzbFpDZFhUVTlGaDFpTENaRjhKSDk0YWFiX05VOUZNbVVqRGhSemt6MHpabV8xbHNHSkZwbGRWVy1XdFdGZlVUVS1iMEJCNUNkd2stYUU2TnZ6Ny1LSXZB?oc=5",
+      "source": "Reuters",
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "query": "Amazon sellers news"
     },
@@ -248,16 +262,16 @@
       "query": "Amazon sellers news"
     },
     {
-      "title": "Amazon’s new plugin lets sellers manage their entire e-commerce business with AI - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmRvUHNRSjZQYnpoM1c1c2RXTHV6cXZrUXJZaklyYVRTY1MtbmN0SzJVM1pyeG0tQUNmYk9BWkZaY3lIQVdiNWZlUWJZWU9EV2VkdjN2NXlkQU54cHQwRUVFcFJjdGZReFlNQ1l2TTV2UWtKdXFDWHA3RW9HNHZrVU1NSEtIQjdNbVF5YmIzWjcta3NGTzJCa1Z0djlfOS1kbEpDWWEtY1A4Y3VTamEydHhQbmJqQQ?oc=5",
-      "source": "SiliconANGLE",
-      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "query": "Amazon Seller Central"
-    },
-    {
       "title": "Amazon Seller Assistant Adds 24/7 Automation and Claude Integration - Small Business Trends",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbzh0ZXpMQ0xKNmhqRHIxSkRWbGNrN3hLNEFHX3lLQmJGak1qYVBsbjVJeVh1Y1JkZWhYZUpRMmd0QkhKSHhXUWxGSGRuSHFMblZvc0N1T25oODNOV2FkdXBONUMtZ2dHU3U4OEtuZmI5eXV2YjdWMFVmTjVuYXB1eVFwTW5feXVqYW5Lb25SRHNMcGpPNUxxYUNaMA?oc=5",
       "source": "Small Business Trends",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "query": "Amazon sellers news"
+    },
+    {
+      "title": "Amazon’s new plugin lets sellers manage their entire e-commerce business with AI - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmRvUHNRSjZQYnpoM1c1c2RXTHV6cXZrUXJZaklyYVRTY1MtbmN0SzJVM1pyeG0tQUNmYk9BWkZaY3lIQVdiNWZlUWJZWU9EV2VkdjN2NXlkQU54cHQwRUVFcFJjdGZReFlNQ1l2TTV2UWtKdXFDWHA3RW9HNHZrVU1NSEtIQjdNbVF5YmIzWjcta3NGTzJCa1Z0djlfOS1kbEpDWWEtY1A4Y3VTamEydHhQbmJqQQ?oc=5",
+      "source": "SiliconANGLE",
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
       "query": "Amazon Seller Central"
     },
@@ -290,18 +304,11 @@
       "query": "Amazon Seller Central"
     },
     {
-      "title": "Amazon Autos adds dealers despite sluggish sales reports - Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81TEI5MUgzYndNNzV5VlNVOTBoVnNxbHV0NG9sY0JRdThxbXAxQWtJR2FuOEhQMUdkc0pUeGVCRDBfOThMb3o4aVdkcVBYVXVRaXkzMmhuYy1QbXNjMXFsV2J4bDdEazRHc3Y4dk9NM3AwOEJkSWZjN1FFM3diQQ?oc=5",
-      "source": "Automotive News",
-      "pubDate": "Wed, 22 Apr 2026 07:00:00 GMT",
+      "title": "RX 9070 XT was the top-selling GPU on Amazon last month, while Nvidia's average card price nears $1,000 - PC Guide",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXlSOUl3THJtM19zQnlfZm9HRGVQdWpEUXJQdUtTYXhLSGZIMnhLV0hJdTdTSEdGaHRYb0lLSzhWaHJySTRjTWxiWTV3cE81U1JvVFFxa2NWUGozUXZtVDNYMy1jVXlyTFVJdmxwVGJqVU5KUk1MVFhndjlPdHZSZWZkWjQwNldYODlSQzlta1REOGk3ZGlxOTJOSnZmYlN5UG13U05oMXNtV0R1X0lrZVkwamtRSm5tck8xMnFuNlNPSm93MkV2bQ?oc=5",
+      "source": "PC Guide",
+      "pubDate": "Wed, 19 Aug 2026 07:00:00 GMT",
       "query": "Amazon sellers news"
-    },
-    {
-      "title": "Amazon Grows to Ten Thousand Sellers in Australia - Marketplace Pulse",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVXk2aTg1c3doOUZSeGtESEozWXFoeUpFSmE2NFBjMldDNE1KQ2xlWUtvZ1ZKZlBhYjF4cmRkNHhCeDFtVHVwYmd0T19TOTgwUnlpb0h3UUk2aUhLcXpVOW5BWkhuMHpueFREd0JUQ3FSeEJRaWF4S1hnUjdlaktrZGM1Z3FoNXlDdUhUYnFZbm1ZSjhVY1E?oc=5",
-      "source": "Marketplace Pulse",
-      "pubDate": "Wed, 21 Mar 2018 07:00:00 GMT",
-      "query": "amazon.com marketplace"
     },
     {
       "title": "An update on Amazon India leadership - About Amazon India",
@@ -325,18 +332,11 @@
       "query": "amazon.com marketplace"
     },
     {
-      "title": "eBay Beats Amazon For 81% Of Marketplace Sellers - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVBRdFdBYWpGc3B1WDRjQjd6SG5CU1FZUTcxUDNFVGRDRUVIc2JhdEJrcFozMjVqbk40SWsxZGtETHBPX0JhN3JKNkRTQTlNTV9GTDdqUHVYZ2lmQmJYZVNIZzIxOTNOZ0xnVE95T0dlVGhycm5oSlpGMTFKS1YzaUE1TzMwSjNtUG1PZ2V1RTJvVG5JV0g2LTF6TTVmdw?oc=5",
-      "source": "Retail TouchPoints",
-      "pubDate": "Wed, 18 Jan 2017 08:00:00 GMT",
+      "title": "Does Saks pulling out of Amazon’s marketplace reflect a deeper mismatch with luxury brands? - Retail Brew",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVJteGEyelB5aG85bUMxRFFaaEtTWkxBa0RISG9MSlBHMDR0ZUx5akFldzJRcTBkWnotbjNnSjRLZFptLW1sZEZWOE1RRG5iZzVEUERuYl9BWU50SGI0SmJMSC1RekNnbERPV2poVzd5SHR1aVA3MTNBWm8yMWprUTlpX3RxWHdPYThrQzRVUE84Zjc1eG9FZ3JnRUgtRHluRUQwVEtDSG0tREVDWnpodkt0eGlOazktaHU5V1N1OFNrYXpQY3dmR08xbGQwcUt4cnc?oc=5",
+      "source": "Retail Brew",
+      "pubDate": "Wed, 18 Feb 2026 08:00:00 GMT",
       "query": "amazon.com marketplace"
-    },
-    {
-      "title": "Amazon introduces agentic AI across the seller experience, transforming how sellers manage their businesses - About Amazon",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmJXblB2NFlQSF9zbjNfSVVHSWpBajQ3MVBGandHMmt1UGtiaFpCRFpfbUU0MWNoZ1hmWVV6RF83MzBsbnhrQ0daMVlaS21aeHprZGVZN0xXSEtULVg1U0VfVmxnTHQwVFF3YTZWY1o2TTRSS3FDT3Q4Uk94WWc2aDhrLXZNdEhq?oc=5",
-      "source": "About Amazon",
-      "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
-      "query": "Amazon FBA update"
     },
     {
       "title": "Amazon introduces AI agent to help sellers with tedious tasks - CNBC",
@@ -346,8 +346,8 @@
       "query": "Amazon FBA update"
     },
     {
-      "title": "Amazon raises pay, lowers health insurance costs for US fulfillment and transportation employees - About Amazon",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1A5QWRPbVJKeHo5ZFBrNzRBYkxELWxoWnlKNHQzQ1M0WjhLZk5GZURqdi1kVmhidF9hUlNJV05YU1N4NXZhRnFKRS02ZHlYcGEzVDlmMTdCQ0ZndDYtd0FtZ2xEYVZRZG56TG1LaTY1TlJBeGloWEtTVWw1ZHA3RFVRckZWcGM4V08wV25oeFl3cm54Yk9ibmg0Z2VYak93M2FTR3JvQ1M?oc=5",
+      "title": "Amazon introduces agentic AI across the seller experience, transforming how sellers manage their businesses - About Amazon",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmJXblB2NFlQSF9zbjNfSVVHSWpBajQ3MVBGandHMmt1UGtiaFpCRFpfbUU0MWNoZ1hmWVV6RF83MzBsbnhrQ0daMVlaS21aeHprZGVZN0xXSEtULVg1U0VfVmxnTHQwVFF3YTZWY1o2TTRSS3FDT3Q4Uk94WWc2aDhrLXZNdEhq?oc=5",
       "source": "About Amazon",
       "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
       "query": "Amazon FBA update"

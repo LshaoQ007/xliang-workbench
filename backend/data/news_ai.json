@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17 03:26",
+  "updated": "2026-12-18 02:37",
   "count": 50,
   "items": [
     {
-      "title": "Super intelligence - NIST (.gov)",
+      "title": "Super intelligence - National Institute of Standards and Technology (.gov)",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQnN0U1VjRWY5TUFWRElmZzJMZFl5VjM2UGlmanFnSnp4bzF6dnNXZnNYYkpsSk1HeWZqMk5nY2ZzRVhWdVF4LU4wWkJXUXd0?oc=5",
-      "source": "NIST (.gov)",
+      "source": "National Institute of Standards and Technology (.gov)",
       "pubDate": "Wed, 30 Sep 2026 19:12:46 GMT",
       "query": "AI model update"
     },
@@ -17,9 +17,9 @@
       "query": "Google DeepMind"
     },
     {
-      "title": "Building an Agentic AI Platform on Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRldyOHdWSmREakNkdGgwUmZLMkhWdEt1NlpPWGZmaS1JVEhNeUV0UExEUktoaTk1Q091Rmh3VjlNMnI5a0V1RmFGUmJMTmZIUi1kVTZrQ1hZZmdYcVpfNzFKUXB5SzdjbUVyWUtRZ0V6dVMtZG54MGpJSllnWnF6dXVSc2ctUnpPU25aS1pHbGhGVVU2THFmWVpXTXUwWWZORGx2cU9Qa0VSUQ?oc=5",
-      "source": "Amazon Web Services (AWS)",
+      "title": "Oracle AI Data Platform Agent Updates - Oracle Blogs",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWI3cHB6RVRoQWptemh0Wk11bEFRSXNwSHRKMVRIVkJ2ck96RVExd2tHQ3IzT1FmczN2cTd5cGZsYXNYd2NuYm5HUG9HTV9wS29oeUxkNjhwR1FnUS1oeVBrLU92ZTJ1RDVSQnNqQmNrRlFMR1B0Qm11b1hRSkw0a0VPdjR0QQ?oc=5",
+      "source": "Oracle Blogs",
       "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
       "query": "AI agent platform"
     },
@@ -38,6 +38,13 @@
       "query": "LLM release"
     },
     {
+      "title": "LLM Pricing: Top 15+ Providers Compared - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4dVE0RldwT1lSTFpaYUh5eWhacWtnc3ZnTjdBam5KRXRsdk9qSmpxU0pEVWNpWFlENV8xM2djUnJxR2FTSjdvYkVn?oc=5",
+      "source": "AIMultiple",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "LLM release"
+    },
+    {
       "title": "Alibaba's Qwen launches Qwen3.8-Flash AI model with lower training costs - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNFBiN0MydXZkUlB3UHdHb0xzNGNqVVhKdzZVMkQwalM4WWozbUxWSkZuRTljSXdfdjdOUjZkMWN2SEVRSnBXTEJwSlJfdkNqNzJreVp5MDNULVdDZ1ozSzE1YXp6dWR6MzZsOFBlRllhdlZEQmVBa1Eyb1hpQWlMWmdUaGlzeFpUZFlDZUszLU5KRG9SblF0VTNFT092TllTQnVqVlZHY2J3Uk1WblBfOUJGRmFob041dzEwRV9WaU5TWjlxbkswcTVJRQ?oc=5",
       "source": "Reuters",
@@ -45,18 +52,11 @@
       "query": "Qwen Alibaba"
     },
     {
-      "title": "Alibaba unveils cheaper Qwen AI model: is this what its stock needed? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOakhlbXhLUUd2QTdWV0ptV2poYm1PbGhOSVllUkRuSlZOSndNOEhxQjVuaW9RaldSWlpPYjU0UEczbHBoU1E3R0V4eXd6RVRSVVp3eXVjMVN0VktoeEM2aTZsWG1leFBKTXlWSWxPdDEyVGRFVV9QUW1qcUFPcmZaOGJqVWRzQkJQaU00RzdndUVMVlhkazRxOHd5R0l2MVNWWTFCZXZYbDI5WUkxaFJVTUx1dFRfbWJrNjVhaUhUZy1ndw?oc=5",
-      "source": "TradingView",
+      "title": "I Spent Hours Testing NSFW AI Video Generators. These 5 Are the Best - PCMag",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zV3VPQS1oSl91WTM1cHYzRlk3d25pVU8wU0ZDS29HM1ZLT2Vrek13TXA3THc5YVdFT2dYc3REOEFSeFRERlhFR2MtY1lHOFJOZkVkM3M5bkVUMkdDWnZnZ3pPMWNoUzFaWG9wbnNR?oc=5",
+      "source": "PCMag",
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
-    },
-    {
-      "title": "Alibaba Releases Smaller, Cost-Effective Qwen AI Model - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFN2VVNaUWE0bXJiNjQ2VWJlbngtWlpzcnY3RG44VlB1eVVhMWNiT21wYmVKSDJnQ0JkNXMycVg5bWRqQ2RIZ3E0d0hzdkEzUlNPV05aUjRUTFhzaXlNdVhVSHFXNGRuZFlPWUhEeEtKemMwdWJValR0MFpZM19OMVRpS1piVVhZWEI3ZmdJZmlDR1B5d2JMRU5DcENuSUktd01Ra0J6Zw?oc=5",
-      "source": "Bloomberg",
-      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
+      "query": "AI video generation"
     },
     {
       "title": "Migrating our Messages API to Rust - Anthropic",
@@ -73,13 +73,6 @@
       "query": "Google DeepMind"
     },
     {
-      "title": "I built an AI agent. It broke my assumptions about my own team - CIO",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTBMd3BqMkcxZTF5VXM3RkU1UVZ6czdKRmQ1ejE4OFprSnk2TjU0UmRCdVB4OWJyamFQMEgzZ0liOEJGd3pvWE9uWGZ0amk2cUNoWUFpdl9JblVOZnl4Nl9ldG5ZTExfdU5rbVJsdUNDdEw4Qk5Qc1lXcXNZdFVBTktDSndoNUktNFg1c2EzZGNYLXNNVGJ1YWNVOE9NTUhhMEEzSA?oc=5",
-      "source": "CIO",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "query": "AI agent platform"
-    },
-    {
       "title": "What to know before using AI agents for holiday shopping - NPR",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDlWaVNLMGhDTHpmeHc1MmJNNDVIcVZ0WVNDUnhyYlZlS3BGR1lGdThQYWppcW5NSkxpbXhscG4tZkttMUJqZmhRNmI2OHNYbjBJSnRjdG1fNXpxelg0dm5kTFJjOVhCQ255VWhNYmkydHpmRnlaRnh0aWFvZHhLVmVfSVBMLVh4Q2tPVUNJUjloT3NJLXFsTExDcGUzbF9TeXRxMDg0dFJJUQ?oc=5",
       "source": "NPR",
@@ -92,6 +85,27 @@
       "source": "CBS News",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
       "query": "AI agent platform"
+    },
+    {
+      "title": "Qwen Decision Model Benchmarks, Cost and Capabilities - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtUGRqdWs2LUhidXc3cWdJU21nZlNGUGtVZVlKc21HaUNFNE40TWFVbkYtRHFpcmJYaDUyN3pmVTZPMHJlbnhKRTZieWdCSlllTjk0cHY4a0lwLTR4NlJCeThYdFo3dw?oc=5",
+      "source": "Vals AI",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmxSV3M0eVdCWk9fd1VDT0k0c3NHU1pzRXN0QTVVY3dFZDNkMVdnS2xIOFRwb2VCNXdsVXh6Wm93UUhQZHZNV3RrV21wZTVYZG9tTklzZkdFRHhCS0VETjVTQlJNR2NoTUFlOE13OW9UaEluWkx2bzE2Y1BpS092TjYySDh1blE?oc=5",
+      "source": "The Verge",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
+      "title": "What Is the Best Kling AI Alternative for Fast, High-Quality Creator Visuals? - quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTF0cjR0NEtVZ3dwOXdBclZ5Y3p4WFRqclROWmlwSmNHdGJlQTVRbVVQZVhiSkVMVGdJd1FENkN1cDZUMW9sTFR1anltMDJ2bHNKTzVjYWFMZVlhdjduYy16dVNqcUxmWlZFQUlTeng5emtsOWxHdV8wVDY0eUJScU9seEVhSGIyY19KLUdWamZ6MkhtVm0yd19Sb3lUcmFhY3c?oc=5",
+      "source": "quasa.io",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
     },
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip - OpenAI",
@@ -108,11 +122,11 @@
       "query": "Midjourney"
     },
     {
-      "title": "Claude discovers a novel enzyme system with CRISPR-like repeats - Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWYlBnQ2pUUS1QR0FzcnltT1VReWcxX0o3dGw2WkFGVkNjYVZ2TXNGZ1E5QnBKdFExckhQdEJWV3oybDFZU2dZMDgzb2hZbDM4WlBQMzkzLW5idlZpMy14eFg2TDdnWnFOVnJ3RkJEejlRSC02dmliWDRtaw?oc=5",
-      "source": "Anthropic",
-      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "query": "Anthropic Claude"
+      "title": "Assort Health scores $120M series C to scale voice AI agent platform for healthcare - Fierce Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOREx2eWZCQkFpNzl2WnBsMUh3clllRFpVdkhhZ2l4Qzg1WXM4Y2tZaGhET2hNd3VQRDNIX1RHb01VbHlzX1BRV1JaMkpPMkhOdjUwb0FZa0RSS3hleGkwcndBWXZRSlI4Ul9uMm10YVQxQzFqZFFwbklkSmxtZ1IyMUhQSDJrSU05M2tvSmNlT25YeGFCUmFYWkZtRDdiRVJHZ3NjQkRzbF9IZWVobGRYVkVUeEVvQ0RGWVBMTGhSTVF4dDBLZ2hDcTdXTHA?oc=5",
+      "source": "Fierce Healthcare",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "query": "AI agent platform"
     },
     {
       "title": "Advancing Private AI Compute with secure, server-side memory - Google DeepMind",
@@ -136,11 +150,25 @@
       "query": "Qwen Alibaba"
     },
     {
+      "title": "Google expands free AI video generation in Google Vids (GOOG:NASDAQ) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU09QN1FqQlZyWmRWQUhjcmxSS0dPMG5xdFJLTU80TFNsY290QTVXNGhHZ1RBTEcxSkJaaVY4WnhUWGRQclJnNDQ5aHY1ZW5vVVJHLVV1UzliVHVkRkprY1h1TnMwVUY3VDFaek9ncHR3bWY0eVNueFN1cFloSFpQUUcwTnpYRG81d1JseW9NbjFfQTAyOXRB?oc=5",
+      "source": "Seeking Alpha",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
       "title": "Lemonade 11.5 Local AI Server Released With Completed Lemonade Router - Phoronix",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2c0V0Y0Y0d1diZlZzVHJ1eGJfMFo1d1Z5MmZ0STVGQlk1U1RIWGQyY3hvMHNBTHYtdVJ3N0hOVTAwVDBWVTl1VDhlVmdxZkp3UFlRU1pkcmdtYUU?oc=5",
       "source": "Phoronix",
       "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
       "query": "LLM release"
+    },
+    {
+      "title": "Runway Gen-4.5: State-of-the-Art AI Video Generation - Runway",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qOElKb2hXSE1TdnFGanl0N2RYYVlROEwyeTFka2ZxUkhhdlZORGl6N051RzhNbDhLUW90azBnZWZyZUp6VmNRWnhEQnBtcWdIZThBNDloR3ZHUHR5TUM0ZWtUSlI?oc=5",
+      "source": "Runway",
+      "pubDate": "Wed, 22 Jul 2026 04:16:44 GMT",
+      "query": "AI video generation"
     },
     {
       "title": "litellm 1.107.0 Compromised on PyPI and Docker: Credential Stealer and Hourly Remote Code Loader - StepSecurity",
@@ -178,6 +206,13 @@
       "query": "AI model update"
     },
     {
+      "title": "Broad access through consistent standards - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbmliRnNKTFhtVU93U2NHcUZCY2JUdW1QZ0o2RzdmTnpPMVdmOG9Sd1N4aWZCRzEyVUE4YzVmamJqYXdJWWJUWnpsM2tJNWdubU13VHQzNUtNSHJIUTZaUHk0TVViMUVtMUlHUTVEOEJyVlo3VHc?oc=5",
+      "source": "OpenAI",
+      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "query": "AI model update"
+    },
+    {
       "title": "Theta Network: EdgeCloud partners with Alibaba Cloud to offer Qwen AI models - 21 Oct 2026 - TradingView",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSGtiMklMZXl3aUVINUY5aDdnQ3VvYlJON19oa1k5aGlpQ2JSSmw5cURNVXpQV3JGdmRjcGpvT2ZJbVRzYnFzdzMxUDMtS3kwSjhJMERoVmxQOUVWb1k5TXNNTldNZl85S0dkWG5laEQyMHhEeDlNNUF0ZS1QU3Vvamd4aC1FSG94XzFSNjlPTi1CM1VLREc1NEZRZzlycXE0RWV4ZzlTcWRqNC10ZmlHel93d3R0X3ZjNXA3b2MxWThPSno4cnRxYUhjLVNqa2ZNZGxBR01QMUVhWlRoWjREWEVWMXdWUQ?oc=5",
       "source": "TradingView",
@@ -204,6 +239,20 @@
       "source": "The New York Times",
       "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
       "query": "AI model update"
+    },
+    {
+      "title": "How To Find The Best AI Video Generators - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54UEZFQXY2OU42d0h5ZzgzNEtheGM4SFNVSkVnSHhxcHBJd29yTDJYNFJoMDA2cXJQbTA0b2d3aVdkVExLRVkyem40UVQ0cG9vUndIRlVPNmk4cmRKeUFfaGhSam4zY2dKX0RhYVJfb2lWclo2ZnZhT1hRTDB2QQ?oc=5",
+      "source": "Forbes",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
+      "title": "The Technology Behind AI Video Generation: How Artificial Intelligence Is Changing Digital Content Production - Technology Org",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaGxfbVNISi0xMTEwRHN3UGxoTFhOOHZwQzliVEZxWXF3MVhUSEdyRl9aTW1iTjUyREQtczB2ZnpOdm5ILTIxX0JOQ1Y2NTlHU0xzSTZvbUh5cUFRS0VMY2JMaDJQcUdvN0w3WFNBeVl2dmhRTVdOaHc1QVR5SjNvcXotMEpoYTZwaGJxX0w1SE5YdkQzd2J6eVJfNHc2anktbXNpLVdMVmlDZW9oTllnWHhoWGhpQ1BXQkJ4ZTRMZ0JQZkVqemVtNXBESTVnQU93TmhxaXpuTGY4LWN5ajZLWg?oc=5",
+      "source": "Technology Org",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
     },
     {
       "title": "Xiaomi stuns with new MiMo-V2-Pro LLM nearing GPT-5.2, Opus 4.6 performance at a fraction of the cost - VentureBeat",
@@ -234,39 +283,25 @@
       "query": "Midjourney"
     },
     {
-      "title": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDVPRF9tVkFNMXBoSWluazJEZ1g1V1lTWXR6UEhDY0FaUU9XcFdqd0I1dWxrM3htanBWYks1SlRfNkxsU2RZcGsxbllRT3NFU1otZVNXUGN0a042OUpsOXVZWnhTNFY2VHNEdVBjYXlNR0swbnNsbzdDbTVOVDVDUC0tZC1ZamdKbGJaSmJ6T0xKQXZBc3BrQmFCa1NZcjlodW44?oc=5",
-      "source": "Yahoo Finance",
-      "pubDate": "Wed, 16 Dec 2026 23:48:35 GMT",
-      "query": "Anthropic Claude"
+      "title": "Midjourney is betting its next act on a full-body ultrasonic scanner and a spa chain - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3pvSUp6cmRDeEthdWNDZW5vV3ZwUDM3ZUQ1VkJlMzhyZzJNLUVsRnc3UF9GZFBFWDJlM2pxcnNIMC02eHN2NVE0NmxZSFg5TFdlN29lU29nc3VTbldodGdqV3hXdWVNRVg4U0I4MkdSMURrQ3ZiLUdSYmZxbWo5ZDJtS1pKQ25LYncydHdKei0xd1g1TzhjbkZKUk5ldEVLajN0NFJRYl8xTnB4NjdCLVBB?oc=5",
+      "source": "Startup Fortune",
+      "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+      "query": "Midjourney"
     },
     {
-      "title": "OpenAI, Microsoft Sued Again by News Outlets Over AI Training - Bloomberg Law News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2VpbjNHODJlZjA0Vk9XWEdrXzdYOU5jdXhXMzhJM1NTVlZMZVU5ZnhxRjliTUc4cXVJVTRlb3RqYjczeThjSTBrcWNRQWI2a0RmU2JoMmpPQmRWQ3pMSXdYNTcwOWx2bDhHVElLMXFDN0pQU01DcnlyQTZXblcxMUFEQjNCV01qbVYxQ1FwMjVIWVN4Y2RTcGRRbW5ldw?oc=5",
-      "source": "Bloomberg Law News",
-      "pubDate": "Wed, 16 Dec 2026 23:45:00 GMT",
-      "query": "OpenAI"
+      "title": "Why Your AI Video Generation Gets Stuck (And What to Actually Do About It) - HackerNoon",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeWZpak93b1JZbFY0WWhfMHJpSkJNd3J5QXhVLWxMZExHTDlSRGxMZnZMc2M5RlExcDhKV0ZZX1JSV3FDZDlRRF8yV1p6aGtjLURtMFVPUGk2X1JPXzRVZDdONHBPeFpjZExlYW1ueS1TNzBQWmVpTS1NcEo2ZlVocTBLNERja1lFZWF4YXFGWEhiSEQwczE4T2xGdw?oc=5",
+      "source": "HackerNoon",
+      "pubDate": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "query": "AI video generation"
     },
     {
-      "title": "OpenAI held 2026 Community Grant Ceremony - WSAV-TV",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmVaRVF1cjhRR2Jmb3d3S0R1eWNpR1ctYkkxaTNEd1pOQXRLU2hZOEN6VW1jV04wcWFjcnZZRVN2bVdESHpfWEdlU0pEOUZnNFlyb09KRko0VVdVNUx2cE9uek9uRnNRTDQ3X1czX3NCT0xYSkdSbkd1UEhrRUZkQTJOR2p3Z9IBiwFBVV95cUxQNHJzTWtpX0otaGRUUTc3Wnk4M0NaZ0k3Vm4yTUZKRDdsbVRyMVllYnhuNVUyMVF1ZDk1YWpGcmVzZVkyQ1hhV3dCUXZ5WlhCSUdCVlM4LTJ2RkFoYkdHdHF5QXVwakJ3WnBDZXVoMF9HZ21FU1dva21MWi1SRFBuQXBUX3J5OU9ialFB?oc=5",
-      "source": "WSAV-TV",
-      "pubDate": "Wed, 16 Dec 2026 23:34:15 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "DeepSeek Harness' new Creator Mode creates plugins from prompts - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42S1N3NlBTRjBLVlBsbk5FOGNLWUpfYm5rNVhwNUFSdldTNTB6d3FrOFFJVUlhTlVXOW1sSVBSS2RLRWZIanNENEMtVW9vZlJrS3hrMjRfdlR1SUpKdHhGaENzNkVJdw?oc=5",
-      "source": "Mashable",
-      "pubDate": "Wed, 16 Dec 2026 23:17:39 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "Google Agrees to Let Schools Use Search Without AI in $1B Settlement With FTC - CNET",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajhWaWpEelZ0SWhFSkVpek5TQklIVGRQWG1jZlVJUmF0a2ZMOS14RFhSQlJIaVNNamxMX1JjWl9Nb0I3NEV6UWVnQmxjSlRNQ2ZJa2V3XzhVdklnMXZHQ0gwcmcyUTgyeElHTTlTNGVUTU5DME00UHpLZy14dDA5bGtBeFJWWm5pbThadlhuemFSNmlULWE1bzlCS2M?oc=5",
-      "source": "CNET",
-      "pubDate": "Wed, 16 Dec 2026 23:16:00 GMT",
-      "query": "Gemini AI"
+      "title": "DIDWW Simplifies AI Voice Agent Connectivity with SIP Trunk Setup Guides for OpenAI, xAI & Vogent - The Fast Mode",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObjJ1UjNMMm1oWm9yVFdGU21MeldkdmVPbjBPc19nY2RIUHRLNndkeXIycURIOEhKOUxfQVZIZWVqZmRsTHRrVDIwRlA2UURoRXd6Z25tdVdDV2hyazk3d2N6RUR4TjRaTEUxVWV5cDNrYVJERUs3RUFJZ0FIb0hLSVRSejdSRkVNV0dJRmxBcFZCRFZESGdKbHZZeWFKd0dZcXN5VlAzcW1WOHpZRVNVRWxkVk51N3dTRi1IZmtheS1aUTFQQzl6UXcyM1RubkFJbVBLNGJWRlBoQ2JQOXFhYjhHdw?oc=5",
+      "source": "The Fast Mode",
+      "pubDate": "Wed, 16 Dec 2026 23:37:36 GMT",
+      "query": "AI agent platform"
     },
     {
       "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time - The New Stack",
@@ -276,13 +311,6 @@
       "query": "Gemini AI"
     },
     {
-      "title": "Kentucky joins lawsuit against OpenAI, Google and Anthropic - Spectrum Noticias",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZWd2VVFSOGtBNndwWkRnZm1kTHNkQW95b3ZCb2I0VTAtWXZPYWZXNi05THFGU240bkxkVEFaZy1HLWVzUms3Y0hpc3VNaTRSNHdBQ2VZdW1qUHBlM3Y2NU1RWVZveHpUNFcySjFIdGRILWZoQzlva3NJZGFvV2Qzd3V5Nk1sZ3BQ?oc=5",
-      "source": "Spectrum Noticias",
-      "pubDate": "Wed, 16 Dec 2026 23:01:00 GMT",
-      "query": "OpenAI"
-    },
-    {
       "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
       "source": "Reuters",
@@ -290,60 +318,11 @@
       "query": "OpenAI"
     },
     {
-      "title": "OpenAI’s GPT Can Rebuild Shredded Papers, Guess Passwords, Some Users Claim - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmtyYnIwR3lGOFlqS2RwMTJuNjMxZW14dzlDTW4tcERpem9sQVlsRVg5OUNQamc0bU1YMjZzQnFIYkh0X0FwQUc3aE5vcnJuUDZ3WkhEemtPd1RvQlJRb0F4d0FVbDFQMWhtQk9tUXdRcHFZWjV1T01iOUNvRXd3a0tBZjYxS1F6bm9oU1JBM0NDekRIZlBYWW8zaDlmOVZIbnRsX0l0N19fUQ?oc=5",
-      "source": "Newsweek",
-      "pubDate": "Wed, 16 Dec 2026 22:58:00 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "DIDWW Simplifies AI Voice Agent Connectivity with SIP Trunk Setup Guides for OpenAI, xAI & Vogent - The Fast Mode",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObjJ1UjNMMm1oWm9yVFdGU21MeldkdmVPbjBPc19nY2RIUHRLNndkeXIycURIOEhKOUxfQVZIZWVqZmRsTHRrVDIwRlA2UURoRXd6Z25tdVdDV2hyazk3d2N6RUR4TjRaTEUxVWV5cDNrYVJERUs3RUFJZ0FIb0hLSVRSejdSRkVNV0dJRmxBcFZCRFZESGdKbHZZeWFKd0dZcXN5VlAzcW1WOHpZRVNVRWxkVk51N3dTRi1IZmtheS1aUTFQQzl6UXcyM1RubkFJbVBLNGJWRlBoQ2JQOXFhYjhHdw?oc=5",
-      "source": "The Fast Mode",
-      "pubDate": "Wed, 16 Dec 2026 22:57:58 GMT",
-      "query": "AI agent platform"
-    },
-    {
-      "title": "Where is Gemini 3.5 Pro? The case of the missing AI model. - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2aTNiejdCUW45NDE1Vmp5OWt2VHptYnA5dnlYUHdRczh4Y0lPLVBwV0tyeFhjOXlkN2FqTWFESzFnVVQ1aGVnRWFycDZDSy0xeVFRUURWRmtwZ3JqX0NDc09ZVHd0d1dxTmx6Zm1B?oc=5",
-      "source": "Mashable",
-      "pubDate": "Wed, 16 Dec 2026 22:46:39 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Anthropic releases figures: 43,000 AI agents write over 90% of code and lead 26% of research - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHEwQjV5WHZza19kTUZGdzVieFBoNWtPd25UMjZRZUlWa1B5S1FreF9zbzM5eEZKODRNd29UYzJQTDFxTGRYdGRwdW1zVnNuenA1OERkUXBlME9zeVlsSXU3Y3AwNkFGYVRsamVlZ29KX3VJUlVOdWMxbVNDWDZaQ2dGaw?oc=5",
-      "source": "Nacionale",
-      "pubDate": "Wed, 16 Dec 2026 22:30:00 GMT",
-      "query": "Anthropic Claude"
-    },
-    {
-      "title": "Anthropic: When Growth Becomes A Matter Of Survival (NASDAQ:ANT) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFRkcFVUYU4xT2NGOEhZOF9TdXo0RnU1Vjhhc0JESmFrUFh2Q3ZXeEJLWW1UcExuSy1yM3MtUS1JTkZGRC01RXpJcl9ULTlfQ1VNMHRBZDZWWkdNNE9OamVqeUpVQk9NZVkwcWx1YW5JSG5Kc2hQT2RMcGx6bDE1YW5YbTl0aGpvUEE2YmNkeWI4T1ZWSkE?oc=5",
-      "source": "Seeking Alpha",
-      "pubDate": "Wed, 16 Dec 2026 22:29:15 GMT",
-      "query": "Anthropic Claude"
-    },
-    {
-      "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
-      "source": "SiliconANGLE",
-      "pubDate": "Wed, 16 Dec 2026 22:29:00 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Google settles with FTC for $1B, allows parents, schools opt out of AI mode for children - WBMA",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSTZacUhoODBlYjY4NHRfaGw0RnJQN1otYmRROEk5V3R2QkNaT2lodXZoWG9La0ZkS1lwZUVIYTdaNmVGZXh2ZVRzSGJGcHZwUHVZVGR2d1Y4Mkd2bnlYRHpCb2pPci1hcWVKTUNJU1c1dEpCRWFJTlBYbWozQ05fWjVYWXRLR1U5cE1HOUd3VkRLQXdWWEM4dkl2aG5yckRJR3VXOUNrd09JZzRJTEFkU2ZlOVVOMURUWDNzOHMtQmZCSWdDdnAyaFBMUG8tN0JST3hoYzdQdDUtV0NfNWRBd2xR?oc=5",
-      "source": "WBMA",
-      "pubDate": "Wed, 16 Dec 2026 22:23:29 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds - Semafor",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjZQX25fRUVNUmF1VDloeWR5d1BYdzNqU1pEZEppVGRkQ244R3VEQl85NnltTnl5a1JSVUx4RHNzazgyOFdZZ2hBS1lPVnRJbzV1S01pUlgwYkg5eHBQTGNGUHpXdFB2YndWcS1pUWlLWVhIaEtDcExYUGVxMVVqS1g3TGY0Nk5lLWttbHRmSnllZEZGLU1kb3hZS2cxelpTblJRb2M2cw?oc=5",
-      "source": "Semafor",
-      "pubDate": "Wed, 16 Dec 2026 22:23:00 GMT",
-      "query": "OpenAI"
+      "title": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs - TestingCatalog AI News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzNnNE5ZVmFpNmZ4MmhxYV9Za01vOGFpcXN4OHRHVkF0dDVxX19vWVVOaTlUb2kyc3JDZlN5am9IOG5OTUQyZndrVVdaR0tWQWVGNHFVTThZejJQRFVsN1JiSVBlbkMxYWdoa2RIc1ltU0J2WlRMdU9qd0x5Z3lENkppMkhPdXZ1R1hSLWNnTGdXdjRYMm9v?oc=5",
+      "source": "TestingCatalog AI News",
+      "pubDate": "Wed, 16 Dec 2026 22:59:32 GMT",
+      "query": "AI video generation"
     },
     {
       "title": "Tech Giants Fight Over AI Agent Access in 'Land Grab' War - 조선일보",
@@ -351,6 +330,27 @@
       "source": "조선일보",
       "pubDate": "Wed, 16 Dec 2026 22:16:55 GMT",
       "query": "AI agent platform"
+    },
+    {
+      "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+      "source": "Reuters",
+      "pubDate": "Wed, 16 Dec 2026 22:11:43 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Google Debuts Gemini Model to Counter AI-Powered Cyberattacks - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3hsSjZZdFFSbll6QzFxQlY3c21uN1FIRkZPQlBoUFRXN190MjUxUzFQaDZLNWNSeUdfb2ZTYllyZDQybVA1bEI2dXV1bzlqYUEycVZWblF6eV9vOFliMUlGX0lpaFJZYUpQU01weFBnVThncGNkejZvazlVM2tLWWlQM2ZZLTY5Rkw5ZzdCN1AteU1zeFEyWnJmOFg3dE9DWndiRHpjdllvVlRiTGYyZkJ5VVBnc2JLYUt3?oc=5",
+      "source": "PYMNTS.com",
+      "pubDate": "Wed, 16 Dec 2026 22:01:44 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWowZDEyLXlpcDJHUXhLdmFNUTViVUlxdmlodlBoR21ETTNmc0k5ZmVlRVVNY2E4M2hqMVpEcFpLU3NHbzdhR0luRDQ5V2JjaFhELUFvT19YTDZGQmM1N1g3WU9NbFZZNTdfa0xIWnA0Nmd5amlzd0ltdW1BdTFHbVNrcFF3Uzg4VzBJUzkwVHNKV1FmM2lRNFB3?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "Wed, 16 Dec 2026 21:12:21 GMT",
+      "query": "Gemini AI"
     }
   ]
 }

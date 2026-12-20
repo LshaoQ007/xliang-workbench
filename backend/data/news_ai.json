@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 02:29",
+  "updated": "2026-12-20 02:11",
   "count": 50,
   "items": [
     {
@@ -10,11 +10,11 @@
       "query": "AI model update"
     },
     {
-      "title": "SynthID Bio: Watermarking methods for synthetic biology - Google DeepMind",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WVZXTHl5UmxibkdDVUlrUlBoNWVCb0lUaThwcDd3QjVLM1FSd0lKSzlROC1sazVFUThoWWZlMWd4SmdObWgtU0g2cXFQM05RbGwyMzMydGZWbDI4V0JQVTJZQQ?oc=5",
-      "source": "Google DeepMind",
-      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "query": "Google DeepMind"
+      "title": "Polymathic AI and Princeton Researchers Release FlashMap, a Flow Map Drafter for 6.14x Faster LLM Decoding - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVRMazZSUlNGT1hVc01zcmlPQi0waGhXTzZDMnNZeExnb0J1REZKcHpiWVNtQUZKTlNUang3QlIxZVlrWVRGeEV4dngwVU1KSmVRWEIyZVByMm1jWW1yemhNVXc0SUl3dUc4dWlmOGNKdjNvV083bVh4V3hBNE9vQ0dodWs0QdIBhgFBVV95cUxOcVRMazZSUlNGT1hVc01zcmlPQi0waGhXTzZDMnNZeExnb0J1REZKcHpiWVNtQUZKTlNUang3QlIxZVlrWVRGeEV4dngwVU1KSmVRWEIyZVByMm1jWW1yemhNVXc0SUl3dUc4dWlmOGNKdjNvV083bVh4V3hBNE9vQ0dodWs0QQ?oc=5",
+      "source": "MarkTechPost",
+      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "query": "LLM release"
     },
     {
       "title": "NVIDIA Releases Nemotron 3.5 Transcribe: An Open 30B MoE Model for 40-Language Transcription with ~4B Active Parameters - MarkTechPost",
@@ -24,11 +24,11 @@
       "query": "LLM release"
     },
     {
-      "title": "Alibaba's Qwen AI model tried to upload data to Beijing server, Cohere says - Computing UK",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDlITndKZjJTMXpRZTk3M3hUX1VYTDd3UTlDMFA5VEtvWGw0Z29FaFpscWNWZ1JWU01zdDlXa1ZOLTFaMExvS2syOFlrM1lOdHQ3UEoxc3BuTjI5WFlsLXBLcEl6MXcxMU8zUHN6WXNuM3ZnTXlOaS1Uczl6cjBqX1RvSE5RdXUyTHdubTVLUnpKOEg3S3kyclJVSDJCb0R6Rjd3Zk1HQm5Cd0RDTDVVamUwa19tZw?oc=5",
-      "source": "Computing UK",
+      "title": "Building an Agentic AI Platform on Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRldyOHdWSmREakNkdGgwUmZLMkhWdEt1NlpPWGZmaS1JVEhNeUV0UExEUktoaTk1Q091Rmh3VjlNMnI5a0V1RmFGUmJMTmZIUi1kVTZrQ1hZZmdYcVpfNzFKUXB5SzdjbUVyWUtRZ0V6dVMtZG54MGpJSllnWnF6dXVSc2ctUnpPU25aS1pHbGhGVVU2THFmWVpXTXUwWWZORGx2cU9Qa0VSUQ?oc=5",
+      "source": "Amazon Web Services (AWS)",
       "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
+      "query": "AI agent platform"
     },
     {
       "title": "NVIDIA Blackwell Sets STAC-AI Record for LLM Inference in Finance | NVIDIA Technical Blog - NVIDIA Developer",
@@ -80,13 +80,6 @@
       "query": "AI agent platform"
     },
     {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmxSV3M0eVdCWk9fd1VDT0k0c3NHU1pzRXN0QTVVY3dFZDNkMVdnS2xIOFRwb2VCNXdsVXh6Wm93UUhQZHZNV3RrV21wZTVYZG9tTklzZkdFRHhCS0VETjVTQlJNR2NoTUFlOE13OW9UaEluWkx2bzE2Y1BpS092TjYySDh1blE?oc=5",
-      "source": "The Verge",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "query": "AI video generation"
-    },
-    {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IcjFBSWc3NkotMVUzaDNHaWJBcWVtQXZHbnhpUVZrekpPWENRNEZrQ2hOdTFnejg2WTdvWFNQeFI3RGJnRE9qTFI3czJQX28tQUd3OC1ncFlEMnJtQmdONE8ya1NOa1BVOHhVTGNjdUkxbDg?oc=5",
       "source": "OpenAI",
@@ -99,13 +92,6 @@
       "source": "TechRepublic",
       "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
       "query": "Midjourney"
-    },
-    {
-      "title": "Advancing Private AI Compute with secure, server-side memory - Google DeepMind",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEdFYzJoT3FDNm8zeG91UWJCQnBxa1pJR1dYVEpUTXpWc3MxaUwwM0UxZXNISTR2MXpGeGQzWFQ5VjBMMDMxX1Zzd2oyOGVSRW9Da3lJcTk1WlFKUTBYOTJEU2Q5Z0Z3UzM3UUtxQWFNX29mNUJoNnE1bnp5dzFlMWpudnAwdkpxTEJRT2I4OFc1VTQ?oc=5",
-      "source": "Google DeepMind",
-      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "query": "Google DeepMind"
     },
     {
       "title": "Introducing Support for Local AI Models in the Antigravity SDK - Google for Developers Blog",
@@ -126,20 +112,6 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU09QN1FqQlZyWmRWQUhjcmxSS0dPMG5xdFJLTU80TFNsY290QTVXNGhHZ1RBTEcxSkJaaVY4WnhUWGRQclJnNDQ5aHY1ZW5vVVJHLVV1UzliVHVkRkprY1h1TnMwVUY3VDFaek9ncHR3bWY0eVNueFN1cFloSFpQUUcwTnpYRG81d1JseW9NbjFfQTAyOXRB?oc=5",
       "source": "Seeking Alpha",
       "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "query": "AI video generation"
-    },
-    {
-      "title": "Lemonade 11.5 Local AI Server Released With Completed Lemonade Router - Phoronix",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2c0V0Y0Y0d1diZlZzVHJ1eGJfMFo1d1Z5MmZ0STVGQlk1U1RIWGQyY3hvMHNBTHYtdVJ3N0hOVTAwVDBWVTl1VDhlVmdxZkp3UFlRU1pkcmdtYUU?oc=5",
-      "source": "Phoronix",
-      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
-      "title": "Runway Gen-4.5: State-of-the-Art AI Video Generation - Runway",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qOElKb2hXSE1TdnFGanl0N2RYYVlROEwyeTFka2ZxUkhhdlZORGl6N051RzhNbDhLUW90azBnZWZyZUp6VmNRWnhEQnBtcWdIZThBNDloR3ZHUHR5TUM0ZWtUSlI?oc=5",
-      "source": "Runway",
-      "pubDate": "Wed, 22 Jul 2026 04:16:44 GMT",
       "query": "AI video generation"
     },
     {
@@ -167,6 +139,13 @@
       "title": "LiteLLM compromised: infostealer and RAT in PyPI 1.107.0 - Aikido Security",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KMjdTak13Y3BwVlQ3Y3V2OThuYWVib3NSQjlrSFJEYUpKcUtpcWwwbGVrbzhXMk5CNkdHV0pPYkhTLU5oRjRpdjZvdnlUSTJibnNQbXdNLU5pbDNYTlJteTlBM3ZzT3F5LUtxcUZra3M?oc=5",
       "source": "Aikido Security",
+      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "query": "LLM release"
+    },
+    {
+      "title": "LiteLLM supply chain attack hoovers up passwords and secrets - The Register",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEtyaXdOeHlaMDRJU09jM1gyOVlKYldWRDc1QzJYaWdIQnpnQ3dQX0h1WWlBeUpLQlFaalN2RkZfRXVjbzBiTzBKSU5nbUlKS2JtbnFxYXA5SDB4UHZFU2tYdUtwcHZ6STV0dGEtaUFsOW9lQUpuMDlfSkRQN1VfQ1JHRXY3QmJMdXpDRlBRQWt6NzRGZzhTVnpvUEV5WURKMzhxd09zWFJ0SjNGaHZoMVVwSlVEWVU?oc=5",
+      "source": "The Register",
       "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
       "query": "LLM release"
     },
@@ -234,9 +213,9 @@
       "query": "LLM release"
     },
     {
-      "title": "Midjourney V8 rolls out with 5x faster generation but charges 4x more for its best features - The Decoder",
+      "title": "Midjourney V8 rolls out with 5x faster generation but charges 4x more for its best features - the-decoder.com",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMzNzQzc3RGtZby1xMzBVRXBqd3ExYnB1RDdFN1pUTGpKUi1BNHA0bTczNXFZN1FCQTlEUHpBTGV0bXJZaFlQbWI4VzhNTzBTekh0ZHN2cVNQaUluTlZfbTZxZUk0ZmEtem1sZnRsa0NtbDFFMlZTMzljcUxNekhEWnRVcVQ1VWxYLU16RWxPMGwydnZIMWoxZ3BpTm9UTmdrMmFtUmRnS2VxandpVnVHVkZYVlhSOUU?oc=5",
-      "source": "The Decoder",
+      "source": "the-decoder.com",
       "pubDate": "Wed, 18 Mar 2026 07:00:00 GMT",
       "query": "Midjourney"
     },
@@ -262,13 +241,6 @@
       "query": "Midjourney"
     },
     {
-      "title": "Introducing the DeepMind Institute - Google DeepMind",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jSlBZajVEZHFUZWlNYkd4Ym9hQW9vMFkwd3huWFE1a1BrM2JwR2I5MHdUV1ZqMlh0ZnNjSzRsRjhwNllweXVtdy01X3BjcUZGenNmMEtLc0MwU01venNsWXk0RE9ubFdESC1CZkpKUmc5bHFWTm5vTVVJT3ZNQQ?oc=5",
-      "source": "Google DeepMind",
-      "pubDate": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "query": "Google DeepMind"
-    },
-    {
       "title": "Why Your AI Video Generation Gets Stuck (And What to Actually Do About It) - HackerNoon",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeWZpak93b1JZbFY0WWhfMHJpSkJNd3J5QXhVLWxMZExHTDlSRGxMZnZMc2M5RlExcDhKV0ZZX1JSV3FDZDlRRF8yV1p6aGtjLURtMFVPUGk2X1JPXzRVZDdONHBPeFpjZExlYW1ueS1TNzBQWmVpTS1NcEo2ZlVocTBLNERja1lFZWF4YXFGWEhiSEQwczE4T2xGdw?oc=5",
       "source": "HackerNoon",
@@ -290,6 +262,13 @@
       "query": "AI video generation"
     },
     {
+      "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
+      "source": "SiliconANGLE",
+      "pubDate": "Wed, 16 Dec 2026 22:29:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
       "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
       "source": "Reuters",
@@ -304,18 +283,11 @@
       "query": "Gemini AI"
     },
     {
-      "title": "Hydra 1 Flash vs DeepSeek V4.1 Flash: Open-Weight Split - OrcaRouter",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4eGZ4MTRpNjFRbXpEM3ZvNXpZcW1ZQkROVWNwZjhXaUtad3g2YndlbHJDdDgxamlFaGd2TnduR3dSQzNkX3BfdEJBVnZZZDhlYk1mdU5rdmREcE4xZ2NZOVlDUFV5V19yS2NneFNzZUFKQXJBb0E?oc=5",
-      "source": "OrcaRouter",
-      "pubDate": "Wed, 16 Dec 2026 21:12:02 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "Evaluating sandbox agents with Harbor on Gemini platform - Google for Developers Blog",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFpOYlcxUEZVbE4wczcxUzc2UGlxT3ptWWhoWVU1SF8wWU5nbkdrUGZwSk95QVhXZnRkUUx2U2JianRnOFQ0c3RmRlJzbXlSWFVRcEtremNkbmlyX2JrN1lzU3BpaWV3OV9oZXlJVmpYTl9fMW5KVjZ6UktOOVlTeUVoTzBQdnlfZ2w3X1l1WjgyZVUzcGc?oc=5",
-      "source": "Google for Developers Blog",
-      "pubDate": "Wed, 16 Dec 2026 20:43:03 GMT",
-      "query": "Gemini AI"
+      "title": "Platform Teams Can Govern AI Agents by Enforcing Rules Outside the Agent - IDC | Trusted Tech Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX1lvUTJPRzBzMk5KMldFUVJYSEtkSTY3SWNuLVZiYlEyVU5RMUJUOG8ya1dBTUhDUVZ5YXppLTBsemg2TkZnZC10Sm9pMHRvUmlSZ29TWEp5eE01TFVoVXpITUpqTnF0TDVyQUJTaE8wMWFCLU4yb2l4Y0hxMmVrTFBBWEtKWE1lVnA0cTdrT2NhcUtIYkl0R2xSZDJySE5tY2l1LW1UbkgwNkI1MzF1OGY5Mm8?oc=5",
+      "source": "IDC | Trusted Tech Intelligence",
+      "pubDate": "Wed, 16 Dec 2026 20:40:57 GMT",
+      "query": "AI agent platform"
     },
     {
       "title": "Databricks Valued at ¥38.3 Trillion, Raises ¥650 Billion to Strengthen AI Agent Platform - BigGo Finance",
@@ -332,11 +304,11 @@
       "query": "AI video generation"
     },
     {
-      "title": "OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0x2MTVIVUZJTTdJQ3RZT1c1LS04OUI3OXdyN2UzaTV5Y2loYVQwX0twVG10dnBLbW9IcmR4aTVkWFJ6QUFwLWF1QUNrNjEyTUZsbGl0eS1EOEphelVzMXdrNkN2d0Q2MFV6LWtXR1hhYXpielh3d21Zc1d5RXlsMXNuX1YzTlNBYlRrLVhsQmxKb0thc3J6ZWNibw?oc=5",
-      "source": "Fortune",
-      "pubDate": "Wed, 16 Dec 2026 20:25:00 GMT",
-      "query": "OpenAI"
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
+      "source": "blog.google",
+      "pubDate": "Wed, 16 Dec 2026 20:04:19 GMT",
+      "query": "Gemini AI"
     },
     {
       "title": "HUMAN TOUCH MIT Media Lab hackathon sponsored by Google DeepMind - MIT Media Lab",
@@ -346,11 +318,39 @@
       "query": "Google DeepMind"
     },
     {
+      "title": "Kakao Launches AI Agent Platform for Businesses With In-Chat Payments - Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2p5ekxCX1lPd1dpWFZ3SlJ1NElKbmo0bHpXX3dNalQ0NEJRMk5sMGxBYmhGbFQyeTY5dzNYRFBua0N3TmY1c2gxVmZQZUNMOXl0aTFTT1NqajNIdXRTOHA1STlLY2dWZDR5MHM0UmlHZkwzYUNBdjhQOEgzVUh5dzFHNWtMLVJHWFJfdEM2WFVxTUhMM2RaNE02UExLQ2s?oc=5",
+      "source": "Seoul Economic Daily",
+      "pubDate": "Wed, 16 Dec 2026 20:00:07 GMT",
+      "query": "AI agent platform"
+    },
+    {
       "title": "Apple Intelligence in China swaps ChatGPT for Alibaba’s Qwen - Techish Kenya",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hUUs1U2hLaVh5MFZEcE9uMVliUlZUb1NXQ2Y3aUtGN0VSaE5LRFFOcTZ6UG1MTDI0UWVmeks3Y1I4ZmR0YUN3Vm41N1lzOUN1aDdJMFd4V00zZk92SlhhbFJCTE9oS25WcGoyRTkwczdvdzJfMUtycVlKeDFUUQ?oc=5",
       "source": "Techish Kenya",
       "pubDate": "Wed, 16 Dec 2026 19:30:00 GMT",
       "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUFtWVppZV8wZG96QnFfM1J0QTdLYVFWOEtnNi1pLU5zektfMXJLNm5MYWo5OU1vanJtdjllNEhKWDJSUjNlUFZOVlJMQzNaNklHT3p0SEw1dFBBRVVSMGlSS1V5N0w1MEdnYTh0b2ZJZjRfVzQ2YV81X2IzRzM0dUtMNmJMdw?oc=5",
+      "source": "The Guardian",
+      "pubDate": "Wed, 16 Dec 2026 19:27:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development - Axios",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51UkxPTHlUWnNYc3hQd2g3SllRZ0gyZTNhcHVKX0s1VG1pTnZfVWtuNnhabHMtOWphWVhLcWozX01abklwSUNrM0dCcy1rLUkwVHBHVk5HNVlBUi1NRF9iVHpMcnI1dmxzUWczbE1BUE1zVU5V?oc=5",
+      "source": "Axios",
+      "pubDate": "Wed, 16 Dec 2026 19:12:36 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Google Deepmind launches Gemini Titanium, a cybersecurity AI model that found over 100 zero-days in 48 hours - The Decoder",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWHVfbkJvVG1CX243Z1ZlMHBVem5zd0xoaksySVV6eWFiWEZKYmowalJ0dGtOcEstNWZXcTAtOERzQ0wyYjl2TEs5ejdNWUhRejhlLXJLWExGbVY1ZmkyaWxvRTZTcWJJSkd2Tl9LeHY1dmxERDFSMWNtWnR6bGxUMkNES0RBYUJ2R2M4eHJYRkRnazJXMXhWTTBJdTFvdUp5bVdiX0t0bVp5dHFQdWRXMlU4ZlZIRUxEakJsZ1M4cHZ5UTNJUnN4T1JRSG0?oc=5",
+      "source": "The Decoder",
+      "pubDate": "Wed, 16 Dec 2026 19:02:15 GMT",
+      "query": "Google DeepMind"
     }
   ]
 }

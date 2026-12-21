@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 02:11",
+  "updated": "2026-12-21 02:29",
   "count": 50,
   "items": [
     {
@@ -12,13 +12,6 @@
     {
       "title": "Polymathic AI and Princeton Researchers Release FlashMap, a Flow Map Drafter for 6.14x Faster LLM Decoding - MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVRMazZSUlNGT1hVc01zcmlPQi0waGhXTzZDMnNZeExnb0J1REZKcHpiWVNtQUZKTlNUang3QlIxZVlrWVRGeEV4dngwVU1KSmVRWEIyZVByMm1jWW1yemhNVXc0SUl3dUc4dWlmOGNKdjNvV083bVh4V3hBNE9vQ0dodWs0QdIBhgFBVV95cUxOcVRMazZSUlNGT1hVc01zcmlPQi0waGhXTzZDMnNZeExnb0J1REZKcHpiWVNtQUZKTlNUang3QlIxZVlrWVRGeEV4dngwVU1KSmVRWEIyZVByMm1jWW1yemhNVXc0SUl3dUc4dWlmOGNKdjNvV083bVh4V3hBNE9vQ0dodWs0QQ?oc=5",
-      "source": "MarkTechPost",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
-      "title": "NVIDIA Releases Nemotron 3.5 Transcribe: An Open 30B MoE Model for 40-Language Transcription with ~4B Active Parameters - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbGtzNlhuY2NMRG0zdXQyRGVuQk5ick5rdEZMQktXaUpDYWJCN0Q2VGpydGlLY1hwNV9Pb1ZhYVN5MnVQZGJINjNrVVFOXzJhS2htX3ZrNHg3VzFhX0g1UXJiQ2NPT3JTZVk3b1RmaXdqSVdtTTc4OWhwUUtxRGhFcldHUFF0eHd5TnpFejZmNFPSAZABQVVfeXFMUGxrczZYbmNjTERtM3V0MkRlbkJOYnJOa3RGTEJLV2lKQ2FiQjdENlRqcnRpS2NYcDVfT29WYWFTeTJ1UGRiSDYza1VRTl8yYUtobV92azR4N1cxYV9INVFyYkNjT09yU2VZN29UZml3aklXbU03ODlocFFLcURoRXJXR1BRdHh3eU56RXo2ZjRT?oc=5",
       "source": "MarkTechPost",
       "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
       "query": "LLM release"
@@ -52,11 +45,18 @@
       "query": "Qwen Alibaba"
     },
     {
-      "title": "Alibaba unveils cheaper Qwen AI model: is this what its stock needed? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOakhlbXhLUUd2QTdWV0ptV2poYm1PbGhOSVllUkRuSlZOSndNOEhxQjVuaW9RaldSWlpPYjU0UEczbHBoU1E3R0V4eXd6RVRSVVp3eXVjMVN0VktoeEM2aTZsWG1leFBKTXlWSWxPdDEyVGRFVV9QUW1qcUFPcmZaOGJqVWRzQkJQaU00RzdndUVMVlhkazRxOHd5R0l2MVNWWTFCZXZYbDI5WUkxaFJVTUx1dFRfbWJrNjVhaUhUZy1ndw?oc=5",
-      "source": "TradingView",
+      "title": "I Spent Hours Testing NSFW AI Video Generators. These 5 Are the Best - PCMag",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zV3VPQS1oSl91WTM1cHYzRlk3d25pVU8wU0ZDS29HM1ZLT2Vrek13TXA3THc5YVdFT2dYc3REOEFSeFRERlhFR2MtY1lHOFJOZkVkM3M5bkVUMkdDWnZnZ3pPMWNoUzFaWG9wbnNR?oc=5",
+      "source": "PCMag",
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
+      "query": "AI video generation"
+    },
+    {
+      "title": "Migrating our Messages API to Rust - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
+      "source": "Anthropic",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "Anthropic Claude"
     },
     {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity - Google DeepMind",
@@ -66,6 +66,13 @@
       "query": "Google DeepMind"
     },
     {
+      "title": "I built an AI agent. It broke my assumptions about my own team - CIO",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTBMd3BqMkcxZTF5VXM3RkU1UVZ6czdKRmQ1ejE4OFprSnk2TjU0UmRCdVB4OWJyamFQMEgzZ0liOEJGd3pvWE9uWGZ0amk2cUNoWUFpdl9JblVOZnl4Nl9ldG5ZTExfdU5rbVJsdUNDdEw4Qk5Qc1lXcXNZdFVBTktDSndoNUktNFg1c2EzZGNYLXNNVGJ1YWNVOE9NTUhhMEEzSA?oc=5",
+      "source": "CIO",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "AI agent platform"
+    },
+    {
       "title": "What to know before using AI agents for holiday shopping - NPR",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDlWaVNLMGhDTHpmeHc1MmJNNDVIcVZ0WVNDUnhyYlZlS3BGR1lGdThQYWppcW5NSkxpbXhscG4tZkttMUJqZmhRNmI2OHNYbjBJSnRjdG1fNXpxelg0dm5kTFJjOVhCQ255VWhNYmkydHpmRnlaRnh0aWFvZHhLVmVfSVBMLVh4Q2tPVUNJUjloT3NJLXFsTExDcGUzbF9TeXRxMDg0dFJJUQ?oc=5",
       "source": "NPR",
@@ -73,11 +80,11 @@
       "query": "AI agent platform"
     },
     {
-      "title": "I built an AI agent. It broke my assumptions about my own team - CIO",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOTBMd3BqMkcxZTF5VXM3RkU1UVZ6czdKRmQ1ejE4OFprSnk2TjU0UmRCdVB4OWJyamFQMEgzZ0liOEJGd3pvWE9uWGZ0amk2cUNoWUFpdl9JblVOZnl4Nl9ldG5ZTExfdU5rbVJsdUNDdEw4Qk5Qc1lXcXNZdFVBTktDSndoNUktNFg1c2EzZGNYLXNNVGJ1YWNVOE9NTUhhMEEzSA?oc=5",
-      "source": "CIO",
+      "title": "What Is the Best Kling AI Alternative for Fast, High-Quality Creator Visuals? - Quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTF0cjR0NEtVZ3dwOXdBclZ5Y3p4WFRqclROWmlwSmNHdGJlQTVRbVVQZVhiSkVMVGdJd1FENkN1cDZUMW9sTFR1anltMDJ2bHNKTzVjYWFMZVlhdjduYy16dVNqcUxmWlZFQUlTeng5emtsOWxHdV8wVDY0eUJScU9seEVhSGIyY19KLUdWamZ6MkhtVm0yd19Sb3lUcmFhY3c?oc=5",
+      "source": "Quasa.io",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "query": "AI agent platform"
+      "query": "AI video generation"
     },
     {
       "title": "OpenAI and Broadcom unveil LLM-optimized inference chip - OpenAI",
@@ -115,6 +122,13 @@
       "query": "AI video generation"
     },
     {
+      "title": "Alibaba's New Qwen Image 3 AI Wants to Be Useful, Not Just Pretty - Decrypt",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HWVRFWXFWYkFhZW5zYm13U2hZbkY0Yk03RVp6Ni1oN2RpakJNWGJ6RXFVU3ROelZsbnY2cVdJcU1nS1UteWZNSk0xQ2NQeUthdGtaRm9MNWxFVjlORVYyVEVBU010S1RMVDVJaWpIdFZqeFUzMGdPRDVkcmI?oc=5",
+      "source": "Decrypt",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
       "title": "litellm 1.107.0 Compromised on PyPI and Docker: Credential Stealer and Hourly Remote Code Loader - StepSecurity",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2Jsb0ZvUFNtUTFrUHY2T1FUUGNhTnZWRkpOZFJUUFhGY1QwRTM0YlV5SmtrTjQ2eXhINmhDUGMtODZFRWxjeTA5cFI0d0R5ejFXZ2RhUng0UkZTS1VXdzAwZkMzT1d2VkpQcklxdHJuX0lOVVg1Z2dFeFpwU250RlpEZU9ycF9TU2xwYlc5eEc3YUVEaVAyTHB4c2J2M0U5bzhYUA?oc=5",
       "source": "StepSecurity",
@@ -150,13 +164,6 @@
       "query": "LLM release"
     },
     {
-      "title": "LiteLLM 1.107.0 Supply-Chain Compromise: Credential-Stealing Release Hit PyPI and Docker. Isolate, Rebuild and Rotate Now - Rescana",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjdoOE1Ubk5IR0VIQk5UQlRRRlYyZmNlM3ljekozVUdGaHpwSkc3S1VuZ3FuRDJmUjg0VkVTUXNCdThVWGwzYk9OREl6Z19KRnJqN19qMmNXMmZaWlEwcDRISlZ1MzVzSnRRV2RuLUNKbFZQSFFyQWpjbER3SmItV042ZFFZSU1h?oc=5",
-      "source": "Rescana",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
       "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXI4MDQ5UDdXZDNuUUpwYkVwY3RYM05lZzhqcFhlb0NfeDVacEFfYkNQWkRuNDZPM05pRndYcjZ2QXBxeHA1ZnpaSVZjNEhXRnZvdkhTZTR3aFppbVlxUXJpeHRhSXRvV0R1VFRuUmhNeTdmdkJ5ZVNmSGFmWlNPbjZ3?oc=5",
       "source": "OpenAI",
@@ -171,6 +178,13 @@
       "query": "AI model update"
     },
     {
+      "title": "FASCSA Orders Require Exclusion and Removal of DeepSeek AI - Crowell & Moring LLP",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzJSLWRySTRlazdTeWJINjlIUWRTRXM4X0d6UFgzYy1vcmNxQWJyRjUxUVlQRGxvY2dFS1JHandNdDVPWDdTSUdXMFh6Q0FpS2FnYjd1bko0T3ZyQmJRcWgxak9MRVBhU09BUU1tZFlQNFB6N19XNHhPbUJrVThCUkRGTTRJOV9DNFpDVGhFWjVNOWpKTEpMQkFDMTB3UlY3WERsVFdHMW83cXQz?oc=5",
+      "source": "Crowell & Moring LLP",
+      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "query": "DeepSeek"
+    },
+    {
       "title": "Theta Network: EdgeCloud partners with Alibaba Cloud to offer Qwen AI models - 21 Oct 2026 - TradingView",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSGtiMklMZXl3aUVINUY5aDdnQ3VvYlJON19oa1k5aGlpQ2JSSmw5cURNVXpQV3JGdmRjcGpvT2ZJbVRzYnFzdzMxUDMtS3kwSjhJMERoVmxQOUVWb1k5TXNNTldNZl85S0dkWG5laEQyMHhEeDlNNUF0ZS1QU3Vvamd4aC1FSG94XzFSNjlPTi1CM1VLREc1NEZRZzlycXE0RWV4ZzlTcWRqNC10ZmlHel93d3R0X3ZjNXA3b2MxWThPSno4cnRxYUhjLVNqa2ZNZGxBR01QMUVhWlRoWjREWEVWMXdWUQ?oc=5",
       "source": "TradingView",
@@ -183,6 +197,13 @@
       "source": "Startup Fortune",
       "pubDate": "Wed, 20 May 2026 07:00:00 GMT",
       "query": "Midjourney"
+    },
+    {
+      "title": "Gemini 4 Neon Release Date: What Google Has Confirmed So Far - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4dU1hdTJkZDhVUnc1emY0Y0pJWGJDeFVCQlFUTXRpMW1RdTlYcFdOM0NDTXI1dHNvS3Nwa0RoQzJQclNFUEw4aE43Yk96YWtZVEpRdXZaYUJpdlpuZm5RRg?oc=5",
+      "source": "Emergent",
+      "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "query": "LLM release"
     },
     {
       "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team - Cloudflare Blog",
@@ -206,16 +227,9 @@
       "query": "AI video generation"
     },
     {
-      "title": "Xiaomi stuns with new MiMo-V2-Pro LLM nearing GPT-5.2, Opus 4.6 performance at a fraction of the cost - VentureBeat",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMG50aGNtcE5jRDVIbTZtQlluaGNYSk9pbEgtSUN6UWthdzlXdU9CSzl4dDJzb210a0d6eHNENzZVVUdwM0E3TjZUUTA1ZEFnMk9VNVNjZ3BUQVVYNGlnV1pvMkV3c2MtUGNMQUxvbGJ3MDNQcVRBdGtBVDFqS051VlRWSGNVQU5xMktKYTNsT2JkSXlURXRCckpteUxUQ09fQi1xT1JzX2pVYy1DUmc?oc=5",
-      "source": "VentureBeat",
-      "pubDate": "Wed, 18 Mar 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
-      "title": "Midjourney V8 rolls out with 5x faster generation but charges 4x more for its best features - the-decoder.com",
+      "title": "Midjourney V8 rolls out with 5x faster generation but charges 4x more for its best features - The Decoder",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMzNzQzc3RGtZby1xMzBVRXBqd3ExYnB1RDdFN1pUTGpKUi1BNHA0bTczNXFZN1FCQTlEUHpBTGV0bXJZaFlQbWI4VzhNTzBTekh0ZHN2cVNQaUluTlZfbTZxZUk0ZmEtem1sZnRsa0NtbDFFMlZTMzljcUxNekhEWnRVcVQ1VWxYLU16RWxPMGwydnZIMWoxZ3BpTm9UTmdrMmFtUmRnS2VxandpVnVHVkZYVlhSOUU?oc=5",
-      "source": "the-decoder.com",
+      "source": "The Decoder",
       "pubDate": "Wed, 18 Mar 2026 07:00:00 GMT",
       "query": "Midjourney"
     },
@@ -248,13 +262,6 @@
       "query": "AI video generation"
     },
     {
-      "title": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5",
-      "source": "Reuters",
-      "pubDate": "Wed, 16 Dec 2026 23:00:45 GMT",
-      "query": "OpenAI"
-    },
-    {
       "title": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs - TestingCatalog AI News",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVzNnNE5ZVmFpNmZ4MmhxYV9Za01vOGFpcXN4OHRHVkF0dDVxX19vWVVOaTlUb2kyc3JDZlN5am9IOG5OTUQyZndrVVdaR0tWQWVGNHFVTThZejJQRFVsN1JiSVBlbkMxYWdoa2RIc1ltU0J2WlRMdU9qd0x5Z3lENkppMkhPdXZ1R1hSLWNnTGdXdjRYMm9v?oc=5",
       "source": "TestingCatalog AI News",
@@ -262,24 +269,10 @@
       "query": "AI video generation"
     },
     {
-      "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
-      "source": "SiliconANGLE",
-      "pubDate": "Wed, 16 Dec 2026 22:29:00 GMT",
-      "query": "Gemini AI"
-    },
-    {
       "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
       "source": "Reuters",
       "pubDate": "Wed, 16 Dec 2026 22:11:43 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Google Debuts Gemini Model to Counter AI-Powered Cyberattacks - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3hsSjZZdFFSbll6QzFxQlY3c21uN1FIRkZPQlBoUFRXN190MjUxUzFQaDZLNWNSeUdfb2ZTYllyZDQybVA1bEI2dXV1bzlqYUEycVZWblF6eV9vOFliMUlGX0lpaFJZYUpQU01weFBnVThncGNkejZvazlVM2tLWWlQM2ZZLTY5Rkw5ZzdCN1AteU1zeFEyWnJmOFg3dE9DWndiRHpjdllvVlRiTGYyZkJ5VVBnc2JLYUt3?oc=5",
-      "source": "PYMNTS.com",
-      "pubDate": "Wed, 16 Dec 2026 22:01:44 GMT",
       "query": "Gemini AI"
     },
     {
@@ -297,13 +290,6 @@
       "query": "AI agent platform"
     },
     {
-      "title": "Is AI stealing an entire generation’s ability to think for themselves? - NewsNation",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZGF5aGFOc2RTeDUweDZEb2ttS1NEUnZYSF9pUEZIMGkwNVloR0hOQ0FGbF9ia0c0NW1UU3VHMExJSzVKdHhKSDhadTdvRG9tVU81bEN1bnNtNFB6UXdhMXUwbVZGdEFkQWxuaTFvYVZMVXpWUHYzZzVZdmxkOHZiMWpXM1JLVVdvMExQRjYzemRxY0ZfcFoxZ2I5UzRCVS1BZHZPNDdKQmlGLUdpd2hfV3YtQXdWSll4WlBFN0pkNjEwQdIBxwFBVV95cUxNeWN0NlgtVG1BazYzX2MyWHdVN1EycWVkU19udnNqQkpmYWg2aTh4ZmxxTHBNa1UyUHBJd2lqeXlDeUZCbHpEZ1BRRDlFekItSHQtSUNqSTVoTEpyTktUMmtrVFRSNG5GSmpFNWZQcDMxWlR5NXU1SVplVWRIMGFKMTUyNHB5YjhzNEV3X0VqZzIybnJxUU9wOVRkSF9HM0toRmVBWGpLM0J1RUlfOWFGbnc3cVZZb25jQzZSRFFfU3dqUVpJQ2d3?oc=5",
-      "source": "NewsNation",
-      "pubDate": "Wed, 16 Dec 2026 20:38:10 GMT",
-      "query": "AI video generation"
-    },
-    {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 - blog.google",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
       "source": "blog.google",
@@ -316,13 +302,6 @@
       "source": "MIT Media Lab",
       "pubDate": "Wed, 16 Dec 2026 20:00:37 GMT",
       "query": "Google DeepMind"
-    },
-    {
-      "title": "Kakao Launches AI Agent Platform for Businesses With In-Chat Payments - Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2p5ekxCX1lPd1dpWFZ3SlJ1NElKbmo0bHpXX3dNalQ0NEJRMk5sMGxBYmhGbFQyeTY5dzNYRFBua0N3TmY1c2gxVmZQZUNMOXl0aTFTT1NqajNIdXRTOHA1STlLY2dWZDR5MHM0UmlHZkwzYUNBdjhQOEgzVUh5dzFHNWtMLVJHWFJfdEM2WFVxTUhMM2RaNE02UExLQ2s?oc=5",
-      "source": "Seoul Economic Daily",
-      "pubDate": "Wed, 16 Dec 2026 20:00:07 GMT",
-      "query": "AI agent platform"
     },
     {
       "title": "Apple Intelligence in China swaps ChatGPT for Alibaba’s Qwen - Techish Kenya",
@@ -351,6 +330,27 @@
       "source": "The Decoder",
       "pubDate": "Wed, 16 Dec 2026 19:02:15 GMT",
       "query": "Google DeepMind"
+    },
+    {
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team - Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUpxckhqYzI1LXdmazFCOEUwN0ZaZDZ3VkUwU1oxQlFkLWQ4Q2JKc292cFV1SFJsMEJ4dmFPMGhDeXI1OW1LRFhXbkdfUlFpX1FURUx6SzBIWERwZGpkRFJ6ZFVLZFd2aTVRUl9xZzJXUDFYdjNkZUR6dW52VVMxUnBFNGJ0SExlYVBHYUFZVWV0U19xb3IwNWxYMlZrRU44TFBERzBfUFYwMnJmRzVnY0tPVQ?oc=5",
+      "source": "Google Cloud",
+      "pubDate": "Wed, 16 Dec 2026 17:37:42 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 1214: First on KernelBench CUDA, #1 Open-Weight - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1FGbDBTMVB6V0JIY2lvQlNSZUo2cHB3Z3AyWGpqaFo4Ym9rczBhU2Y5bmNCSUp1Z0VwRzdrRDJrWFVRTFdKd2RKSXlFc21MSUMwUUFuOEFKRHdCbE5FRUd4Q0xoYlBTdWtxMGRUYXhWR0ZfbnpGbFR3c1g1VURSZA?oc=5",
+      "source": "OrcaRouter",
+      "pubDate": "Wed, 16 Dec 2026 16:54:30 GMT",
+      "query": "DeepSeek"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+      "source": "blog.google",
+      "pubDate": "Wed, 16 Dec 2026 16:04:25 GMT",
+      "query": "Gemini AI"
     }
   ]
 }

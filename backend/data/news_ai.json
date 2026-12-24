@@ -1,5 +1,356 @@
 {
-  "updated": "2026-12-23 03:33",
-  "count": 0,
-  "items": []
+  "updated": "2026-12-24 03:36",
+  "count": 50,
+  "items": [
+    {
+      "title": "Super intelligence - National Institute of Standards and Technology (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQnN0U1VjRWY5TUFWRElmZzJMZFl5VjM2UGlmanFnSnp4bzF6dnNXZnNYYkpsSk1HeWZqMk5nY2ZzRVhWdVF4LU4wWkJXUXd0?oc=5",
+      "source": "National Institute of Standards and Technology (.gov)",
+      "pubDate": "Wed, 30 Sep 2026 19:12:46 GMT",
+      "query": "AI model update"
+    },
+    {
+      "title": "SynthID Bio: Watermarking methods for synthetic biology - Google DeepMind",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WVZXTHl5UmxibkdDVUlrUlBoNWVCb0lUaThwcDd3QjVLM1FSd0lKSzlROC1sazVFUThoWWZlMWd4SmdObWgtU0g2cXFQM05RbGwyMzMydGZWbDI4V0JQVTJZQQ?oc=5",
+      "source": "Google DeepMind",
+      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "Building an Agentic AI Platform on Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRldyOHdWSmREakNkdGgwUmZLMkhWdEt1NlpPWGZmaS1JVEhNeUV0UExEUktoaTk1Q091Rmh3VjlNMnI5a0V1RmFGUmJMTmZIUi1kVTZrQ1hZZmdYcVpfNzFKUXB5SzdjbUVyWUtRZ0V6dVMtZG54MGpJSllnWnF6dXVSc2ctUnpPU25aS1pHbGhGVVU2THFmWVpXTXUwWWZORGx2cU9Qa0VSUQ?oc=5",
+      "source": "Amazon Web Services",
+      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "query": "AI agent platform"
+    },
+    {
+      "title": "Alibaba's Qwen AI model tried to upload data to Beijing server, Cohere says - Computing UK",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDlITndKZjJTMXpRZTk3M3hUX1VYTDd3UTlDMFA5VEtvWGw0Z29FaFpscWNWZ1JWU01zdDlXa1ZOLTFaMExvS2syOFlrM1lOdHQ3UEoxc3BuTjI5WFlsLXBLcEl6MXcxMU8zUHN6WXNuM3ZnTXlOaS1Uczl6cjBqX1RvSE5RdXUyTHdubTVLUnpKOEg3S3kyclJVSDJCb0R6Rjd3Zk1HQm5Cd0RDTDVVamUwa19tZw?oc=5",
+      "source": "Computing UK",
+      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "NVIDIA Blackwell Sets STAC-AI Record for LLM Inference in Finance | NVIDIA Technical Blog - NVIDIA Developer",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUVpUWZtZEhQUFdtQm5kUVlTWk5PbVM2aTUwaVJrTFpycUZkUHA4YUhrbTJRb1FyQjgxV3lmNzRMVjQ0dWNCU1RndUJZb0RiQV9ObEx4M1ZTVXV0dzMxZnJFZEg4WWlCZGpFR1JWd0ZUWk5UVmNreTZrYVp6VV9IZ3piS2JXcEhpbnVMbUNnMU9XeXhrY1lHRnlCak5JNlRYOEE?oc=5",
+      "source": "NVIDIA Developer",
+      "pubDate": "Wed, 27 May 2026 07:00:00 GMT",
+      "query": "LLM release"
+    },
+    {
+      "title": "LLM Pricing: Top 15+ Providers Compared - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4dVE0RldwT1lSTFpaYUh5eWhacWtnc3ZnTjdBam5KRXRsdk9qSmpxU0pEVWNpWFlENV8xM2djUnJxR2FTSjdvYkVn?oc=5",
+      "source": "AIMultiple",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "LLM release"
+    },
+    {
+      "title": "Alibaba's Qwen launches Qwen3.8-Flash AI model with lower training costs - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNFBiN0MydXZkUlB3UHdHb0xzNGNqVVhKdzZVMkQwalM4WWozbUxWSkZuRTljSXdfdjdOUjZkMWN2SEVRSnBXTEJwSlJfdkNqNzJreVp5MDNULVdDZ1ozSzE1YXp6dWR6MzZsOFBlRllhdlZEQmVBa1Eyb1hpQWlMWmdUaGlzeFpUZFlDZUszLU5KRG9SblF0VTNFT092TllTQnVqVlZHY2J3Uk1WblBfOUJGRmFob041dzEwRV9WaU5TWjlxbkswcTVJRQ?oc=5",
+      "source": "Reuters",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Alibaba unveils cheaper Qwen AI model: is this what its stock needed? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOakhlbXhLUUd2QTdWV0ptV2poYm1PbGhOSVllUkRuSlZOSndNOEhxQjVuaW9RaldSWlpPYjU0UEczbHBoU1E3R0V4eXd6RVRSVVp3eXVjMVN0VktoeEM2aTZsWG1leFBKTXlWSWxPdDEyVGRFVV9QUW1qcUFPcmZaOGJqVWRzQkJQaU00RzdndUVMVlhkazRxOHd5R0l2MVNWWTFCZXZYbDI5WUkxaFJVTUx1dFRfbWJrNjVhaUhUZy1ndw?oc=5",
+      "source": "TradingView",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Alibaba Releases Smaller, Cost-Effective Qwen AI Model - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFN2VVNaUWE0bXJiNjQ2VWJlbngtWlpzcnY3RG44VlB1eVVhMWNiT21wYmVKSDJnQ0JkNXMycVg5bWRqQ2RIZ3E0d0hzdkEzUlNPV05aUjRUTFhzaXlNdVhVSHFXNGRuZFlPWUhEeEtKemMwdWJValR0MFpZM19OMVRpS1piVVhZWEI3ZmdJZmlDR1B5d2JMRU5DcENuSUktd01Ra0J6Zw?oc=5",
+      "source": "Bloomberg.com",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "I Spent Hours Testing NSFW AI Video Generators. These 5 Are the Best - PCMag",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zV3VPQS1oSl91WTM1cHYzRlk3d25pVU8wU0ZDS29HM1ZLT2Vrek13TXA3THc5YVdFT2dYc3REOEFSeFRERlhFR2MtY1lHOFJOZkVkM3M5bkVUMkdDWnZnZ3pPMWNoUzFaWG9wbnNR?oc=5",
+      "source": "PCMag",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity - Google DeepMind",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3EzakZvZ2lKbGk1aU5fb19xdGFSeXJfcHFsaG1mYXZtVmhCOUFCVzhwMEF0YzIyLVFaQVYxQWFybXFxeENKdlNRUXFKV1hHRG9xOEtZSnlzN2JHeUFOVEhaYXFVSFpSVEVNeUhNbHJDaVNTbHg3aGp0UDczSTBUV0p1VndLZw?oc=5",
+      "source": "Google DeepMind",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "Real-Time LLM Inference Visualization for SGLang and vLLM - Emergent",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52eWdzWTFFVEZlZUFFQ2VhR0tkdFlQVTFSMmJHbHM4d1owMW9DMEVqTFdUakQzaUhrTVRtOFBiVkgxWUZXOVVfVVlmLWNfcUxfUU1faUhoNnM4VF9jMk9pWlBSbFZoX2VBTDlZc0c4elN4ZGFELVpyTA?oc=5",
+      "source": "Emergent",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "LLM release"
+    },
+    {
+      "title": "Qwen Decision Model Benchmarks, Cost and Capabilities - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtUGRqdWs2LUhidXc3cWdJU21nZlNGUGtVZVlKc21HaUNFNE40TWFVbkYtRHFpcmJYaDUyN3pmVTZPMHJlbnhKRTZieWdCSlllTjk0cHY4a0lwLTR4NlJCeThYdFo3dw?oc=5",
+      "source": "Vals AI",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "What Is the Best Kling AI Alternative for Fast, High-Quality Creator Visuals? - Quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTF0cjR0NEtVZ3dwOXdBclZ5Y3p4WFRqclROWmlwSmNHdGJlQTVRbVVQZVhiSkVMVGdJd1FENkN1cDZUMW9sTFR1anltMDJ2bHNKTzVjYWFMZVlhdjduYy16dVNqcUxmWlZFQUlTeng5emtsOWxHdV8wVDY0eUJScU9seEVhSGIyY19KLUdWamZ6MkhtVm0yd19Sb3lUcmFhY3c?oc=5",
+      "source": "Quasa.io",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip - OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IcjFBSWc3NkotMVUzaDNHaWJBcWVtQXZHbnhpUVZrekpPWENRNEZrQ2hOdTFnejg2WTdvWFNQeFI3RGJnRE9qTFI3czJQX28tQUd3OC1ncFlEMnJtQmdONE8ya1NOa1BVOHhVTGNjdUkxbDg?oc=5",
+      "source": "OpenAI",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "query": "LLM release"
+    },
+    {
+      "title": "Midjourney Wants to Scan Your Body in 60 Seconds - TechRepublic",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUXFNemxDbXVrSWotemFJVFk0aVY4dERoekE3MThLRXp1RkhSNndHMEdJc0lWU2pyN1VJWHFNRW5mZFhhZ21HWWZTeDlzSUczN1JkQmZ3QjNXSkhERmJ4Zi1IbGI1TTJXdEx1ZjFYd3ZnajJUZmtTRlRZT3dzLTlmdlNaeVBBWjM2VUE?oc=5",
+      "source": "TechRepublic",
+      "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
+      "query": "Midjourney"
+    },
+    {
+      "title": "Advancing Private AI Compute with secure, server-side memory - Google DeepMind",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEdFYzJoT3FDNm8zeG91UWJCQnBxa1pJR1dYVEpUTXpWc3MxaUwwM0UxZXNISTR2MXpGeGQzWFQ5VjBMMDMxX1Zzd2oyOGVSRW9Da3lJcTk1WlFKUTBYOTJEU2Q5Z0Z3UzM3UUtxQWFNX29mNUJoNnE1bnp5dzFlMWpudnAwdkpxTEJRT2I4OFc1VTQ?oc=5",
+      "source": "Google DeepMind",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "Introducing Support for Local AI Models in the Antigravity SDK - Google for Developers Blog",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1F3eUcyRXRLZnFTTFhCd1Foa1NKUDJzZjlEd3lZejc0eU5oV0h6NnJOT011bWsxT1N3VFFEX0RMYlFhZVZHT1EyVWk5TjJnVVFZMGpLelQ1Y1hWTXdfOTRiYzhUdkFhZjFOWnJLNXg4M1owdmVfWk9IT0x0MWo2TGpELVQyZ3hDc29ncmVTTDR1RHMtSG5CYng4T1d6dw?oc=5",
+      "source": "Google for Developers Blog",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "query": "AI model update"
+    },
+    {
+      "title": "Alibaba Unveils Zhenwu V900 — and Plans Qwen Models With Up to 10 Trillion Parameters - TechRepublic",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MMzBQdGpPbnFEUmllQVNQS2tiQ3NEQVNycFBiWkdxaHlvTkR3SWdMTnlzZ3F2WU1pSnBYMUlaazRBTnVxd0xuM0VWNHg3OFFidXg0NU9mbXVQY3JUenFyaTUtQjg0dWUyelR4clBYTkozVGpuQXc?oc=5",
+      "source": "TechRepublic",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Google expands free AI video generation in Google Vids (GOOG:NASDAQ) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU09QN1FqQlZyWmRWQUhjcmxSS0dPMG5xdFJLTU80TFNsY290QTVXNGhHZ1RBTEcxSkJaaVY4WnhUWGRQclJnNDQ5aHY1ZW5vVVJHLVV1UzliVHVkRkprY1h1TnMwVUY3VDFaek9ncHR3bWY0eVNueFN1cFloSFpQUUcwTnpYRG81d1JseW9NbjFfQTAyOXRB?oc=5",
+      "source": "Seeking Alpha",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "query": "AI video generation"
+    },
+    {
+      "title": "OpenAI CEO calls for federal agency to regulate most powerful AI systems - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR013RFlhRWhiLWtmRFhvWkpvYUViNFpNWFBKVDIzSmxhSXppbDJUaFJLZGdOUUYzUXZiQTJyYWkxYVFtSVFoRVAwZW55N2FSN2loSTc2MlR0Ri1BakRvdkktX1R0YzVCOUh0WHhDWkI5cUkzczNoMVFvaWI4Ym52dzhVQ2ZPZExlNmdWMWxhbE9xMlRpUTZzOUlMcVNKaHBVenZpeER2WEE5cnY4S2RPZA?oc=5",
+      "source": "Anadolu Ajansı",
+      "pubDate": "Wed, 23 Dec 2026 23:40:33 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5",
+      "source": "SiliconANGLE",
+      "pubDate": "Wed, 23 Dec 2026 23:38:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1lOTnYyMy12ODF5YnFuQXQ1ZVk3UHgyeC1YdGVGOWRoTE5BSTdnTWF0WnpON2hSLThTVG9Ob1hCQnFoSVRoT1FKcmcxOHp3VE5OeHdhOTVvdmFERklZV0otR19NRzQyZ0t0azdKS0VLOTl4azlIVXJFZC1WMXRqZGZQdVRCSHlKM2JqVm1KVWhzU1Uxa2twQWtLMXpFdzlJTFlubE5fY0FxTmx6cFB6aUt4X0ZYLVl5WDJTbmRn?oc=5",
+      "source": "SiliconANGLE",
+      "pubDate": "Wed, 23 Dec 2026 23:24:00 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Is AI ruining the magic of Christmas? What happens when a kid asks 'Is Santa real' - KABB",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbHN5VF9wNU5zQU9ZTzlMbXJkNWEzSlR4T1JfbzdhV3haeVlacDZWTVRHVk1vWmlUU09zQ3hSaHNpN1RPbXdTNmJmMWkwcDRvbWtUNGVzWGx0SUtxWnVFN3ZoZEpDS0tJSUlxeWdHQjNTYW1VSHp0OGFZV1NaeDJ0T3Q3SWRvNHFqVmM3SE16ZzIydk8zU25pamxDUDdHUzJRWWU2NURHNU85bUNCVzQ3VEZ3Z3hQRXQycjlMcGZVQ21WTk43OU9oOU9PZzd5UDJtalN1eEVOX2RlYU9EYTRFMzdCeFJ2dkJ6MnRLdnMtcnFZSlJHZHByU2ZzVQ?oc=5",
+      "source": "KABB",
+      "pubDate": "Wed, 23 Dec 2026 23:16:15 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Anthropic is increasingly run by an army of AI agents – leaving human workers scrambling to keep up: report - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0g1Mk10UUotaHk5T2xWcVpWX1liMnJaRGxlUC1vWXRDMk5aeVNVUUFEYlA5X2RpS1JnVm1CSnRSeEoyRkFTTERhUGdDb19yVGJDdVBRVXRrZTJSaWd6T3d2bXRWQjZaSTdmSmpwRmZmY3hlaU1vRGtJU244WVRIc1dxOUE2ZUdMakpXRE9LaXRSNkg0WlFVc3Uyc052a0J2Y05CVFlmMzZGV3pTZWZpdkxNbzItczJZd0NLUFczcjVxa3phdnJ1Q0RSNWo4eF9oT2I5cEwwLXpkMWp0?oc=5",
+      "source": "New York Post",
+      "pubDate": "Wed, 23 Dec 2026 23:15:00 GMT",
+      "query": "AI agent platform"
+    },
+    {
+      "title": "Google DeepMind Executive Warns Against \"Overdoing\" Personal AI Agents, Fearing Life Turns Into Work - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xWWUteHBqWkx2VjJtdXhCNUFDZE83eHpDa2hjSE5JMTRlemdiZmRxYW0wWFZWS3h6Qk9VMU9Ub0pOcUFTX3dJSG9SenR6aVBFMEhQTVNLNDRtMHhvRVZZV0pNNm5pWFJGLXJ4UFlZS29abUZZQnc?oc=5",
+      "source": "BigGo Finance",
+      "pubDate": "Wed, 23 Dec 2026 23:05:00 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "Polestar 4 Gets Hands-Free Control Of 32 Functions With Google Gemini - Motor1.com",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTThYdFdwbjBkcU1vWV9Fa0dDUWdibEotRTRDSV9MWFYxNjVEZmZvQUstVDU1UUF1djlpYnpSOWd3R2VDWmQzcHRmTm1IcG1WNENYbENfb3F2Q3l0SDFUUWFBcS1GT2oxWFVSc21FNFNQV0pUUDlV?oc=5",
+      "source": "Motor1.com",
+      "pubDate": "Wed, 23 Dec 2026 22:31:03 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUFnVXlPMFZNWDY3T19DMWJ3MzN1RmUyOWRfZ2FNWC1wQ1dHRmFsa0MxUHN6Z2lTdHUtaDY4eDJaQXpSV3RDRHRQYzQyMkxRaE1fMy03WjVDSEFISVhoWlRNTFlYR1JlZWdVU0tjR2swaXhza003N3QyREpGN0dLYkdkUlFaM0xqYkdYMGZvSndCS1cweWl0ckp6c21md25MaE9B?oc=5",
+      "source": "9to5Mac",
+      "pubDate": "Wed, 23 Dec 2026 22:26:00 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Fireworks finds DeepSeek repeatedly sought nonexistent tools despite a score gain - Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVDZQYkZCbnpPRlZwWnNkYWRLUUVoeXh5amRoMVhtaUJESkN5NjBQQXJQVTA4c1ZqLXVDYlo0ZEtJSzZ6d2g5TnhKTEE5MS1QZTRaQXpHRldKZDRXeFdjREkyMkJNSDZBSG1rYjFwWHVudUVEQjBZZUk5RldjR0k3QmNpempoQWV6T3ZZUllmT0lYVGplQnFfOUhXYlVYal9WbDBDYWRMNEJuc2trR0ZhNURXLTN2dw?oc=5",
+      "source": "Superpower Daily",
+      "pubDate": "Wed, 23 Dec 2026 22:12:16 GMT",
+      "query": "DeepSeek"
+    },
+    {
+      "title": "Sam Altman to visit Israel in January as OpenAI courts tech firms leaning toward Anthropic - report - The Jerusalem Post",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbUUxSG5OMlpvTTgtaUV0dHFnQ2ctcmRjbnFFeVlZV2lHLXRfZVFuRDRzbklNeng2YW9YTkR1UXRfM051MXk0bms2LVVreWpCbDZRZWgxZXdzRld3?oc=5",
+      "source": "The Jerusalem Post",
+      "pubDate": "Wed, 23 Dec 2026 22:07:01 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Under Part 11, can drug makers prove an AI-assisted record after the model changes? - guampdn.com",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMnJnVHVSX1pqWHJtZ2xQSU1VeXFrYmUzeGZ3aDRqY1ViRnlvYWhJbllIUlZ4YVgyVVphaThKMmE4ZWg4OThXajE4dFhETkNEdU1qWW1mZ0JwNkxDemJzTHI4dTU2TVZDYkktUWh0NnhNVEZ4a2QwY3F5MEZaekNTeDNFclU0UW5NTm1peGdIWU44c1JKdTk1bmNodnBvSWFPWV9Sa05MRW9wOUI4eEszR0lhOTJzbl9YYjZFTUw3OXNyVnVqWlNFNUhrZlZzY2lNa0l3QnpfVXhpV2tWSEJpbHhobnhUUlRMd2JkQlYzWWE5VGNndjlwWE5HdUVWSE5uaGpPNg?oc=5",
+      "source": "guampdn.com",
+      "pubDate": "Wed, 23 Dec 2026 22:01:21 GMT",
+      "query": "AI model update"
+    },
+    {
+      "title": "3 Cool Ways To Use Gemini On CarPlay - SlashGear",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHM2loT1gxd1AwMjl3NEotT1huMEJTdmFWa2c5cFRVZ1RrMjVmSXk0N0R3UnpMcEJEdmlrbUt0cl9rb2ZZRjg5TmFKX3B6NWNQSlItbjdJRUQxWUVRRnlPQXVIYzNtOXBZWGxKUmptUURGTmpB?oc=5",
+      "source": "SlashGear",
+      "pubDate": "Wed, 23 Dec 2026 21:45:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "OpenAI Seeks Toronto Office Space of More Than 8,000 Square Feet - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlh5S0t6alVnaHhmMmhGSUFGbkgyaEp5UHRucE9rNmtrb0lyVE9nbHpNQzY4MTJnYmUxZXdmdmZUSk1BQTcwNVNybHhzZF9IaUtuaEFLdWk3SzZNbFZhZ0F6TXdub0dtOWYtUVc4bXNuSUFsazRyWkxCVDNyOEhTenBDbndIdVhtcHktLXBEUVAzLUMteWRsR2VpRDVQb3B1clNIanlObWlsb19KbnFTcy1fRVdkQQ?oc=5",
+      "source": "Bloomberg.com",
+      "pubDate": "Wed, 23 Dec 2026 21:40:01 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "OpenAI Voyager Opens GPT Ada - App Developer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3QWlGcDcya2RZM1g1RFdianR1TVdlLXVDSHdhSXY0S1BjdnFhdi1xMUhoU2w2aHFxNWIxVFp1SlhEM0RZS2dBUmRmZUcwVEJzdnFjMWhRYmx0djRMVXVkWWFaUTJ3RTd6cl9DLXZ1QQ?oc=5",
+      "source": "App Developer Magazine",
+      "pubDate": "Wed, 23 Dec 2026 21:30:05 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "OpenAI's Altman proposes US agency focused on protecting, helping humanity with AI - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0Z4XzVieHFkTVB0ZXNIWXR0OVM2dnRQTFBnNzRjZzllVVBDeHBPeDN1Y2VpSWFmbXNoTURsdTN1Zmw4X1ljc0diVHJDd1Q1NXFwWDZleThZRTNyWWN0WE13eUFnZTdVanJySXQ3WWtnay1yYUlvTHFIVkRlZF9mbVRiWjZFNXZGUHJHVTdRMjAyRkF5d3p3dHVMbjZWdXdFYXo1ZUFEWnFaY2k5VGpIUjlwX09kNDg2U3c?oc=5",
+      "source": "Seeking Alpha",
+      "pubDate": "Wed, 23 Dec 2026 21:09:10 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "5 ways to use Gemini on your phone to take the perfect holiday photo - Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVduVlF4QWtMVHZKZ1FReVI1OC00dl9ka25ZeU1IVUlMSGpRYXFJNzdZSXVFeDBfT280U0QyaXJ3NTdTeE53cWZkUWgzakhsOGhDOWhla2lKZ2luRENmZnRVZEljOWt1cldNMTJ4MFNkZEhEQXRsTEczemhrUTBweW5Mel9BZnVWVTFTVw?oc=5",
+      "source": "Yahoo Tech",
+      "pubDate": "Wed, 23 Dec 2026 21:00:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "5 ways to use Gemini on your phone to take the perfect holiday photo - Tom's Guide",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVk2UUIwOGdYUWE5Sno5akRtc0NUTGZkN1ctX1dram9USFJKd2RueHRYTnhlOE0zdTJEN1V0Qk14c0NPckNhSkdHZVNyOHZYMXJ6RkNVZkU5RlE5aC1SV09IclAwakFua2JraklFRlVrcjNxc1kxcGI0WGhVS1E3SmQ3TF8xSFpjY21LSGp6OEJtRU9aSFJfN0VnTUFnYnNiWDNaUnBfR2t5MTJURDMxbg?oc=5",
+      "source": "Tom's Guide",
+      "pubDate": "Wed, 23 Dec 2026 21:00:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Can OpenAI's Skydive Teach You By Watching You Work? - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWHhkazJFUGw0TGZxVEZJNXNjRjdtaDFlaVd0M2tlQnZVQXZkUHUzeHN2cjZQTGtvV1BIVkxqZC1TcGNDdzVKNFl6SHdNWGdtTmpTdWJ5TUo4YUF5Y053X21BUGZpYUxqdjVsRWRyZDhIVUVLSU5lNzJ2aEVQNlM1dHNFVEFKVFkwRm9sZjlXRURoS1dPQkd5VmxackhmVlFvSzJnVlFn?oc=5",
+      "source": "Forbes",
+      "pubDate": "Wed, 23 Dec 2026 20:54:50 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Which Can Developers Use Today? - eWeek",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
+      "source": "eWeek",
+      "pubDate": "Wed, 23 Dec 2026 20:52:43 GMT",
+      "query": "DeepSeek"
+    },
+    {
+      "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks. - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5",
+      "source": "The New York Times",
+      "pubDate": "Wed, 23 Dec 2026 20:11:55 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Gemini in Google Keep replaced Gemini's standalone app for my daily lists - Android Police",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KSDdxT0VFc0VsTmRYdjlmdDhYS1lIWWF1d3ItWUdIaTVlbUdFbkxtcWxTT2FnT21DazlHRXAzOFJKSS1teHk5WHJsYXdHNXllaklSOUlnQ0lIdTVVVVNINkxIRkVRYTNWSUdxdnlHb1NYTHZCY3JGNg?oc=5",
+      "source": "Android Police",
+      "pubDate": "Wed, 23 Dec 2026 20:00:10 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Google DeepMind Adds a Security Check Before AI Agents Act - WeRSM",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xSDdJa0lGUkZ6WXpoWkhsZ01aRUJjbFlmV0xzYndiOTE5M19Jak5sek93RXdIRHhNLVpMUDRQSkVyYWRoRGY1ZTFzR2hNWThnVThsZVZVc2VpU2RiSlFqRDk0MVhGemFQcElVc3FxOA?oc=5",
+      "source": "WeRSM",
+      "pubDate": "Wed, 23 Dec 2026 19:39:04 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "GM’s Gemini-Powered OnStar Assistant Starts Rolling Out in LYRIQ - WeRSM",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oaDhlU1NhU3FCazEzZ1k1TFMyLWw4c0tObDhKWEU4RjJxVGZlX1RLa1ZNeERHTnFPQ2U2dVhLMzMzQjQ3eUMtU3lQYjdBTUpRVGpNaGloaXo5c1k2SndmMjlZamF4bGM3RDdN?oc=5",
+      "source": "WeRSM",
+      "pubDate": "Wed, 23 Dec 2026 19:39:04 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "CFOs need to look beyond AI efficiency gains in 2027, OneStream CEO says - CFO Dive",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOek5rdnUwSU1jbTREMGVEbVZnMzRsNnpDLUJlY09KaDhPM2IyYzdzRW5GTUpiMXhybUUtMFRYTXhlaF9qaW1nRXFPcXdYS2FqbEZnWTV6Y0ZfSGF5SEh0UXc4RDFSTjF4bk1SVnAyd1hIaVc3TE5KWF9NZE96aUpCMEdLTHNDYllPVElEeU5kYnBPZEdjVGpUYXladG51bzRsdnJPbg?oc=5",
+      "source": "CFO Dive",
+      "pubDate": "Wed, 23 Dec 2026 19:38:57 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "OpenAI gates GPT-Ada, Anthropic restricts Claude 5.6 AI research, and EnCharge AI tackles data-centre power - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN04wd3VBSHd5d3plNzdJSGhVSU1wZFFZRjJUb2ZRWTBWSWtLSEZnUDlBZlZldjZYMVZKNTBmcGdRcE4wa1lIUnNLQnR0ZnJGTHpzNncwb3ctS2NULTdwdzlEdGtBd2U3TFBTbV9GT3pkdk9mRXlJdndZT2xmZDVuV0g4bkk2MkxTOHFHTzdaRTAwRk50Vlp1MUNKNnNoSUpxcVlxeG1mN0ljMTZkaV90Z01TX2JWT1VFWlV3LTQ2ZUVwaGJ2YXJRaHhseGJ1X1JsVzV6SWJn?oc=5",
+      "source": "Dealroom",
+      "pubDate": "Wed, 23 Dec 2026 19:22:22 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Google Tackles a Hidden Threat to Its AI Ambitions - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9rMGhDcWM3NWdGUjZ0U1JiVUg3SVp3Y1V5cWV5VnZzMWR2SUd1c2RKRkozN3dhajAxY2pEeFNmV2haenZEN2pFaWg4eG92OV9ZZS02dkZ3NWxaZ2U0eGxiR2ViVWlacHBRbEV0SF80NFZscXloUTJOZjV5cmpxY3kzV1Fmb3ZXaEcwZGlLb3dKaFN4R2x0UmVOaU5WaFd1bjZGMXUtZmlQT2pibjFn?oc=5",
+      "source": "TradingView",
+      "pubDate": "Wed, 23 Dec 2026 19:11:04 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "5 unexpected ways to use Gemini to host the perfect holiday party - Tom's Guide",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTQ1SXV3anJNN3poTUhwY3ZyaWhzMFloN2gtYkhLcHlyWlFEbTdKd2RzSmlzcXlDbWhfSTJ3VlNia2tYd0gyXzVHUGF3Tm1hYXViVmZPZE5XSzFGM0RHNkJaM1ktN29JdHNmbUR5dFRwdW10dTlTZzVTZXA0QVJybC1qWlJlLTZrNzdxa1hMWE1GUWJQbUY1RkhCRktwenV2NU9seGE3TjhmLUVp?oc=5",
+      "source": "Tom's Guide",
+      "pubDate": "Wed, 23 Dec 2026 19:00:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "SenseNova's open 4B Qwen-based model plays games by scoring candidate moves - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlFMMm56cHhMZVkxMEVnY2pIem11TURkYi0wczlNMmJuMjNUdE0wQXNoZ0RNc3ZOTm9aQzdSRjZJZk9BbWJSUzh1Z2l4b3BuczBFZl9WYXllTm11SVk0LVJPM1oyQXYyWkNnS24zZ1RxVGp4dkRfMVdkem53QWpDejgzX1k3WkxZWDhRRXZKeWk1S1BQWWtDeDhRZw?oc=5",
+      "source": "MLQ.ai",
+      "pubDate": "Wed, 23 Dec 2026 18:59:19 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "How Nvidia's credit rating cut could impact OpenAI - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0doT01EVC1fV2VpSFZhXy1KeXUxaDREUUdydlR2c2RHWTBITHYyejZLRGhmc3FvZ2o5Sm91c1RNNVNiWXhvWEZIUFVYVHlnM25QVjdVMTllQVdKQjVMVmZKTHEzQk5fZ0ZLcXRGZDNXeUwxRHRiak1vQjMxeUREMFJQSGJ2c0g1YVUyZlVndi1UbXY2T2pF?oc=5",
+      "source": "CNBC",
+      "pubDate": "Wed, 23 Dec 2026 18:53:23 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Readers mostly push back on OpenAI-backed ‘The Barn’ data center near Saline - MLive.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzQ2cGVULURrYjlWallfbXZFOWJZSmFkTUxxQ2c1Yk5JWmpBcEZ0UVhxSm5wVjZHY1AzVTlyZzdGRkxzeFZ5cHVnZkZwdklaRE9Xb0haX2YwS2lMbThwUldoenIycmVmTF96MHNWV0w5bFVHVFEybV9WMkdqS1dKRXFBT3pxdGctREF0YUdmckw1LXJxb0Z4NUptT00yYnBpaHRtZkd0ckhGT3l4MFFoOWVfcWpNSlM1TWk4b0hYRVpHdw?oc=5",
+      "source": "MLive.com",
+      "pubDate": "Wed, 23 Dec 2026 18:40:00 GMT",
+      "query": "OpenAI"
+    }
+  ]
 }

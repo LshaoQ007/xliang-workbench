@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 02:44",
+  "updated": "2026-12-28 03:07",
   "count": 50,
   "items": [
     {
@@ -8,13 +8,6 @@
       "source": "About Amazon",
       "pubDate": "Wed, 31 Aug 2016 07:00:00 GMT",
       "query": "amazon.com marketplace"
-    },
-    {
-      "title": "Amazon rolls out new capabilities for bulky package shippers - Supply Chain Dive",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjNidW94OWp2NWhhQkNiZ0daM3BlLU1NaDJZczRzVnJsVEQwUWs1TnZRWUxfeFJ3c2ZrZmFFUnJnYWxLZkpOUDlLV0oyaW5xMkNETFJQQnZGWXVVZzg3UWpMTEF2R3hZMVF0WlJyY0cwenRnUGVrVEsxS0x3a0toaFlJTUN5RHlRUzYydk5KRlhuenBqanpYMVQ0WnVNc2U5dmh1dmpIMUU?oc=5",
-      "source": "Supply Chain Dive",
-      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
-      "query": "Amazon sellers news"
     },
     {
       "title": "Amazon's Seller Assistant gains 24/7 pricing and restocking workflows - PPC Land",
@@ -27,6 +20,13 @@
       "title": "Amazon warms up to outside AI agents - Retail Brew",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wS0NIbXVnSm9pb3F1LVRXT25VSnpFOGFQRGlKdHEyQm1wQVUzWDZCV3lYQ0dnTDhFdVhOSnd4cjE2MEl6QUx3MklIdi1kNFdpRkszcHJ6VUFhUFNGLXRXZGRHUWROZmJWQnlKazc3YXQ4alNCMUJTTVFEUQ?oc=5",
       "source": "Retail Brew",
+      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "query": "Amazon Seller Central"
+    },
+    {
+      "title": "Amazon rolls out new capabilities for bulky package shippers - Supply Chain Dive",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjNidW94OWp2NWhhQkNiZ0daM3BlLU1NaDJZczRzVnJsVEQwUWs1TnZRWUxfeFJ3c2ZrZmFFUnJnYWxLZkpOUDlLV0oyaW5xMkNETFJQQnZGWXVVZzg3UWpMTEF2R3hZMVF0WlJyY0cwenRnUGVrVEsxS0x3a0toaFlJTUN5RHlRUzYydk5KRlhuenBqanpYMVQ0WnVNc2U5dmh1dmpIMUU?oc=5",
+      "source": "Supply Chain Dive",
       "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
       "query": "Amazon Seller Central"
     },
@@ -126,13 +126,6 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEdWUElLOEtTWHBBR0VfQzdDUkRiS0M0akItXzRCMVh1ZFUwX0lLVVppREV4ZFBTTEl4N1RRMnZjV0NidEVwWDBMNzlsOFp4UmlFRTNDc3RueHBucUxaR2g0dDVHcTVqd0l1cHlJX01nZy1vNWdVUUFoZUVQclF0cWtUWHdfZ3ctVkYxRw?oc=5",
       "source": "PPC Land",
       "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "query": "Amazon Seller Central"
-    },
-    {
-      "title": "Amazon’s Big Spring Sale is back: Dates, details, and deals to know now - ZDNET",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmF6N2ZQNTVjWnp6dWh6OGtOR2tBVkRnVldQekhNMHdjZ0hFUy1BcTRPaXR0SlU4SWJoUW5jdE9OVThYWDFqWnFsSEY2QWdTb0VfWXhmV1NTTy1hWWdYZTZpX05DSmkzclI5TU82SVFyaVJ5d2tpN05udi1BdEJvSjR5YWtQVEIyZGJuVGd3?oc=5",
-      "source": "ZDNET",
-      "pubDate": "Wed, 25 Mar 2026 07:00:00 GMT",
       "query": "Amazon Seller Central"
     },
     {
@@ -262,6 +255,13 @@
       "query": "Amazon Seller Central"
     },
     {
+      "title": "Amazon marketplace enables sellers to sell their products on Amazon - About Amazon Australia",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5abUJDcmZlVXA3b25ZQzhaUlFxQzY0cjYxa3JEU1JWYTJPVGtiQWZwZHRKbVFCTlp2d2ltUmpwUXNmZTNsS0FPRnd1Rld0aXN6R09CMW13Sy0xbGt5b0l5bjhfVENtMGRNOExvNUgxbGV2R0hEV3YzNQ?oc=5",
+      "source": "About Amazon Australia",
+      "pubDate": "Wed, 23 May 2018 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
       "title": "Amazon Seller Funding Explained: Invite-Only Lending vs. Third-Party Alternatives, Eligibility Criteria, Fee Structures - ask-luca.com",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lUlc3UUN3LWV2MWppdXByNHlwMm85ZkxJTGlaWURBMHhqWFNhY28tWUZSeWVjN0d1NF9qbDBQMkRBX1J3NDlGdE1IYVBYSFQyYkJnMW1xMkdKVllY?oc=5",
       "source": "ask-luca.com",
@@ -290,10 +290,10 @@
       "query": "Amazon sellers news"
     },
     {
-      "title": "Small business sales grow 3.5x during Amazon Great Indian Festival 2026 - About Amazon India",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXIwMXFUWjJLRWRkamhxVUxDekswbWFrV3pjUllGNDZtNVpaS0hnb0xYYnFRQTRnZjZoRXhRMDU5XzhyQnBiSl9CR2tvbnM3QUtFYlNpSmxCaGRGa1g4aVFWM01oTVNFVUJZREJ2Z1lfNnpralVPMWtJYjhGTm1TR29sd3NzdW5HWC05Z19OMURaZF8yZEhjZVFR?oc=5",
-      "source": "About Amazon India",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "title": "Amazon’s New Shenzhen Site Cuts Cross-Border Costs for Chinese Sellers - WWD",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPX3FVVGEzSGN5TDI0V1lBemIweGIxVGl2TVJmQ0k0akx0QUQtak5mLVc3LUk3RlNnMG1JOW1pQi10anQ3Z3JybUFoSGxsX2dya3VYNXB1dW1VaEZ3SHI2MlBVS2IzSTZGcGpsSWNZSXRtbF9LUjlGM1JMcTRxd3ZMNnNGbk9kS0o1c1lNNGhfNUh1Ti1iTFZKblBWYjZoM3JtLXF0YzNySExWTlpWSGpDVmI2R2hnZUZRb1hYdnpWNy1wQ1htQzd0cUJOYTBQV2N5ZFM1YnNyQmRFa2NLYl9aS0ZDT3NTTDZGNzlWckM5VHZpQ3FyeHc?oc=5",
+      "source": "WWD",
+      "pubDate": "Wed, 22 Apr 2026 07:00:00 GMT",
       "query": "Amazon sellers news"
     },
     {
@@ -311,25 +311,11 @@
       "query": "Amazon FBA update"
     },
     {
-      "title": "Amazon Cracks Down on Third-Party Apps Over Privacy Violations - WIRED",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fdHdpaFltVU1GVm1CakxKWmFjNXBzbTlBTlV2Z1oydllYcHBEaTF0eVp4WGxFQll3ZkFOSlpmcVZ0MTVaUWFNcl9sMlU2US1tYjAxc0Q5WV9oM2xNMnV6UXNIMloyR1pNUTROSw?oc=5",
-      "source": "WIRED",
-      "pubDate": "Wed, 18 Sep 2019 07:00:00 GMT",
-      "query": "Amazon seller policy"
-    },
-    {
       "title": "SC Supreme Court rules Amazon must pay state for uncollected back taxes - South Carolina Daily Gazette",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2luVTdxZmFyczhYamR5dFo2ODRicEcxQTRnV094TlVKUEt5QUdpVmQzR2JXeXB3VHctSnVGa0pxVHlmd052U1pDR3l4X1ZtaXNoSFV4QVphcGUyQnhXb21OSjlSUXVDbnpJZzVMRXg4ZWVXM2VVU21Zdkk5TXJ5Q2c2NHk1Q3kxMDdXN0NIS05WdlJYUk45UFBSUWtTeVJybTVoMExzZE11OUdpSUtB?oc=5",
       "source": "South Carolina Daily Gazette",
       "pubDate": "Wed, 18 Mar 2026 07:00:00 GMT",
       "query": "Amazon seller policy"
-    },
-    {
-      "title": "eBay Beats Amazon For 81% Of Marketplace Sellers - Retail TouchPoints",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVBRdFdBYWpGc3B1WDRjQjd6SG5CU1FZUTcxUDNFVGRDRUVIc2JhdEJrcFozMjVqbk40SWsxZGtETHBPX0JhN3JKNkRTQTlNTV9GTDdqUHVYZ2lmQmJYZVNIZzIxOTNOZ0xnVE95T0dlVGhycm5oSlpGMTFKS1YzaUE1TzMwSjNtUG1PZ2V1RTJvVG5JV0g2LTF6TTVmdw?oc=5",
-      "source": "Retail TouchPoints",
-      "pubDate": "Wed, 18 Jan 2017 08:00:00 GMT",
-      "query": "amazon.com marketplace"
     },
     {
       "title": "Amazon introduces AI agent to help sellers with tedious tasks - CNBC",
@@ -351,6 +337,20 @@
       "source": "TechCrunch",
       "pubDate": "Wed, 17 Sep 2025 07:00:00 GMT",
       "query": "Amazon FBA update"
+    },
+    {
+      "title": "AWS announces new innovations for building AI agents at AWS Summit New York 2025 - About Amazon",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU91RU1EUXdTanBma3lMeTd3cXlaMzlfdlJTdUkyUWVnR09TVWl3WXRubWlFZVE1cE5YV0gxbEd0c29hdjg1a2VBWXBObDNxNlFGaWE1dzlOakEza21PcEFvZmFaQThpa2hjemFha2hNZ3FNendtV0Z3VU9OWFBYUw?oc=5",
+      "source": "About Amazon",
+      "pubDate": "Wed, 16 Jul 2025 07:00:00 GMT",
+      "query": "amazon.com marketplace"
+    },
+    {
+      "title": "How to Recover a Locked Amazon Account: Customer and Seller Fixes - Online Tech Tips",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hbUROeDhZSmF1aktDWlhONU5GQTVQRTVtay1MWFVoNkMtLVRnbGdTSXVJRUtBT1ZuNU1zNVNQTmN6SGZHblAtMWMxTHVTMkhnbzRnOUhkY3lEdjJQSjQzcXZtZk94WGw3M0plTDlJTWI?oc=5",
+      "source": "Online Tech Tips",
+      "pubDate": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "query": "Amazon Seller Central"
     }
   ]
 }

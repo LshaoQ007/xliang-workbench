@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 03:07",
+  "updated": "2026-12-29 04:48",
   "count": 50,
   "items": [
     {
@@ -10,11 +10,25 @@
       "query": "AI model update"
     },
     {
+      "title": "SynthID Bio: Watermarking methods for synthetic biology - Google DeepMind",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WVZXTHl5UmxibkdDVUlrUlBoNWVCb0lUaThwcDd3QjVLM1FSd0lKSzlROC1sazVFUThoWWZlMWd4SmdObWgtU0g2cXFQM05RbGwyMzMydGZWbDI4V0JQVTJZQQ?oc=5",
+      "source": "Google DeepMind",
+      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "query": "Google DeepMind"
+    },
+    {
       "title": "DeepSeek Builds for Huawei Ascend - Geopolitechs",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdmdBMVNucGYtYVNLQlljN040Q0FITV9TSVh3QWVFbk1aNVRfRnZHWmNpMXdMdy1aT0diOFVlZ1hndmpJOHlrbkRLWWlTN21ZOXU1U3c1Vm1QNElPaU9zZW1UZkxVSlNqaG53b0lSdHo4UQ?oc=5",
       "source": "Geopolitechs",
       "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
       "query": "DeepSeek"
+    },
+    {
+      "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design - Engineering at Meta",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEZ3MUhGWnBzZDB1UFlCaFVRbVRFV25lNVlfeG5zemxaaVYyZWZrc25YWS16aXlyVC13NGtXM0dsU3M2MHhmdmo1eW5yZkMwSTBvVldteDdxdk1vdEZEVlZ5ZEpxMl9Gc3pXTDR5eHhrc1lZS3VDbElORlJ3UTQwS3d0RjdWWDRFNmx4UzBIdWNQNkZIaUk0UkZzRlZheExXZVdUanRZSHRaUQ?oc=5",
+      "source": "Engineering at Meta",
+      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "query": "AI model update"
     },
     {
       "title": "Why AI Agents Need to Understand Your Business - Oracle Blogs",
@@ -52,9 +66,37 @@
       "query": "LLM release"
     },
     {
+      "title": "LLM Pricing: Top 15+ Providers Compared - AIMultiple",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4dVE0RldwT1lSTFpaYUh5eWhacWtnc3ZnTjdBam5KRXRsdk9qSmpxU0pEVWNpWFlENV8xM2djUnJxR2FTSjdvYkVn?oc=5",
+      "source": "AIMultiple",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "LLM release"
+    },
+    {
       "title": "Alibaba's Qwen launches Qwen3.8-Flash AI model with lower training costs - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNFBiN0MydXZkUlB3UHdHb0xzNGNqVVhKdzZVMkQwalM4WWozbUxWSkZuRTljSXdfdjdOUjZkMWN2SEVRSnBXTEJwSlJfdkNqNzJreVp5MDNULVdDZ1ozSzE1YXp6dWR6MzZsOFBlRllhdlZEQmVBa1Eyb1hpQWlMWmdUaGlzeFpUZFlDZUszLU5KRG9SblF0VTNFT092TllTQnVqVlZHY2J3Uk1WblBfOUJGRmFob041dzEwRV9WaU5TWjlxbkswcTVJRQ?oc=5",
       "source": "Reuters",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Alibaba unveils cheaper Qwen AI model: is this what its stock needed? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOakhlbXhLUUd2QTdWV0ptV2poYm1PbGhOSVllUkRuSlZOSndNOEhxQjVuaW9RaldSWlpPYjU0UEczbHBoU1E3R0V4eXd6RVRSVVp3eXVjMVN0VktoeEM2aTZsWG1leFBKTXlWSWxPdDEyVGRFVV9QUW1qcUFPcmZaOGJqVWRzQkJQaU00RzdndUVMVlhkazRxOHd5R0l2MVNWWTFCZXZYbDI5WUkxaFJVTUx1dFRfbWJrNjVhaUhUZy1ndw?oc=5",
+      "source": "TradingView",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Alibaba Releases Smaller, Cost-Effective Qwen AI Model - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFN2VVNaUWE0bXJiNjQ2VWJlbngtWlpzcnY3RG44VlB1eVVhMWNiT21wYmVKSDJnQ0JkNXMycVg5bWRqQ2RIZ3E0d0hzdkEzUlNPV05aUjRUTFhzaXlNdVhVSHFXNGRuZFlPWUhEeEtKemMwdWJValR0MFpZM19OMVRpS1piVVhZWEI3ZmdJZmlDR1B5d2JMRU5DcENuSUktd01Ra0J6Zw?oc=5",
+      "source": "Bloomberg.com",
+      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "Alibaba’s Qwen Team Releases Qwen3.8-Flash-Next: A 125B Multimodal MoE With 6B Active Parameters Previewing the Qwen4 Architecture - MarkTechPost",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPakVUSFIxS2RRQWRUVWdUelZaLS15VmdBbUhXRDdXMHRnWEdTbDdhSXNlQUtqMk1RRkhmVlNMV3duaGJPRTdfQTZyYlB4OVhjaklUanVRSjhBOWJ0OWpJNUZ5MGRtVTJDUEVBdldmVVVzeDg3bGFiR1dabFJfdWZHa1pTTXJ6NEpxS05WRlJ1S0RzSzFfOVM1RXA3U2xTWm1CMVRucV9Xel9nSXBHQ3QwUmU3RmJzLXZoaDRGVERZMGpHbDdCSUxibHFxalBHX20yZzlsODNMYmozalZGSUVwVG8wWFR1bzJDTU8teldBcEtSNEplTlFrRGw4ZE84d9IB_gFBVV95cUxPakVUSFIxS2RRQWRUVWdUelZaLS15VmdBbUhXRDdXMHRnWEdTbDdhSXNlQUtqMk1RRkhmVlNMV3duaGJPRTdfQTZyYlB4OVhjaklUanVRSjhBOWJ0OWpJNUZ5MGRtVTJDUEVBdldmVVVzeDg3bGFiR1dabFJfdWZHa1pTTXJ6NEpxS05WRlJ1S0RzSzFfOVM1RXA3U2xTWm1CMVRucV9Xel9nSXBHQ3QwUmU3RmJzLXZoaDRGVERZMGpHbDdCSUxibHFxalBHX20yZzlsODNMYmozalZGSUVwVG8wWFR1bzJDTU8teldBcEtSNEplTlFrRGw4ZE84dw?oc=5",
+      "source": "MarkTechPost",
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
       "query": "Qwen Alibaba"
     },
@@ -64,6 +106,20 @@
       "source": "PCMag",
       "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
       "query": "AI video generation"
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity - Google DeepMind",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3EzakZvZ2lKbGk1aU5fb19xdGFSeXJfcHFsaG1mYXZtVmhCOUFCVzhwMEF0YzIyLVFaQVYxQWFybXFxeENKdlNRUXFKV1hHRG9xOEtZSnlzN2JHeUFOVEhaYXFVSFpSVEVNeUhNbHJDaVNTbHg3aGp0UDczSTBUV0p1VndLZw?oc=5",
+      "source": "Google DeepMind",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "Qwen Decision Model Benchmarks, Cost and Capabilities - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtUGRqdWs2LUhidXc3cWdJU21nZlNGUGtVZVlKc21HaUNFNE40TWFVbkYtRHFpcmJYaDUyN3pmVTZPMHJlbnhKRTZieWdCSlllTjk0cHY4a0lwLTR4NlJCeThYdFo3dw?oc=5",
+      "source": "Vals AI",
+      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "query": "Qwen Alibaba"
     },
     {
       "title": "What Is the Best Kling AI Alternative for Fast, High-Quality Creator Visuals? - Quasa.io",
@@ -85,6 +141,13 @@
       "source": "TechRepublic",
       "pubDate": "Wed, 24 Jun 2026 07:00:00 GMT",
       "query": "Midjourney"
+    },
+    {
+      "title": "Advancing Private AI Compute with secure, server-side memory - Google DeepMind",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEdFYzJoT3FDNm8zeG91UWJCQnBxa1pJR1dYVEpUTXpWc3MxaUwwM0UxZXNISTR2MXpGeGQzWFQ5VjBMMDMxX1Zzd2oyOGVSRW9Da3lJcTk1WlFKUTBYOTJEU2Q5Z0Z3UzM3UUtxQWFNX29mNUJoNnE1bnp5dzFlMWpudnAwdkpxTEJRT2I4OFc1VTQ?oc=5",
+      "source": "Google DeepMind",
+      "pubDate": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "query": "Google DeepMind"
     },
     {
       "title": "Introducing Support for Local AI Models in the Antigravity SDK - Google for Developers Blog",
@@ -129,25 +192,11 @@
       "query": "DeepSeek"
     },
     {
-      "title": "Tools for building a golden library for all of mathematics - Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
-      "source": "Anthropic",
-      "pubDate": "Wed, 23 Dec 2026 20:49:09 GMT",
-      "query": "Anthropic Claude"
-    },
-    {
       "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks. - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5",
       "source": "The New York Times",
       "pubDate": "Wed, 23 Dec 2026 20:11:55 GMT",
       "query": "Gemini AI"
-    },
-    {
-      "title": "SenseNova's open 4B Qwen-based model plays games by scoring candidate moves - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlFMMm56cHhMZVkxMEVnY2pIem11TURkYi0wczlNMmJuMjNUdE0wQXNoZ0RNc3ZOTm9aQzdSRjZJZk9BbWJSUzh1Z2l4b3BuczBFZl9WYXllTm11SVk0LVJPM1oyQXYyWkNnS24zZ1RxVGp4dkRfMVdkem53QWpDejgzX1k3WkxZWDhRRXZKeWk1S1BQWWtDeDhRZw?oc=5",
-      "source": "MLQ.ai",
-      "pubDate": "Wed, 23 Dec 2026 18:59:19 GMT",
-      "query": "Qwen Alibaba"
     },
     {
       "title": "China’s New Qwen-Based 4B AI Model Can Play Games Without Generating Text, Will Run on 8 GB Gaming GPUs - Wccftech",
@@ -178,25 +227,18 @@
       "query": "AI agent platform"
     },
     {
+      "title": "Google DeepMind's Rob Davis to speak at PGC London - PocketGamer.biz",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44dVpMOHBKWXNlYS1KVUVRVGV3V3VnS1M1dEFoektYUXhCYjRPZkFRU0lsbXB2LWRNY3RJSVZMa3BBVV9ObVZrWnJVMlkxakVWel9ZSTRRc2E5MVUxWkFybGh4YXowd2NaemlvUQ?oc=5",
+      "source": "PocketGamer.biz",
+      "pubDate": "Wed, 23 Dec 2026 15:53:00 GMT",
+      "query": "Google DeepMind"
+    },
+    {
       "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWpHeXA4UTBoTjIzT1A5MWxhYXpXMHpPOXJaeDZKRzhJWDVTWWxkTkVTVkxmdGpBeGtQY19rX3lzcHJlcDZRQkJ4dFdmR3JXVW9iVjRzcUxHT1V4MW5SWFBRMXN6S19mZ2VMQnFUc09OWXVKTFZUVkEtV2s1d2FXRmN1bHFzc0Rn?oc=5",
       "source": "CNBC",
       "pubDate": "Wed, 23 Dec 2026 15:35:38 GMT",
       "query": "Anthropic Claude"
-    },
-    {
-      "title": "Claude is refusing to do a ton of math now - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1cxUHBnMG1DcXVsWkN6Q3VXbWZ2dWRES0M1YmFSeGZFMUxRUUwxN0ZZSmZkMDh5WW42dkFaVF9ZbHJvOUJBTTU4NEhxaFZEUlVxMnh0V0gtbGxHUWs4WXZTWGthVnhQaHhUM1J2NHpUTkVRV0RqeVJ1dG41cHFtNTNyck1uSG5CT3lYUWZxRnQwZjlmUlAweGpocEhMMWF0NFNfVg?oc=5",
-      "source": "The Verge",
-      "pubDate": "Wed, 23 Dec 2026 15:13:22 GMT",
-      "query": "Anthropic Claude"
-    },
-    {
-      "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model - PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQel9pY3dyTm9Pc2ZCR1JfNDZZd1djc3VnV0JmZmp5Z2s1Zm96bnJOTDJXSURpZ0QzTDB0SjQtelVSbmRyX0VvM3E3eTBBUmVnUWViS0h3WndENXZxYndXTmlGNG9FcFk1Q0lQSWF6SUZZc0FyblVDOERpd0V1MTN6bDV5Q01YelJwajNPVDVlY0hiMm1YblcyajVzX0oxbXJhNzlEQ2VNTFpIQ0RNSC1EWXE1d2l2bHNBN1NlcmpBbw?oc=5",
-      "source": "PR Newswire",
-      "pubDate": "Wed, 23 Dec 2026 14:00:00 GMT",
-      "query": "AI video generation"
     },
     {
       "title": "MorphStudio AI Review Can This AI Video Generator Simplify Content Creation.webp - The Arab Tribune",
@@ -248,6 +290,13 @@
       "query": "AI video generation"
     },
     {
+      "title": "Google DeepMind adds security checks between AI agents and their actions - Help Net Security",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2JyTFNWLWEyZXFiZG0xZy1LZE9ZRHZsSEU4MVlEZ3lHcE1aZXJ2dGNrOWR3SGo0RjQ5R2trMlpYUm9kYkF2QmRubGFqQlo5SmdtN1lJVi1EMlV6Wm9XLTk4UzFHSlExLXh1d1cyc21nSmRybkRzU1JQbHd3N18tTw?oc=5",
+      "source": "Help Net Security",
+      "pubDate": "Wed, 23 Dec 2026 09:06:57 GMT",
+      "query": "Google DeepMind"
+    },
+    {
       "title": "Kimi K3.2 Flash matches Moonshot’s flagship model and beats DeepSeek in AI benchmark - TechNode",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFdGUHh2ell4cFB1OFlQOXc3THhQTFh2c2k1MjFvQVBKUWhpc1hIRGNyOXAtbmZnWGJrTDN1WGYtVnBzZHVuZ3Z0TDRUUzBNeWRKd1VhY0lfS0tSUGRYUlVTTVRXdFMzMHU2b3Zwc243aUVYNS03WlhlcklWMzQ2VmtiSm4wQVBvZXphbS1oS1VWTGZPa0F5aXpYMlFyM1JMT3BCQTRIUHlrQVloTkJCRmJDcVdJMWc?oc=5",
       "source": "TechNode",
@@ -255,32 +304,32 @@
       "query": "DeepSeek"
     },
     {
-      "title": "F5 Bets Big on AI Agent Intent With Zenity Buy - Dark Reading",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQck1pV2xTOVNYRDd0VDFIMEplVTExZzZ0R0hEXzdyUGlicmJ1VWRBQUs4ZG1oXzhzd2ZJb29FWEVFRWdkaWE0eGlfeUhJMk51clhZcTNxdEluR1d2OVBEdVB4Y3Fkb3QtajRzM3NET3Y0V3V1OWdSSmMwTmx3WHR0eDluWHhlMWsxbGkydkJiOWFMeTBSX0JGM04xZi1MM1AtTUFvT1BkclM3M20zMFF5c3htOA?oc=5",
-      "source": "Dark Reading",
-      "pubDate": "Wed, 23 Dec 2026 08:00:00 GMT",
-      "query": "AI agent platform"
-    },
-    {
       "title": "BTC news: What Anthropic's Claude found when it examined bitcoin's quantum backup plan - CoinDesk",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelZ0VmdDR2EzNUFDTGw4N1RuUzVqb2U1a2QzWDdLZnRCTzVkVzlpZXFRU3YzOWtwSmxMVE1aeEtPN3Y3cGYteU5qMDJDdWM4YlROV1VQdUp2emgyUi1YLVdSRjZtTFo5bjBsRmpLTUtOdW81d3czczN2V0VnWTBibmpObjJsV2R1NTh5NDhqZVFRN2pnbGtDR3B4dDBaTTlMVGt0a091cmNlOF9zbU1hT19veDRyaDMyVUh0emdYOGw?oc=5",
       "source": "CoinDesk",
-      "pubDate": "Wed, 23 Dec 2026 06:43:02 GMT",
+      "pubDate": "Wed, 23 Dec 2026 07:26:19 GMT",
       "query": "Anthropic Claude"
     },
     {
-      "title": "DeepSeek Endpoint Benchmark: V4.1 Flash 1214 - remio",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NWHRaM0E2UGpFaE4xRDFkbUV6dVFiNHBpX2ZSVkdhdFJ3RUd4ZVZSa1hjcVllbjRhRVRTQXAxN0poWERhY0hGLUpwa1dwRGtXTUFfMnFDaU1RTEx4R0ExM0tJazhNeUdneS1YQ2FiZ0lFemR3WU9rTzFpcklNdw?oc=5",
-      "source": "remio",
-      "pubDate": "Wed, 23 Dec 2026 06:16:48 GMT",
-      "query": "DeepSeek"
+      "title": "How Google DeepMind is closing the loop on Gemini post-training, agents and science - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVWtfc2pUVno4TnFSZk5LZmxvaGVqQ2ZNVF95X19PUmc0Tklub1pnbFRLb3IyNHNYZ1hST1hxN2VBN1VkSFdadTl0ZllsS0dINUxLNzhOMXVHX2Q5Z3pubkw1M1lIUzVseC1iZTgzaDktc2pTN2NiVm1SNk9wWkFKcTQzMmpYRmtqbnZqQXRTdG96QVFtekdMa0VUcHFXUjFsM2lSNG15MUZ3RWpUcEVSX2JWN0JfU0k?oc=5",
+      "source": "Dealroom",
+      "pubDate": "Wed, 23 Dec 2026 07:16:07 GMT",
+      "query": "Google DeepMind"
     },
     {
-      "title": "Anthropic has updated 'FlashProve,' a tool that proves output was generated by a specific AI model, with improvements to architecture concealment and efficiency. - GIGAZINE",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53SVM2Y3dpYzMzRkMzNWp4eVV0TUxkbXpDdmxUTWczNzlGUWx1OW5NQ2pMakJkMlZyenFiNXdNS0hBTklvWnNRaExldkhTUlNaRmFhdnpFTjNSZHZrNHpScTI5YzF0WGI1cExfSHJhUzVUZ2RRcXhKV05B?oc=5",
-      "source": "GIGAZINE",
-      "pubDate": "Wed, 23 Dec 2026 05:00:00 GMT",
-      "query": "AI model update"
+      "title": "A Google DeepMind leader explains his beef with personal AI agents - Business Insider Africa",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVXlZX2UwNllKeFB5S1p3Um9BY0JwVWRzTXBJRnYzc0Rnb28za1BXUEVJbUhmQVpBWmxiNDVrU19rdmdUU282elROVHZXSkpMQU5yOUE5azJtQ3dUNDd0UnRSRTZ2UEd1QVhUZDFoZmFIX1N5SlBHYkpTejJLMWoweUYzdFFPVDJjRlFRZTdjRk5vajVVU3RPU3JqV01jRzVnMzBCZWx6c3hGRFVmWHB0ODVwb0o?oc=5",
+      "source": "Business Insider Africa",
+      "pubDate": "Wed, 23 Dec 2026 06:52:10 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "A Google DeepMind Leader Explains His Beef With Personal AI Agents - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYWMzUmpLbVhBbWpiZk1faVBNdWJKQzJ5OXVseEdPODR0dElFVHZBS3o5YmpnMlAwTU1qaWZRUkdrdDcxR2U4MkhZZFRZLTMxUjJSTDR6emswcGEtak5NQWw1QVVWblRRWDFSQnZEZ05qQUl0aXZwT2llS1hjOVJtUTRzR29Ld2dDX3dmSGRYRFc1di1VZndIVGMtc3pZNnBKRUh2VlU5RjJtZG80bHc?oc=5",
+      "source": "Business Insider",
+      "pubDate": "Wed, 23 Dec 2026 06:52:00 GMT",
+      "query": "Google DeepMind"
     },
     {
       "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say - CNBC",
@@ -290,11 +339,11 @@
       "query": "OpenAI"
     },
     {
-      "title": "Mistral Voxtral 3.1 Speech Models Launch in Public Preview - Emergent",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13NW03aXo1Qk9QNWVEMEJ2aERZRml2TU9xcnlMa2ROSnlKYlhMWmZZUkl1ZUlRSUdEanVkSGNycXN3Y2RPRzR4ZkRldmdYbFg4QWYwdENtVVNnVW9mcXpIc0RnZGZKZVF4WXZSUFNLdFotNzVNSG83QWdmMHUzZw?oc=5",
-      "source": "Emergent",
-      "pubDate": "Wed, 23 Dec 2026 01:01:29 GMT",
-      "query": "LLM release"
+      "title": "Alibaba's New Qwen Image 3 AI Wants to Be Useful, Not Just Pretty - Decrypt",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HWVRFWXFWYkFhZW5zYm13U2hZbkY0Yk03RVp6Ni1oN2RpakJNWGJ6RXFVU3ROelZsbnY2cVdJcU1nS1UteWZNSk0xQ2NQeUthdGtaRm9MNWxFVjlORVYyVEVBU010S1RMVDVJaWpIdFZqeFUzMGdPRDVkcmI?oc=5",
+      "source": "Decrypt",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "query": "Qwen Alibaba"
     },
     {
       "title": "litellm 1.107.0 Compromised on PyPI and Docker: Credential Stealer and Hourly Remote Code Loader - StepSecurity",
@@ -302,55 +351,6 @@
       "source": "StepSecurity",
       "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
       "query": "LLM release"
-    },
-    {
-      "title": "LiteLLM 1.107.0 Compromised: Python Startup Hooks Steal Cloud, AI, and Proxy Credentials - Endor Labs",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUkxcDdfbHllMjJ6TUNVeU5WTVlaZ05pUExYV2tITGhhUG9HSl8zbWhLUUxXeVVtdFdYSnoySGRmaUdiWlprZTg5ZXFWZkF4Slp4ZEl0MDNCV1FQSjR4WVM4WTRaUUJZaEhHT3BNZ3FFUGlIUHRaUHlBcjJ5NmFOV1hSSlUxQ2dnSjlwbmxUVVd2dGRKeVZqWlVvMDY1cGdTcU1ScUhEdlQ1TnVqWjREdVU3anZ2ZzMw?oc=5",
-      "source": "Endor Labs",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
-      "title": "LiteLLM Compromised in Supply Chain Attack Delivering Credential Stealer and Backdoor - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rdFNHNXNqaU9VNHk4OTNlTmI5TUZCcW1oRHVfUkg4T083SGNuemw5cGlOWFlyQnNqMzVpU3RHZGNzZ2UzS21UVjZySllFZGVINERHYmZUUjQ1d1ZlUjVSQmJwRG4yVTU2cVdWZktfZlE5OEF0S3RhSmJfZXZKZTA?oc=5",
-      "source": "The Hacker News",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
-      "title": "LiteLLM compromised: infostealer and RAT in PyPI 1.107.0 - Aikido Security",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KMjdTak13Y3BwVlQ3Y3V2OThuYWVib3NSQjlrSFJEYUpKcUtpcWwwbGVrbzhXMk5CNkdHV0pPYkhTLU5oRjRpdjZvdnlUSTJibnNQbXdNLU5pbDNYTlJteTlBM3ZzT3F5LUtxcUZra3M?oc=5",
-      "source": "Aikido Security",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
-      "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXI4MDQ5UDdXZDNuUUpwYkVwY3RYM05lZzhqcFhlb0NfeDVacEFfYkNQWkRuNDZPM05pRndYcjZ2QXBxeHA1ZnpaSVZjNEhXRnZvdkhTZTR3aFppbVlxUXJpeHRhSXRvV0R1VFRuUmhNeTdmdkJ5ZVNmSGFmWlNPbjZ3?oc=5",
-      "source": "OpenAI",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "AI model update"
-    },
-    {
-      "title": "Broad access through consistent standards - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbmliRnNKTFhtVU93U2NHcUZCY2JUdW1QZ0o2RzdmTnpPMVdmOG9Sd1N4aWZCRzEyVUE4YzVmamJqYXdJWWJUWnpsM2tJNWdubU13VHQzNUtNSHJIUTZaUHk0TVViMUVtMUlHUTVEOEJyVlo3VHc?oc=5",
-      "source": "OpenAI",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "AI model update"
-    },
-    {
-      "title": "Midjourney vs Leonardo AI: Better Images or More Workflow Control? - Quasa.io",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc0dyVGlNVi0yd3MteHlySlRfeFBrZlFwZTh2Z1p0U2U0aG15alNuTXY5MU5KZWhpSll6SExpenNvTXdacXhVTzUyeFZvYklMdFBDa0NUOHE3RVlZOUg4alEwZVNIYWhFT3l2dElsWHpEWUhCTlU4VExZQlZHalB2OWF1Rkw0aWNLa01GdjhlaVFlQTg?oc=5",
-      "source": "Quasa.io",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "Midjourney"
-    },
-    {
-      "title": "FASCSA Orders Require Exclusion and Removal of DeepSeek AI - Crowell & Moring LLP",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzJSLWRySTRlazdTeWJINjlIUWRTRXM4X0d6UFgzYy1vcmNxQWJyRjUxUVlQRGxvY2dFS1JHandNdDVPWDdTSUdXMFh6Q0FpS2FnYjd1bko0T3ZyQmJRcWgxak9MRVBhU09BUU1tZFlQNFB6N19XNHhPbUJrVThCUkRGTTRJOV9DNFpDVGhFWjVNOWpKTEpMQkFDMTB3UlY3WERsVFdHMW83cXQz?oc=5",
-      "source": "Crowell & Moring LLP",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "query": "DeepSeek"
     }
   ]
 }

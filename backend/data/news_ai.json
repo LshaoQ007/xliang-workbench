@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-30 03:39",
+  "updated": "2026-12-31 03:48",
   "count": 50,
   "items": [
+    {
+      "title": "Super intelligence - National Institute of Standards and Technology (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQnN0U1VjRWY5TUFWRElmZzJMZFl5VjM2UGlmanFnSnp4bzF6dnNXZnNYYkpsSk1HeWZqMk5nY2ZzRVhWdVF4LU4wWkJXUXd0?oc=5",
+      "source": "National Institute of Standards and Technology (.gov)",
+      "pubDate": "Wed, 30 Sep 2026 19:12:46 GMT",
+      "query": "AI model update"
+    },
     {
       "title": "SynthID Bio: Watermarking methods for synthetic biology - Google DeepMind",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WVZXTHl5UmxibkdDVUlrUlBoNWVCb0lUaThwcDd3QjVLM1FSd0lKSzlROC1sazVFUThoWWZlMWd4SmdObWgtU0g2cXFQM05RbGwyMzMydGZWbDI4V0JQVTJZQQ?oc=5",
@@ -10,347 +17,340 @@
       "query": "Google DeepMind"
     },
     {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash - Buttondown",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjkxTTg3Y1dSZEk2YjVBWjNoeGpRWHhWNEQ0UVh2eHB3SDB4VXBWS2hRN0Znd0daMEZRWWc3VmRlVF9GcVRtbEQ5MEZid1NZT1FEZlNvanJJYVJ5SXpGenI1V3lTZ1R6RExYbUZaT0oxWkFkSEd1Mkp5MzUxcTZ1UGI3a2lhWjJqRGJpd2ZmOURuR2Q2Tmc?oc=5",
-      "source": "Buttondown",
-      "pubDate": "Wed, 30 Dec 2026 03:21:58 GMT",
+      "title": "DeepSeek Builds for Huawei Ascend - Geopolitechs",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdmdBMVNucGYtYVNLQlljN040Q0FITV9TSVh3QWVFbk1aNVRfRnZHWmNpMXdMdy1aT0diOFVlZ1hndmpJOHlrbkRLWWlTN21ZOXU1U3c1Vm1QNElPaU9zZW1UZkxVSlNqaG53b0lSdHo4UQ?oc=5",
+      "source": "Geopolitechs",
+      "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT",
+      "query": "DeepSeek"
+    },
+    {
+      "title": "OpenAI now lets you build and preview iPhone apps from an iPhone - The Apple Post",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONWp6dGJoWE05NHgtakFJMGYta2d0VHRLcEF1RnJKQmdCYmEzTDhERXl3Wmo3OWUtLW1FbW5sMmxCV09wM1lEWmlDQVdwTUtMWlZQSkpUaEQ5MGRMT2IwQk9zNmR6c3dILS1fV3NCOXc2WlhHZC1WSjN5SFZpblQxR1Vjd083WjVTZlZvemxvS1ZiRWVOS3BJNDNCOVpwa1JRYVlYQ3pWVHVNQnMwcGxxRtIBtgFBVV95cUxQYWZHLTJzMWV3X056d2V3MlBGZzd2azRUQlU3WnhlalRwcFVXb2ZpTzU5dS02c29WUEhqeG04dmE3YzdNQ3JQOW51eGl1V2ZUMUwtTkFyZm5EQUUtYVI1RVdtMjNucUtuWEt6akxOeUhZbnptekhXQkxmV19yRERKdVdodnExcm0xeUFBNnZzX2pHUlBObHkwQzlRd1Y1MUxqLWxPYzJzWlY3NVhER1NqNzV1UVRSUQ?oc=5",
+      "source": "The Apple Post",
+      "pubDate": "Wed, 30 Dec 2026 23:56:25 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTcwdV83U0o1S0RDNUdoSkpkZmpvLWlDLVlpUkpjel8ySnU4V0ZTWkRWTkh0ZUlaTndXWmlXVDZrV3ZXQjBXbE81VGp3TzM0YlNwRW9qRTEtZVFfSkRydDlsRlVXelRES0daT2hrUDBMWmZVdG00dl9nX2QyZURqQ1JZc215WkQ0ZEJ6aEdjc19xeHdacGpDTXFRUjdwaW82clI4dHdVTERaNFZkZmloVFdGYzVQcXRLSEE?oc=5",
+      "source": "SiliconANGLE",
+      "pubDate": "Wed, 30 Dec 2026 23:37:00 GMT",
       "query": "Anthropic Claude"
     },
     {
-      "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeno chips: Report - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd2JfZ3p6T3hIaG1JWTZBa3dLdnRyRTZpNDMtd1ZjY3F6dDlaUFBVQzd2TzRNaTRoZFZLdmN6ZTY1bXRQVE9jWHBqTjNiSjFHMTJCejBCVTlfbWZGMXZNMndTUVM1ZUNiSERRRTdYWnlJeGl0ai1QUFZUOGg1TWxOWUZUWVlmVkh3YThROEpfcTcybTltV3QzX3hCbzRJSGxBdDVoVXUxYWltNnJPNUxkYUM2YWFHUmRSVWdiaWM0WXhlZEtQSk1yOE5ENGRJRUFmTWdhcVBMZmFybVVsZERPNWhTWGVnMHlV0gHuAUFVX3lxTFA0bHlpUk10ajJ3dmVQUXh2S3VnOExoMmFoOUtEbHlRLVlLNGUwU1c5OHM0WUtxb3d1MjBfaDFpNVRRZ0g1a2FwZjNaOXR6S2NfVHo5VjZDekdwNnBPZWV1endNODcwYXdZMUY1VFQzYzY5NEFNSURCaFhoYjh4cERTM0g2empxMlk1YzVveTNiUWRrbFhCZEVNQlk0R1lZWTZwY1ZmaEp5enFXRVRnS3hnOUg4WEhlVkF6OWlac3YzNWNnYzF5aEFQbmloQTJNc3VYVTZwRDVvMFhqUk9jWFJtelRHME9JdUUxZXUtNGc?oc=5",
-      "source": "The Economic Times",
-      "pubDate": "Wed, 30 Dec 2026 03:20:48 GMT",
+      "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMjVDdExHQzVFSVlacjFsVkFXZ0MtUmpLOFdhbDBuY21iU1c2Z0FzLWZOdnlOQi1WWEgyRXhkSHhwS2JrUDBNSTExY1c0ejBlS202c1h0TGpJSzFMeFpjbF8wcmI2eVJvX19xaFY5WUpRanAtVmVycDIydEN0aV9WUmdpaGgxbVFNLWUwMTQ0Ty12WVl3by1NNVB1Mzg3bEs5OFNYQlpoWXdwQXBLay1QanBqY1IxMXhNdUNlVnVYUDU4a0lKdkdlVm1CS3h2Z3lRdWRRMUFYYXkyRFN1SF8zVk02cU5Ja0NpUXR3?oc=5",
+      "source": "Stocktwits",
+      "pubDate": "Wed, 30 Dec 2026 23:19:09 GMT",
       "query": "OpenAI"
     },
     {
-      "title": "DeepSeek tops AI hacking benchmark with a simulated 23-cent breach as 13 frontier models refuse - dukagjini.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5",
-      "source": "dukagjini.com",
-      "pubDate": "Wed, 30 Dec 2026 03:19:44 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdzd6VDN0YVFHRlc4M2tYdzBHNXBPd09aVEdpTW0xTmZ0eW5rREFpSVlKQi1WQklIQlRnTEdDUElJcXRnMzFmZDRrYzJBdktaZ3k1dzhKYUZLNmFzUFFWOEJkcjJVMmFtRTlZdE5LOFVUc1c3bVBtQkJZaE0yTUI3ZkdhbU5IVTZKOXI1OERFZmtzeFBpempPWEtuR00wN0dFLTI4UzhidlkyeEZKcnBMNE9UOVo2bzhfQWV5SkdmcVZtOGp6N1ZGRlh3?oc=5",
-      "source": "Investing.com",
-      "pubDate": "Wed, 30 Dec 2026 03:14:34 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Alphabet (GOOGL) Hit by Gemini AI Code Breach - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQck9uU1dlYUpYbEhPNzRiOGQtZHFvVWs5NWlxWGlwaXZ0dUcwbDlBV0dCZ2tLcXpMcm5pZXo2My1OT3c5bkxOTHc2MjNFblZPLUtpSXpzZVNnRWRxMXN0VE5jRHhWZUJYYWZFUld6RHExeThZc1ExaDMwWUkzVEFETlFFRmVWYndpOGc?oc=5",
-      "source": "GuruFocus",
-      "pubDate": "Wed, 30 Dec 2026 03:06:05 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Everli Builds Agent-Ready Grocery Platform as AI Shopping Race Heats Up - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nS3BVTjEzRXhWSzNpTzBFMXVsVU1XYktMclBWR1JBUnFkVC1odVV5ZDdENFdVUmJJTjM1YzVyeGl6V2FMTFlxYUhqcHMtemp6VVE1WVdKSTZLVlpXV3ZJZC1sZVFCRzRBRzJSZ2YtS3pVQ3NZc0E?oc=5",
-      "source": "BigGo Finance",
-      "pubDate": "Wed, 30 Dec 2026 03:05:00 GMT",
-      "query": "AI agent platform"
-    },
-    {
-      "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
-      "source": "Reuters",
-      "pubDate": "Wed, 30 Dec 2026 02:53:04 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "OpenAI’s Skydive has a Chinese challenger. Is talking the new clicking? - TechNode",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVNCb0xyOFRRMUplVDRRd0pVeU4zQVBSbG1vamJxNlpia0I0dWxCYzNjZUo2cTBkbmpKbV80TmxpaGZTT0Zjb1E2MDBsZWo3RG9qejBlVnVQSHYxUUZqZTNYT2ZJRWd3aEtxdHE2TW1XYWFRbkZRVTh6TldZZEprVUs2X2NYU1FfOEhjNTlHT29JQ2lwMG1ZcFdQQzNVQkx6NXhv?oc=5",
-      "source": "TechNode",
-      "pubDate": "Wed, 30 Dec 2026 02:52:36 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
-      "source": "CyberSecurityNews",
-      "pubDate": "Wed, 30 Dec 2026 02:50:50 GMT",
+      "title": "Anthropic scrambles to win back trust after Claude app test - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWExLZlctTDc4SUZuUjJfRnBIVmN6M2lBQ1NiX0ZsSFZzclhZWndvTzY4UmE0WGV0VkI1ZUtGU1QxZkxiNEp4dGVMNGVMcHhTcXFSOTNyNTFHN1NSanI0SXdzMVMwYk9wcnVWRmhLaE1HSG85elBTRmxiMy1qckJnWGgyMmRIS2lxZG40?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "pubDate": "Wed, 30 Dec 2026 23:17:00 GMT",
       "query": "Anthropic Claude"
     },
     {
-      "title": "Oracle Borrowing up to $16 Billion to Buy OpenAI's Jalapeño Chips, the Information Reports - U.S. News - Money",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblpadWRsalBoSmRDQl8wcF9zTVNmM29OSlcxalUxeVJocHVhRkhlWHR4cU9kNWpFeW5ZaDRxeHNVZ2lxaTRWNDc5MVFvTG91ME1iRGtZZ0xZMGVKenN4U2ZLZmE0VEFOUWFpVVA2VTVUMjFmQXJ1OWtwV1pNZUVpOVFobk5nUnNsVHpQdzBoNFpZaVY3bE9MQ2pJNzhpMXh2R0kxQmF0RU9RWjB6alBtZ3hKeDZtUDdOMXVKcXlGdUdidmZUb2xPWUU5WG9PUEpnSkw1ems1ODRIcWMyYmRzRg?oc=5",
-      "source": "U.S. News - Money",
-      "pubDate": "Wed, 30 Dec 2026 02:50:00 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Hackers Breach Google, Steal Code From New Gemini Models - Newser",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFpkeThVVkdkUXZWZnVTVlhCYjBHZXV0SGpHRFBWRmVtUlpULWxqMHhLU2JlVTFKYkZvQk9RaWVCOW8zcDJ6bU9ySDNSdmJQVVR1bmVmZDRIaHY1VWp5OGkwVGhPTWtBbTVHeGFoUnI1NmIxbzdBWGxpaTFNZnl6cUtLM201Q2dCalF0NkVndmtHVGdMUm5ZMlRSU2M?oc=5",
-      "source": "Newser",
-      "pubDate": "Wed, 30 Dec 2026 02:46:00 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Arthur Hayes Calls Anthropic and OpenAI “Bad Businesses,” But Won’t Bet Against Them - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQllRc2M2bWtBSTZydGZBZGF5NXZPZU5OdzJXVUVaWkI1YU43aTVrLUtpZ0wyRTdXVjVjbHRYeTdiTWtqNXg0cm1JVi0wM0ZkU285ZGFvb2dVaW8xLTgwdXF1ZXA5ck8ybjhJdW05cVJxYm1oSFpyc0RqSXdSSHRXWHphOUw1Y1c4ZDMybU9IaWJMZzQxTEc0dTFfUTFGMjhpMWc?oc=5",
-      "source": "Yahoo Finance",
-      "pubDate": "Wed, 30 Dec 2026 02:42:57 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips - The Information",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5",
-      "source": "The Information",
-      "pubDate": "Wed, 30 Dec 2026 02:39:00 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Anthropic Claude \"Umber Finch\" Mobile Checks Revealed - Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNDVCRzhFN3hIYXVpOExxWGpVVWF0aHF2TEt1bkk0eXlBeFB3Wmx2dmpvNXJlX0t3dWxQeXJtU2ZpOXlyajAtdU9QOGViR29uYmI5Yk1GMXBBUTRWVFNNSGhjbG1xMzBQQUVOSmhtTWNLZENxdnRfdlV2SUlKT3YyZ0dWckplLVJJclFWa0p0NF9Wdw?oc=5",
-      "source": "Briefs Finance",
-      "pubDate": "Wed, 30 Dec 2026 02:37:00 GMT",
+      "title": "SpaceX Spent a Year Training Grok on Claude's Outputs Until Anthropic \"Shut Down the Operation\"—NYT - Mezha",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDh0TGh2Vmotb2hObG1NdHE0dlhuLTBjVzVHOV9henRQS0RWNU4xR3VGa3otR0xSQURFOTFMYmU2XzBKTDlQREJyT3U2VmNTOVJhZ0wwbXV0UkR3WG9JYjNSMjZVclZ6dWZFTWo3cy1ad1VYRzZyOXZpdFNVaTVuLWp1Y0jSAYoBQVVfeXFMUEUwT254anVMbTVDanJoTVVvT2VVNF8tNS1zcGJvUzBQaWNaWWNMWUdXWk9ZWWxMZVd3VF9YOWJKWHBpSjk4SlhWZHhDTjJ6bzluMWE5RUhldHdFSkRpVDd3ZkN6V2hrUVIwcUp0ZGx0RE1DSjRiMGdfeXNzR1J6V3VpaTgtZjV1QVpB?oc=5",
+      "source": "Mezha",
+      "pubDate": "Wed, 30 Dec 2026 23:07:00 GMT",
       "query": "Anthropic Claude"
     },
     {
-      "title": "AI Agents Could Soon Buy Your Groceries: Who Will Control Online Shopping? - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkV4YTdqYS1WUGxiT0t1dU1yZmNsbnhvb3NEZVJwWWpVc1F4WDRfUW9uSERNVl94OHdsUUlpUEItaURwZGxXSUphcGc0NXhZcnk2ekVsdHYxZFJQeV9YS3lhT0w0ZnkwRnpvOTRyd21qZ1hXWTlLb25PNkZTNmEzbWpoak9sT0VYZGc4RVBIY1JJdXptRjNUTk0zWUhDNFBlRkE?oc=5",
-      "source": "Coinpaper",
-      "pubDate": "Wed, 30 Dec 2026 02:30:51 GMT",
-      "query": "AI agent platform"
+      "title": "Anthropic Staffer Calls Claude 5.6 DNA Block a False Positive - AI Weekly",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1Exd0V4bFZNZTQ2UVpNREVESXFFUmRWZ2VHWUpWMmtEQmItWFBWb0Vqb0Q0NlBYc1dFdVk4eVJleW5walR4U3hMMUZrdXdkX3RheEZIZVFrT2c4LXM5MlJJZml5bVlaRUlkZkdHUkVXVUdVU3ZNZ3ZmZE5jb29SejVCRnMyZWtrZTU0Z3hzS04?oc=5",
+      "source": "AI Weekly",
+      "pubDate": "Wed, 30 Dec 2026 22:58:25 GMT",
+      "query": "Anthropic Claude"
     },
     {
-      "title": "Google Reports Christmas Eve Hack Involving Copies of Gemini AI Model Code - NBC Palm Springs",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellhNGVIVmVNRWRmOUQ1d0FnODNQYWNfMDBwdFo1UDVmRXNKVWNRLU5QeEJNdnNoZmdfZDdYUFVBeGJ5ZGZlTGttT29kNHN4cXBscEZHU0NCc0NUbFFWSlNkLXd1a1d2UDhhdWpnOTl4VTJSc2NVSHRhR1lKODBOcFk2Z2NrR0FCVkdKQUZNTXVWYUpQQWZXWWN3SnVVb01XZExHRWNYMks4M1RvNDdrbVlhS3NCZFhaOW1mOXQ0ekpIcTNta1JPUkh4U2hSeVQ2SHdITDhlalAwZw?oc=5",
-      "source": "NBC Palm Springs",
-      "pubDate": "Wed, 30 Dec 2026 02:25:00 GMT",
+      "title": "Musk on Claude at SpaceX: ‘They did not cut us off, I cut them off’ - The Next Web",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnRFZGZyU2wzeFlMR3MyMzY0dTMtMlhkRExaQi1WaGRwVnFUU2dvbzUxTExDUi1EUHJ4bDNJV1NPVjZQOTRoSG1uYmFVRjlFNHMzRzhpdWtMZGZtM3ZIOUxHMW44TFlkZEJPWk5hT0RJbGVlemNJaUtuclBrTGVGeWUwUko?oc=5",
+      "source": "The Next Web",
+      "pubDate": "Wed, 30 Dec 2026 22:57:46 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "SpaceX Secretly Used Anthropic's AI to Train Claude, NYT Reports - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzlxazFnbDJoUmlQQzRkak9VenpWeGxaOXJpM0JnNFN4bktlaWlHeVpZUEduZkR5dThQTFJ6Nm1JRjVTRnpqRmtuMlhZTFF5QjVEZGREcDdVM3g3TWI3bEg1ZDJ5ck5xYmFSTVh4MUZzZVB5ekszVzZRRXl5Zk9NU2NQR3A0eE1IdGRhU0V0TlRPbTAt?oc=5",
+      "source": "Gizmodo",
+      "pubDate": "Wed, 30 Dec 2026 22:49:32 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "SpaceX accused of training AI model on Anthropic’s Claude - Semafor",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPckRWNnplalF4Qzd4YjhnbDNMOUtzdVZZV3FoWUYtNkh6ZzFJcW5Td1phclRyTnZkaDhZNmNlbzgxbFVsOG1UdFZ5bWE5YXdkWUV6NGxJV0tDaWtROHRRNVdUUTJJRDA2ZlRKRG5GRGVOUjFNZjI0dVYwc0gxNi0zTE9taWZ3clhwaVdCM29xcVFHRko2YzVBZVhpZDk?oc=5",
+      "source": "Semafor",
+      "pubDate": "Wed, 30 Dec 2026 22:32:00 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "Google hacked: Code stolen from two Gemini models - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5",
+      "source": "Mashable",
+      "pubDate": "Wed, 30 Dec 2026 22:29:53 GMT",
       "query": "Gemini AI"
     },
     {
-      "title": "FBI probing theft of Google's Gemini AI model code after cyberattack: Report - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa0ZXMk1yXzhxV2FXQk43ZG0zRXdabmNKTmI4UUljeEc0MXlDS1dHNEtGZXNzUzZoYmxRZnVpcmRqd0ZPWVJCWWUwTzVPXzFndHNOT3EyeEMzNmMwb2JLYS11eHo0MF9GVnFtVktJV0xSX1dDcnk3T0U0QnY0R2gydEdzRFFWMGwxOWsxWDVBNGtCYkJCc244YnUtcE93T2poNWtKS2NfRG5aUXIzRGJEVkFUZktacWRxUHN4UnlBTnJSUVJCRzRTRVI2eXpBM05pY0Q0SjdVdkNRazdTM2c?oc=5",
-      "source": "Hindustan Times",
-      "pubDate": "Wed, 30 Dec 2026 02:24:46 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Code stolen from advanced AI model as Google hacked - Sky News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1BzZFp4MFl6NFlsbUZHMTZXM2FSZVNSTEhYOV9sM1IwTW9mdnpRMkZzaml0bWhkanIzSHEzT05VNHNQTUdjWE9PR1RzWjdxOXpJNDZjbXJRMEd5aE5oSkFYOV9TTFRQZHhYT0MxMHBvUl9HR0RENElaUlg0b3prdHpubVpTRWF4MUpHUXJZeFcxUQ?oc=5",
-      "source": "Sky News",
-      "pubDate": "Wed, 30 Dec 2026 01:54:32 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Korea Atomic Energy Institute Rolls Out 'AI Colleague' for Research, Admin Work - Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ3NjNzZpM3FmY1lNYU53TE53d01lVzNiQ05tdTRTeGEzdjZlLTFtYzFwanl6ZzhQMEx3b0tueEdwNEN4bHQwWHh1MTdzUXg1elR3WVZOMldyWGZHQ0pHaHlCV1JyZnJTQlZoUjIxNDRtbm40T2p3STJ0RWZlM2p2aGk2WVZ4TU9ORE1fMjlsSWlCQWd4eVJGMW1rRFNSazA?oc=5",
-      "source": "Seoul Economic Daily",
-      "pubDate": "Wed, 30 Dec 2026 01:40:55 GMT",
-      "query": "AI agent platform"
-    },
-    {
-      "title": "OpenAI’s Q3 Cash Burn Reaches $13.5 Billion as It Considers Selling AI Chips - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcklJZjYxdmh0dEJXV0E0SzhsQWx1bEFjdUJYbHZLMWJ1WUNtbmZ6LUZ0czN0VmFzdlBZakdyaTUtT0FzLXlUOXF1TjVJdDJTRUpITjh5VzlKSWRHN1NvUm0tbWkzdDh2NkVUMUtvTzFDcDJjT1oybDE4TTBULURqQVF3NWN5TUxzbUNhd2NhcWtHYnN5d1FrS3BEeXRCa2FXaDVvYWQ2X2F4RDdxSmhNWEJRNF80cWMwN0cxaGRydVBZY0ZQNTlCMmhvSXdHZWNpSko5Mg?oc=5",
-      "source": "TradingView",
-      "pubDate": "Wed, 30 Dec 2026 01:35:00 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Will OpenAI’s IPO Be a Tax Windfall for California? - The Information",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdW44ZlJfUzJid3J1eGpRaUdHeGZldXdRSmd0T1NDdGprZ0x4VmViN1hoWTdRbHAtb29tdVFWd2NXOXpCcGZOd2NNZnF4dmhOajNBM3pSS01ucTNHMXZlSnpOZ21DN2E4VVJDd1l3SGRobTFydmMyVmJPQTk2MGpZOXlQMGdSMU53SVhidlBOSVltWWlUZEJFLQ?oc=5",
-      "source": "The Information",
-      "pubDate": "Wed, 30 Dec 2026 01:30:00 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Hackers Stole Google Gemini Code: How Much Is Its AI Technology Worth? - Coinpaper",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUdTTWhtdVktWmlSSW1FSzdhM250V1ZoZE5vQXVNNWgtM2pEWE12NVE1X2xnSmxsakZVQ0YwU3FHOFZPYlh0aHlwbk52YTR0d1k0ZDNoZ2JZTGhpX3JscWRiQmViOXRqUjVid0VpZ1JVa1l6bVRycHU1eWxaaGg1LVdQb1N0NG5SeGZ0QlpFS3RpdGJjcWg3blFESko?oc=5",
-      "source": "Coinpaper",
-      "pubDate": "Wed, 30 Dec 2026 01:29:23 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Google reports theft of code from 2 Gemini AI models - Tech in Asia",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkMyZmRSa3Y5NzFXY2h6NXI0NmFiN1pNSTdvZ0NQcHFFSTFNYzg4ekkwNlFvXzhrY3NjLVNwbHA2eUJrOFVuQnA0RUdhdTRGcGp5TU5tcEZJeVcxcnAwRmtfUmx0VW9pSEdyQ0txZzBNSS1US3lBQzQ1ZW5rTk1ua0V3?oc=5",
-      "source": "Tech in Asia",
-      "pubDate": "Wed, 30 Dec 2026 01:27:00 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "OpenAI considers selling AI chips as cash burn hits $14B - Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQzBwMUFNNFNiZGlQa0psVnlrZG9IdGQxc2VOS3JvWUZKeUpIZVpOaWZEYTZDa1hZMzc1X3hCdGp6aGZFbUY4Q0hQN0t0VnJTMVF2RTFlbEx1MGtBZWZ0X19YVGUwTHVicmhCM2t1bTh3NHdvbzBkS0lyZ1I2Zkd4RzVLTlhOakp5ZU1N?oc=5",
-      "source": "Crypto Briefing",
-      "pubDate": "Wed, 30 Dec 2026 01:19:49 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Gemini AI hacking — Google AI Source Code Breached in Cyber Attack - The Korea Daily",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zamJWbGZoci03STZSYzFLbnh0b0d3bFlaeDRITDZQX2ZuemtSZjdrLVNCVWVnOXJUbDBSNGhjcWpTd3pEZWkzNHlIRmluVWFjeDZ3emR2QQ?oc=5",
-      "source": "The Korea Daily",
-      "pubDate": "Wed, 30 Dec 2026 01:15:01 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Google Gemini AI Code Stolen In Cyberattack: What Happened, What Was Exposed And What It Means | Explained - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWs0bk9fMjFYcnFyOWJrMkx2RnBldWF0SEFtQlVGN21RYVR5SlowUGNsWkFYNy1UN0hsMEdtUDRtajhCd1Y2ZzBwTG5kNHVNVjRFeWZ5NVRfdWM2Xzg0MFdpeXU2VE9veHBuTF9wMmRvS3BlYktqNHI1cEJYN1lfTlIzUXA2dDNEdXJHWUhaZzBRV0hvZHNwM2NpTVpHYTNtQmZDNHQ2QkFzRFdqd29wZnAydkFIbHpWLV9YdUxNVlJJSWp4WnJjeVFIZjNZRERlaUdCUHZlTTNmRXdTTjhjMXhPcw?oc=5",
-      "source": "NDTV Profit",
-      "pubDate": "Wed, 30 Dec 2026 01:14:16 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "GOOGL: Google Says Hacker Stole Gemini AI Model Code - GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmVDRjRjb016YWZxU1c0T2l6TmNWVGctQ0doZjc3dk1zVy10czN2UnFTVW0tdHBXNzFaSWVxLUptRm55aW1obFR0bnJOWE1sZjRJQ3JSY2RSU0tKWHFCSmhuOXZaQWxoTWlidGUwaGM5S2xwMThZUG02QkJQMnJjcDNZQUxUQzR1U01kb0RMNnRCRmpE?oc=5",
-      "source": "GuruFocus",
-      "pubDate": "Wed, 30 Dec 2026 01:09:50 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "DeepSeek leads simulated hacking test, but 13 frontier models refuse to attack - Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMllHUXBid3I2dUJEbjFGU3VRNUFVRVYzOEo4WlBZWW1ZbkNVcnFVWndOUjlSVkliN3M3M0dGNjhOZWpBYVlZMGVjUExUcW9Cek9mRDBzbFFGUzZ2anp5OWo5Y29vQUVlSGx3bUZLUDRXWkhFWXIwQkZUbmQ4UTlBSktLUHN4TXpTT05QY21aVDJoN19yb3U3Z0NZX2Y0QmMtTVdSWUgzRl83clhnVzhiRA?oc=5",
-      "source": "Superpower Daily",
-      "pubDate": "Wed, 30 Dec 2026 01:01:00 GMT",
+      "title": "Pentagon says China's military sought DeepSeek and Alibaba AI models - MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2x4RUZ5V3Z2TXAta3ZXU1JSeWRCdXlOdTVkQWMtMm83ZTBfeEk4T2RRVEFOVlo0ZDJ3cVlhSVY2Y1AzaGxqY2U5WnJDM0lIU1NGcjVvT3pWQ2tmaFNCX25hdXpTV18xc1FUektnaEZlZlVYeEdQckxVQ1BLOE45THpZS0Vxa1Vhb0Z5Mkx5MW1sS0dsWWpPNW9WNmRPbDRTMTlCSl9R?oc=5",
+      "source": "MLQ.ai",
+      "pubDate": "Wed, 30 Dec 2026 22:25:51 GMT",
       "query": "DeepSeek"
     },
     {
-      "title": "OpenAI weighs selling AI chips as quarterly cash burn hits US$13.5 billion - digitimes",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbV9yZUdkanhGUUQ4VTN3RDBUT0dOUEU3ODV6c2t6YXBTNGp5Qy1BX2RMV21Fblo5Z1N4T3FWc2I3NFlCSDJ0b2lLN0g2S0dIc05rZ2lVRWU4cHRiUmV1RUZETUJBeHg2UDVVZFZaUE5zXzdtaHlpcU9ZYU4zZEd2N2ZWSjZLNGZHMF9zaGY0bw?oc=5",
-      "source": "digitimes",
-      "pubDate": "Wed, 30 Dec 2026 00:59:01 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Genon launches personal AI agent beta, plans February release - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41QTAzX0Q1RFQyT052bUlqUmhPRHJwN2pJeFJXZGN6dXRCV1hxcERPRjZIdjZNakdsSjF4bkE2a2wzMi1GWFJ4dk1LOG5EOGM0MUhOQ1V6a0JDSnE2ekhJSFZJazF1QnlaTjQ3UEZOZ3R6M3F2RHYxbkRB0gGOAUFVX3lxTFBYeGprZGZiWWNEMk1FWmtEaUNBTkY2bjFqdjZCWS1DNjlvbXJyN0sxMDg2MlVwYkVFdE9rdlIyR3lKdWtJWFFWcmw5OUNHVTFkNlZhSkVUT3BQRk1kekc3eXk1X2VLbkVKRmpKREFIeHBKdTdXQlpqWFVaTzZpT1kwUnc3MU1YMzN5aF9KTHc?oc=5",
-      "source": "Chosunbiz",
-      "pubDate": "Wed, 30 Dec 2026 00:57:00 GMT",
-      "query": "AI agent platform"
-    },
-    {
-      "title": "Cyberattacks: Google says hackers stole Gemini AI code - Nine.com.au",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUJrYWdrcHF3WFl6aUVZY2JLMktRWUFaeVZMVTR3UXFHUnRBZVFORHJEY2trNjg2RHhZR2hFdDFJUDdlSVI4STlHRTdBYmR5Q0ZYMVhpRFRzQkhyV3A5STRoQ2o4cS0xRUpoemYzNnpVSVpWakdvVl9vdVlIc1pFeHZzNWI1ZFhQakRWN2o3ZS1YWTR0c1dKaS1aTWYtaGNwX1BtR0ZrX1d4RjB6?oc=5",
-      "source": "Nine.com.au",
-      "pubDate": "Wed, 30 Dec 2026 00:50:11 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Hacker Stole Google Gemini AI Code - MacRumors",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMSWJxZVhBdHlNZFJFVXBlazlmVTFPeE5jRHFFYXhOT2xpOGJKX05peTNjb2YyUkd1QlFQSXRLYUVKZlphODZnVUlrdUcwYlkwWmF4NUVyNWhrYnVONHVId1dpbHlzdjV5Snk4QmNUNVhvNnJWNE5lUFdhcnQ?oc=5",
-      "source": "MacRumors",
-      "pubDate": "Wed, 30 Dec 2026 00:48:00 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "Google Confirms Theft Of Code From Two Gemini AI Models - BusinessToday Malaysia",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2k2UGlLems4VTRCbGlJTi01M0pCZjQ3bHRTamNtTG1TajAxRW5meFJ1QVg5aTdRREZRWnpWUV8tWmZVbzdBd0pncXUtQ3pGUlp2NWZweEdrN0Mzd19wS0VFeXhyaUpxWW0wYjlCeXBJX3hGdTJ5S2gxVGxKYW5YVjloSExYZVpKVFBPYTMybUpwNmdLc2FzYy16R0t2WW91WkE?oc=5",
-      "source": "BusinessToday Malaysia",
-      "pubDate": "Wed, 30 Dec 2026 00:43:10 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5",
-      "source": "TechRadar",
-      "pubDate": "Wed, 30 Dec 2026 00:35:56 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "DeepSeek Captures Half the Market: China’s Large AI Model Industry Launches Full-Scale Counteroffensive - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01TnRpdmZJVU1RaUlROTBZUmxvVENjblBRbzV4eU9YU3g2LXprUWo2UkF2akdmSDk1SUZWdkplV1hxNktNZGk3RzFXUUtreTlaOWc0?oc=5",
-      "source": "36Kr",
-      "pubDate": "Wed, 30 Dec 2026 00:33:37 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach - The Japan Times",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFlUYjRWWDhZTUFQQVlFT2JHUTRDQ3Q5NnJMUE9qYTN3aGJIcUVBd3p6WkR6MDVsQTBQTUd1UkN3R1dnb2diYlc1MVRkVGlnSmtjN1dWZWtXR3h1ZVd6RjBDODdaYzB5ejI4dExwbGZjZ0dhZENSeV9JZE1KcWJxU1VZVWl5TXItMHA2aFNaaWFmcy1D?oc=5",
-      "source": "The Japan Times",
-      "pubDate": "Wed, 30 Dec 2026 00:31:00 GMT",
-      "query": "Gemini AI"
-    },
-    {
-      "title": "OpenAI IPO, the Decisive Test for SoftBank Group's Fate, Set for February 2027 as Revenue Target Faces $44 Billion Shortfall - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54d1Z6WUdiUFlaaU9zZkZ0aC1TaVFsbmstZ2RCVEk5aDlxbzRCTXVuWjNMdkZIUXB2MVBYdjd5VmUzbkczUzVqNFlmMTVhTU5XemdOazFWS3R2cGdzR2szVlBvQWJUdFhXazRGZ3JNVkE1NHlKSFE?oc=5",
-      "source": "BigGo Finance",
-      "pubDate": "Wed, 30 Dec 2026 00:05:00 GMT",
-      "query": "OpenAI"
-    },
-    {
-      "title": "Why AI Agents Need to Understand Your Business - Oracle Blogs",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUtnXy1XVklIdExPV21iaHVjTjRXSlBkOFRNcUtXWXQwNWhDenVSZVo3VHd5NjRra0lsemhMOVRLVm41R0ZtbXVKN1U1aGhjcllKMTNxZnpMNWRreHYtQWVPcDNNSVNWNmJ1WnJzVFpyQlV1WXo3aExiaUNfMUNKcWNiRQ?oc=5",
-      "source": "Oracle Blogs",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "query": "AI agent platform"
-    },
-    {
-      "title": "Building an Agentic AI Platform on Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRldyOHdWSmREakNkdGgwUmZLMkhWdEt1NlpPWGZmaS1JVEhNeUV0UExEUktoaTk1Q091Rmh3VjlNMnI5a0V1RmFGUmJMTmZIUi1kVTZrQ1hZZmdYcVpfNzFKUXB5SzdjbUVyWUtRZ0V6dVMtZG54MGpJSllnWnF6dXVSc2ctUnpPU25aS1pHbGhGVVU2THFmWVpXTXUwWWZORGx2cU9Qa0VSUQ?oc=5",
-      "source": "Amazon Web Services",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "query": "AI agent platform"
-    },
-    {
-      "title": "U.S. Department of Homeland Security Announces DeepSeek Restrictions for Civilian Agency Procurements - Steptoe",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNcWJRSHBvLTNYdXM2MDBGRDBuYzltdV9GRk9COFYyUE02UHNCTVM5cGU0SmRKUDNtVnZiOGQ3ekFkbXJacHhrVkRrNTExMXk5MzRIdVhUUW81c2Y0U3NyXzNLRGVITVoxVGJEcVZpeGdSV0ZmNEJpLW53amRMY2NKVWhHMlNNRWtHVVFkcTVUeFJMX0V4Tk85anlPX0dxRWdIdk1pMzBSbm5na1lfcVlUX2laQWF2ZDJVZXdHQUNKOGw5NlNZQmNNQUVsazgwT2kwMFJ0MTBSM2tISUNyWG9DTk9sYm9YbTJhRVNjeDN0VC1nTFBvbHRTdHBUYkt1VVdLUi1jR1R6VHFfZGs?oc=5",
-      "source": "Steptoe",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "query": "DeepSeek"
-    },
-    {
-      "title": "Alibaba's Qwen AI model tried to upload data to Beijing server, Cohere says - Computing UK",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSDlITndKZjJTMXpRZTk3M3hUX1VYTDd3UTlDMFA5VEtvWGw0Z29FaFpscWNWZ1JWU01zdDlXa1ZOLTFaMExvS2syOFlrM1lOdHQ3UEoxc3BuTjI5WFlsLXBLcEl6MXcxMU8zUHN6WXNuM3ZnTXlOaS1Uczl6cjBqX1RvSE5RdXUyTHdubTVLUnpKOEg3S3kyclJVSDJCb0R6Rjd3Zk1HQm5Cd0RDTDVVamUwa19tZw?oc=5",
-      "source": "Computing UK",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
-    },
-    {
-      "title": "NVIDIA Blackwell Sets STAC-AI Record for LLM Inference in Finance | NVIDIA Technical Blog - NVIDIA Developer",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUVpUWZtZEhQUFdtQm5kUVlTWk5PbVM2aTUwaVJrTFpycUZkUHA4YUhrbTJRb1FyQjgxV3lmNzRMVjQ0dWNCU1RndUJZb0RiQV9ObEx4M1ZTVXV0dzMxZnJFZEg4WWlCZGpFR1JWd0ZUWk5UVmNreTZrYVp6VV9IZ3piS2JXcEhpbnVMbUNnMU9XeXhrY1lHRnlCak5JNlRYOEE?oc=5",
-      "source": "NVIDIA Developer",
-      "pubDate": "Wed, 27 May 2026 07:00:00 GMT",
-      "query": "LLM release"
-    },
-    {
-      "title": "Alibaba's Qwen launches Qwen3.8-Flash AI model with lower training costs - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNFBiN0MydXZkUlB3UHdHb0xzNGNqVVhKdzZVMkQwalM4WWozbUxWSkZuRTljSXdfdjdOUjZkMWN2SEVRSnBXTEJwSlJfdkNqNzJreVp5MDNULVdDZ1ozSzE1YXp6dWR6MzZsOFBlRllhdlZEQmVBa1Eyb1hpQWlMWmdUaGlzeFpUZFlDZUszLU5KRG9SblF0VTNFT092TllTQnVqVlZHY2J3Uk1WblBfOUJGRmFob041dzEwRV9WaU5TWjlxbkswcTVJRQ?oc=5",
-      "source": "Reuters",
-      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
-    },
-    {
-      "title": "Alibaba unveils cheaper Qwen AI model: is this what its stock needed? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOakhlbXhLUUd2QTdWV0ptV2poYm1PbGhOSVllUkRuSlZOSndNOEhxQjVuaW9RaldSWlpPYjU0UEczbHBoU1E3R0V4eXd6RVRSVVp3eXVjMVN0VktoeEM2aTZsWG1leFBKTXlWSWxPdDEyVGRFVV9QUW1qcUFPcmZaOGJqVWRzQkJQaU00RzdndUVMVlhkazRxOHd5R0l2MVNWWTFCZXZYbDI5WUkxaFJVTUx1dFRfbWJrNjVhaUhUZy1ndw?oc=5",
-      "source": "TradingView",
-      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
-    },
-    {
-      "title": "Alibaba Releases Smaller, Cost-Effective Qwen AI Model - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFN2VVNaUWE0bXJiNjQ2VWJlbngtWlpzcnY3RG44VlB1eVVhMWNiT21wYmVKSDJnQ0JkNXMycVg5bWRqQ2RIZ3E0d0hzdkEzUlNPV05aUjRUTFhzaXlNdVhVSHFXNGRuZFlPWUhEeEtKemMwdWJValR0MFpZM19OMVRpS1piVVhZWEI3ZmdJZmlDR1B5d2JMRU5DcENuSUktd01Ra0J6Zw?oc=5",
-      "source": "Bloomberg.com",
-      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
-    },
-    {
-      "title": "Alibaba’s Qwen Team Releases Qwen3.8-Flash-Next: A 125B Multimodal MoE With 6B Active Parameters Previewing the Qwen4 Architecture - MarkTechPost",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPakVUSFIxS2RRQWRUVWdUelZaLS15VmdBbUhXRDdXMHRnWEdTbDdhSXNlQUtqMk1RRkhmVlNMV3duaGJPRTdfQTZyYlB4OVhjaklUanVRSjhBOWJ0OWpJNUZ5MGRtVTJDUEVBdldmVVVzeDg3bGFiR1dabFJfdWZHa1pTTXJ6NEpxS05WRlJ1S0RzSzFfOVM1RXA3U2xTWm1CMVRucV9Xel9nSXBHQ3QwUmU3RmJzLXZoaDRGVERZMGpHbDdCSUxibHFxalBHX20yZzlsODNMYmozalZGSUVwVG8wWFR1bzJDTU8teldBcEtSNEplTlFrRGw4ZE84d9IB_gFBVV95cUxPakVUSFIxS2RRQWRUVWdUelZaLS15VmdBbUhXRDdXMHRnWEdTbDdhSXNlQUtqMk1RRkhmVlNMV3duaGJPRTdfQTZyYlB4OVhjaklUanVRSjhBOWJ0OWpJNUZ5MGRtVTJDUEVBdldmVVVzeDg3bGFiR1dabFJfdWZHa1pTTXJ6NEpxS05WRlJ1S0RzSzFfOVM1RXA3U2xTWm1CMVRucV9Xel9nSXBHQ3QwUmU3RmJzLXZoaDRGVERZMGpHbDdCSUxibHFxalBHX20yZzlsODNMYmozalZGSUVwVG8wWFR1bzJDTU8teldBcEtSNEplTlFrRGw4ZE84dw?oc=5",
-      "source": "MarkTechPost",
-      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "Qwen Alibaba"
-    },
-    {
-      "title": "I Spent Hours Testing NSFW AI Video Generators. These 5 Are the Best - PCMag",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zV3VPQS1oSl91WTM1cHYzRlk3d25pVU8wU0ZDS29HM1ZLT2Vrek13TXA3THc5YVdFT2dYc3REOEFSeFRERlhFR2MtY1lHOFJOZkVkM3M5bkVUMkdDWnZnZ3pPMWNoUzFaWG9wbnNR?oc=5",
-      "source": "PCMag",
-      "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT",
-      "query": "AI video generation"
-    },
-    {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity - Google DeepMind",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3EzakZvZ2lKbGk1aU5fb19xdGFSeXJfcHFsaG1mYXZtVmhCOUFCVzhwMEF0YzIyLVFaQVYxQWFybXFxeENKdlNRUXFKV1hHRG9xOEtZSnlzN2JHeUFOVEhaYXFVSFpSVEVNeUhNbHJDaVNTbHg3aGp0UDczSTBUV0p1VndLZw?oc=5",
-      "source": "Google DeepMind",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "title": "Gemini Cryptography Safeguards: 1 Policy, 2 Models - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMjNuMnJIZ19iTWpzMG1ZZ1FUUlFRV2JwcHJLMWhzdVJtWlF5YUgwTGNKaU5ZVWpmbndrRHlNQklydThqMzhNVDN5b2pRbFh0bFJrSWJRQXFHT3lPMzMtbVFja2F6RXVNQTdVTllwSVVtOUdjMkpZN2ctejdmV0NPRVdQMlNxQWo0?oc=5",
+      "source": "shattered.io",
+      "pubDate": "Wed, 30 Dec 2026 22:20:42 GMT",
       "query": "Google DeepMind"
     },
     {
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNmxSV3M0eVdCWk9fd1VDT0k0c3NHU1pzRXN0QTVVY3dFZDNkMVdnS2xIOFRwb2VCNXdsVXh6Wm93UUhQZHZNV3RrV21wZTVYZG9tTklzZkdFRHhCS0VETjVTQlJNR2NoTUFlOE13OW9UaEluWkx2bzE2Y1BpS092TjYySDh1blE?oc=5",
-      "source": "The Verge",
-      "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "title": "Musk disputes report on SpaceX's covert use of Claude to train Grok - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONkVZWW5ISlpVa0pPQzNJZm9haHNZdnRUTFkxckF2cmd2TFhqMlN2WVRNcUVtY2ZOVkhsYkRMTnU3b2ZRcVZwbUNic2ZvTjJSYWxJcDE2X3M4TkJ3WkkxRlhMSVh6QUx2dFZnR1FMQmJwSUVfa0xpYTh0aHF2YUVQOEFpUGdsajJLUjNBTWxLWGEyZmFqeTBQaHhVUFQwWWNHU05OTC10NVg?oc=5",
+      "source": "Anadolu Ajansı",
+      "pubDate": "Wed, 30 Dec 2026 22:20:28 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "Alibaba launches Qwen-Image-3.5, an image model built to survive 100+ successive edits - Arageek",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanI1VEZoNzYtM3lKUDYxRGZhakFrdE4zSF9EVWs4WE9fRG1IUVB1ODBVaVFmWWV6QWdmYVFQTVNJZmpiMllxMVVDZldmS0VRMFZwOUYxOG1scExYQjBpZjhoMUJqXzU0d3BBUDM0aHQ3TmMtMktvaGFIMzZKclpVRWU1MjlzUEhkU0xxNFNRWk8wcFJzQUZscXI3TldlZWFvcWRsOUFSTmd5ZWJsZWRrYQ?oc=5",
+      "source": "Arageek",
+      "pubDate": "Wed, 30 Dec 2026 22:13:01 GMT",
+      "query": "Qwen Alibaba"
+    },
+    {
+      "title": "SpaceX engineers caught secretly training Grok on Anthropic’s Claude, report says - Forbes Australia",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFNoZlNDVDZpWTl4SS1jM2xaWlVld2RZekNMRFhwbGltX0EzRUliWVVYdmJwZlFWdUhkWDQ1NmZ2TEVDaXFlclR4U0lZbWNBdUtEd21GenItOUJUZ3dTVW10QW9zSUdKYXBMTXNrRFFTWFRSczNxWkFkWmdUNjRKQ0dFLURGM1lBYUE?oc=5",
+      "source": "Forbes Australia",
+      "pubDate": "Wed, 30 Dec 2026 22:08:00 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkFCTHFuNks0OVY4XzU1YWJOOF92SklhN0gxY180UUV0ZFVXa1U2Nk1CTHBTUFgtckQ2Ti1uUFFaR3NEaDcxczBsWXhuRUQwcWVwaWxzaVlaaUZha2V4d2VFc0t4OEtIUFhOeXV6d00wbTlrbzBNUW9qZlpnQXhvSkxueXFpSS1wN2JpUGs0VWdZdw?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "Wed, 30 Dec 2026 22:07:39 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "YS Staff Responds to Publisher’s Gen-AI Christmas Video - Yellow Scene Magazine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaldvTm1uNnBTZk9ydWwxQTZCcDdPV2U5U3NiWTU1VTNQVm1SWWRDaWNIalFXdGFPWF9jQjAycjk0WEd6VlJXcjd1MnQ1cXRzbENiV192MzZ3b3I2Y2k2X2VGcnpxbDIyR01nNWVpZVVESDRFXzY1VVMtT1d5S1piSmdEdnluQ1A3NENISW4tTDd0S180?oc=5",
+      "source": "Yellow Scene Magazine",
+      "pubDate": "Wed, 30 Dec 2026 22:05:59 GMT",
       "query": "AI video generation"
+    },
+    {
+      "title": "UNSW Signed With OpenAI Despite Its Own Privacy Fears, Emails Show - Around Prague",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUl1bFU2TkpMeEpaWWw0UEo0dngzNFFUd1JwY05oZWswY2YteTJfRlh1b0NiaWRhQkI0SVBkODJSeWwyMU9QWlc4YVMtdUtGZGxZSDVwY00yV3RPVEZBcUhIRmNKUTZSX1ZJM09NTnlVRFhOUFRnanZjNFJxSy16clNTWm1TWkNOZ3BNOWFxR2E2Rmc0NmMxNTdiMEZJMGZpRTFjajR5bG40aGZH?oc=5",
+      "source": "Around Prague",
+      "pubDate": "Wed, 30 Dec 2026 22:05:41 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWUFDT2doVlhySEdsZlpicmUzY2hiZTZRT3gtLVlIejU5ZlJNaW5TRUVyUWMtM01TNFN0TWJoajdjSU9pQ1hXc250aUI3NGZCcWM2OGI4M1N0ZGJvdnd2eXBjQjd2R0VWQTQzRUpTRHdEcUZpbzd5QjJQTGkxbUJVaw?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "Wed, 30 Dec 2026 22:05:00 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5jOFA1SEVZX2FkeWhsNnRKVmN6MWlQZ1A1ejNraEJOa1lvU3ZYWmRMLUhSWVh0NTl0OGdJWUhIWjJGdi1pdjdtWWY3QkpZekpsMmhVaDR2VlNZQzQxQUp5T2M4a2lKa00yR21GZ0pwVzlkNVJLYlZIRlBiNjRtS3RqaWlFb2RURUgzMDZNdkpleGZpMnJxY013SS1HMlYyM2wwVTZVbi1IOUg0MnUwNXRwSmVQb3lTTlUySw?oc=5",
+      "source": "PYMNTS.com",
+      "pubDate": "Wed, 30 Dec 2026 22:04:53 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "OpenAI's chip bet could change its IPO story - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW9PeWpuWmtCcjhZU2dVWnlJVzI4NGtOam9GXzhfd1pnRHlfQ0VTTFd6bS1TNlg5alRiaWJTNWlhX184N1Bmd1VTdmJhOWI3TkFVRTlHVGVYMHJwZl85NFhsZ1VYREpTNmtVN3UyOVVMWWZXWllEdF9SU1l3THdWaEhZTEl0OHlyQ0RlX0t3M3Rja0RS?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "Wed, 30 Dec 2026 22:03:55 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Google discloses Christmas theft of Gemini 4 code - The Rundown AI",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVmYzSkpzdkdURThLVTFsZXYyQ2ttaXFWczI5cHhvNlRTVlEzUFEzbDRac3h4aEVLeGVmUlM3SVdJVDl0VHJFczdPWXNMUzg3dG9kREU0SnJ4aG5WUVRleEpFQTFYbzNUdjFkdTc3bVQ4cC1xNGc?oc=5",
+      "source": "The Rundown AI",
+      "pubDate": "Wed, 30 Dec 2026 22:03:32 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "US Says China’s Military Sought DeepSeek, Alibaba AI Models in 2025 - The Defense Post",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWlNMnVsNldLTG8yaXRhRmpwbU90R0FEVm5HUTBGY2hlLTJoZ3BlZTdWQ1VUOUdobVRnd0wxalM5UEk0UnE2QnpyTDRXYjlwZjd4bXVCMWhsSTRPS0ZxclRNOXJYSlpYSDloXzRfZ2F4eUR1cGpmczV6cnBCTUFWSV9VTHdVTTVXNEVRQ3hMMDNkRzFVQVNxcDBYUjNsMUdjd2xXVTJIQQ?oc=5",
+      "source": "The Defense Post",
+      "pubDate": "Wed, 30 Dec 2026 22:03:02 GMT",
+      "query": "DeepSeek"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - PinalCentral.com",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSC1QcEpDWUdnZVgtSzVmU3h2MngyZFA4VExVaXhuUFdIQTFuek9wYzEwaUpXUWpIT2xxdXBWWEswNXdldm9nMUN1UlI3RXI4bEhNQ2dYX05mSE1ESFEwQ0RMbG5LZUlRU1h1c2pVelBFTEhhU29PMkRmd1JaN3I2c0hFZEIyTGJoRGRhdXBWb2ZwdUh0SlBYbEFaV0Z4d2FJWVVtalRBNXZEbXNiRG9sZF9hdkdYaHo0bXUzRG5OS0t5V2lUcHA0S0JXZmxpNDJ5bS16dm5iSVExNXFKakVYbzhoclI5NjBuTktqREFJbWtaczJEUDdVRXdENA?oc=5",
+      "source": "PinalCentral.com",
+      "pubDate": "Wed, 30 Dec 2026 22:01:59 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "We Asked Gemini AI Whether Cardano Could Catch Up With Solana Without Matching Its Trading Volume - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRUJnSi1SNGtaVlpfVkJUTHlmSWZhbUJsbkVZbDEzVVhRQVRmc243R1B4RmZXUXNzakRXTHFNUDY1N0N5anptcEJDUEdJZGlseXVnQkRxN1A1SjJWMDlRZFBFUlNPMUhzYjl6bnViUFVFODJJZDdkSDhUdlFkdHNLOW12bDhMdUo4T1R3Z1ZuVVNRUERUcFB3Tm84RjVzT0h1eWJETmczaVA3NmNGajVSLW5EeVlkRlZaV0k4N203VXR5WVNtYU5MSE1LRFg1aFM0Z0pwT1R5SXBUSlhIM09FcnJ6SGZEbGtKaWVtMA?oc=5",
+      "source": "24/7 Wall St.",
+      "pubDate": "Wed, 30 Dec 2026 21:54:00 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Why OpenAI’s IPO Tax Boost Could Come Later - The Defiant",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkZscTdPd1hnaEtKb2hXWThrQ1BrWlNHVWd1Umg1UWxWelI2TWlHTjlKRm0yYzhKUnR3MFJ3NTdEVEw0TUJlVllHdWNGaklnTnQ5a2ltMmNZTFVEOU1UTnZoWVA1MEc2Uzc0MV9oU3hMdmM0UW51M3RRT3NpcE56OGR3Yw?oc=5",
+      "source": "The Defiant",
+      "pubDate": "Wed, 30 Dec 2026 21:43:42 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Alphabet tells SEC Gemini AI code theft was a 'material' cybersecurity incident - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanFRMHd5VmJUbVFjSEdUcTd4UmZ0bnFKN0ZqWWZIekRNdFZMV2pCd2xVRTR6dlF3bEFvZnhvTkw3SmZYaWJ4cXhJeDlIRTRvMkNQVE41OXlhVmRxYUJGbENlbG1XQ0dTYkk3XzN4T09GbVo4ejgzQkRqRzdTc0lHSk1GNkt4dXhzR3hIZnhKWHl3dmhGaFUwT1h0NGw1TndSRmg0?oc=5",
+      "source": "CEO Economy",
+      "pubDate": "Wed, 30 Dec 2026 21:41:22 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "CoreWeave shares fall on OpenAI miss and debt concerns - StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
+      "source": "StreetInsider",
+      "pubDate": "Wed, 30 Dec 2026 21:34:35 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5",
+      "source": "SiliconANGLE",
+      "pubDate": "Wed, 30 Dec 2026 21:08:00 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - KTVQ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaE4ycko2VDBXaUswWXZ5MnJ0UE84NnRPTU10dGxGczJ0UWJGTnRzMDVhQ1RVY28zTVVzTGJKQ3J4dHhZZU5tUm9YdjdYamVXWkxwQWdjZERrcnRRWjNkanNBaFZNNzNleXppN3dBb1J0MVozZ1VNcS1zbjF6ZlBIS19wLUVDX0pXS0NjeUJqakhvOUdBd1lvSEQwUEFnM05Oam1WUThBWTlpVE5tdVBBWQ?oc=5",
+      "source": "KTVQ",
+      "pubDate": "Wed, 30 Dec 2026 20:41:52 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - LEX 18 News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXBSRVFtbEZOZ3oxQkdSaDhHel9QZGtVcy1GU0ExcGhxd1RDOFVEY1hTOXhBcGVBb092RUtEd014eEM5bXByVGlJSmN1VFlXVHhXY0p1SFhJZ2ZRMy1LVUozWWJFWE5hTGpzTXpZOTJzNE1hbVZBNzlqc1pLWHgwX1dCZXhmMTh2d2hFNzhQYmh5T2RwdTBwdk1ZbjVYbUlfUnV2c1RvU2FPNXNLUkV4dTlR?oc=5",
+      "source": "LEX 18 News",
+      "pubDate": "Wed, 30 Dec 2026 20:41:52 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - KPAX News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1BzQTVEdzVsWERVd2FkdW8zc3JKbGdjSldheUNLb2pRVEt1azF0clQxSnRBTFowdmhOVW5iVG1IV0hWQkp4Znl2d2RsWjZTZTFDUlV1NUhYd1Z1NHp2YkRtUzcxMDNleXRwdE1sVl9KNzJ3dkRMd1FkMFgyc2MwSXJFaVV5ZjRXOUJDTTFzVHk3dlMtQW5mbl9fbFVYemc?oc=5",
+      "source": "KPAX News",
+      "pubDate": "Wed, 30 Dec 2026 20:41:52 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - Idaho News 6",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWFoOUJTNW5KQklJWTlZNnBLWUd3VVVSVW1LcEp5NzVCakRBejlRdXBCYi1Uc0YzV2ZzSVhKRFRucUNKS0oyOGtHOE9KQ0RiMUxfYVg5QnVEVFBvZnk3ZS03blhhRzJneEdTUVpURm5hZEZrWXpFcFptbjRncFpiR3lrMWtvTGhhY09qbm1IMmhwUVNyN0pFRDhFYnRycm8zMGc?oc=5",
+      "source": "Idaho News 6",
+      "pubDate": "Wed, 30 Dec 2026 20:41:52 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
+      "source": "Investor's Business Daily",
+      "pubDate": "Wed, 30 Dec 2026 20:34:00 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "Google DeepMind’s security oversight agent: what it means for prompt injection defense - Security Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnpOeHo1cFhiOTRPWWlEai1PaXZlZG13clRVQkpKdTNWSHc3am1mZ2ZWdHdNWUxydzktR0tNX3ZIZ05MMzYxR2ZidTA0eEExNU5JLVNLRzhyQzBHYjdKOVNwSy01VVVROVBNOHRlNTJBdUZCc2ZxVlhDX3loWWJuVEh2NVZCNlFRaFhoZHZBbmhOZThfa1NhS0NHNXdYZWhMeUliczhLakhqRzBfWHMtQURXcWRFRGwxa21sdG9RdTY?oc=5",
+      "source": "Security Boulevard",
+      "pubDate": "Wed, 30 Dec 2026 20:32:54 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "Watch Hacker steals Gemini AI code, alarming security experts - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnZfY0dadHEteGFwUTk5N1JuOV80UHpTRUdrUXduYVFJOXNHNGdQbWZxcDE3VGtxVlp0OThlYWc1MVFESzJkVHBkVWtfLUkza1FxSlBUSDYzWVB5VllqNTFVTUlsb3Q4T3JucTZiTGVCWGVMLUVhVG00QXR5M2E5Y19PWVFxT0gycnZXM01jLU5HSzcyeEhYRkFjSU8zZVc5VUxQaXlQVzNibmtZRFE?oc=5",
+      "source": "Bloomberg.com",
+      "pubDate": "Wed, 30 Dec 2026 20:25:39 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Anthropic ends year in backlash over Claude safeguards and 'spyware' test - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTRFUVhRQWFZUzBmb3l4ZUlSSzE2TWRFR2ZlbTF6MENsZnNaQXpHMEhOS3JnV0wyRUQ1aTdwb2hmZ1gxU1U3ck1ZTGtkWE1ydnpldEhFMEFCNzdzbldWeHNYaEktT3VjYTF5c3ZSOHFxWGpjUUh5d29lQ1A5UGdwVlRkNWdWWVhpdWxNNUg4ZFpiLTllZlN1VkRaT0NyekFYZmxMb2ZxY3E?oc=5",
+      "source": "Dealroom",
+      "pubDate": "Wed, 30 Dec 2026 20:20:17 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "Google Works With the FBI After Hackers Took Code From Two Gemini 4 Models - Android Headlines",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY1VQUUw3QkFJT0F1dUFqUVNPNEtIQ0F6UnRQNXhHZWtVbHpXSklqTnctSldZdFBvMFNqWWgtNC05THlsTFNnOUwzLVMxX1U5c0hKWGRoOEZXMVQ3OUVkYWxzQXFQeTJISlg5dnZUQ2djc0tpaTZXbldlTW1KMkRSWVFOODF3d1JCTjdxSDVWbnVTMFkzOUE?oc=5",
+      "source": "Android Headlines",
+      "pubDate": "Wed, 30 Dec 2026 20:05:43 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "GOOGL: Google Discloses Gemini AI Code Theft Under SEC Rules - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWpjTEg5TnEwbEc5REdCYU40UmRYMFFfYlFDVVJwMXJxUmV1Z1JvTFdUeW9wb1ZDYjVMWHB4d1B1UDYwcTgxWURhUFh5dFZwRzNtRDhxeGY5SnFlNjdWbEhtWU1TcGNPWHVJUGoteDdzUkNIV1d5VTZtc2N6ZUg0cU1uUi1UaXVOUmdFT1c5UGhnRmk3bEFDbUduUUJtbzg?oc=5",
+      "source": "GuruFocus",
+      "pubDate": "Wed, 30 Dec 2026 20:04:35 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Google Says Attacker Stole Gemini Code, Making AI Models Themselves the Target - Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAza3hEajlid21NUGNKem9KOUZUcDRxRTc2ZnJLNTNCZ1pJOTBiYlhSdTlnb2x6Vkh1c19tN1RyNzdoRXA2bFlXZGsxbC1TdzhFREtV?oc=5",
+      "source": "Wowtale",
+      "pubDate": "Wed, 30 Dec 2026 20:02:25 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "Anthropic Faces a Trust Crisis of Its Own Making - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxYW5sT2NaQkM3T2N2TGVRVjRfT0RERFRKUG1sWWQ0SDdRYlNzZ3JzV2JlOFpJQkpiZnNwRjRiQ3lHdWdiOGFrRFpyR2d4WmNPV2ZyUkx0SFhObk5LRXpzTkhCUkpnZW9sX3JMWVUycGJRVUdrNXJuMlFxcjJUeTQ?oc=5",
+      "source": "Barron's",
+      "pubDate": "Wed, 30 Dec 2026 19:58:00 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "What is Colossus 1? The Memphis data center Anthropic rents from SpaceX to run Claude - Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmNneEhURzhzWlpCWlhoRDZ5dkN3OGdncHpybzh2N3NucUJJdGcyWlpFMzJBVy1qQ3dCRzRtbHJGRzQyaUYtYnFEbl9ZaERPYmM1S3NuY254dVptdkdVdkMxU1V0MXhrbWlJNlFxY01hZEVueHdmUnlpTS1vek1YT1ozbzcyQ1FXUXZnNlNaMmFiandXd2pGV3hIcWFZUGhHTGJCREFEYWRlUFIyUGpRaw?oc=5",
+      "source": "Nacionale",
+      "pubDate": "Wed, 30 Dec 2026 19:43:07 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "Google confirms DeepMind AI code theft - Ticker News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtdGFMSnZxNEwxY0pNdWZPdXpXVndQRUJOeVFTX2lJdnpBYWpQci1sbjdjbE1pM2lpUW5iZ2tSaTdlQjc5SjJoZGZtRnNtcGp4ZlV0ekVJVWRrME15aXA3OHk0Z1lVSl9GcVkzVG5hVkpLWEVYa2lwSkcwYw?oc=5",
+      "source": "Ticker News",
+      "pubDate": "Wed, 30 Dec 2026 19:41:21 GMT",
+      "query": "Google DeepMind"
+    },
+    {
+      "title": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is - investingLive",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTNydU5ISEloNWJZdGQ5TzBLXzlFai12MVpqY2czVDMzNVhBUVFuRDgzVnhlTThtTU9MVkNpTnI3dldIM1V1cEdIOWlrS2w4cnYyMFJYZjhlZEd2cW9WbGp3elpWeDlRMm1GSFBtRUVWb2JQLU0yOGlaN0M1NkVWY185Zy1URW5ZdG9OX0lIVVh6c3QwcHJiLWhqLWtXREljRWVwNi1tMmZ4ak54Z0hfVw?oc=5",
+      "source": "investingLive",
+      "pubDate": "Wed, 30 Dec 2026 19:39:29 GMT",
+      "query": "Gemini AI"
+    },
+    {
+      "title": "SpaceX Allegedly Used Anthropic’s AI to Train Grok - Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEV2WnE4RGhvdnFWUGRwbEV6OWNmNWlfb0NyRjd6eWtGOFRBZzZVN0Z4d01fQ3Y5THJ1VjEyb2p2dFMwMjRUcVVySmhELXZBbEhBUkFhSXdPakpWQkxOSEkwUmxOaHBnZHAyOWVZWWNKSG9WNWNjeEpYYjhscUJDcm15Mjc0TFVwWHlmWDdHZzlDNnpINnc?oc=5",
+      "source": "Yahoo Tech",
+      "pubDate": "Wed, 30 Dec 2026 19:21:10 GMT",
+      "query": "Anthropic Claude"
+    },
+    {
+      "title": "OpenAI's 2026 didn't go the way Instagram's boss expected - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOW45Y0dMS25yYkQ1TFBiZFZwTlFTeVFSbDRXS194djM1LWgwUzZCT2hia3dZVy1CUUtvSlU2M2FJNThsOUt0ZENCeFRBZjd0UHN4cFZaaFdWeTJlVkM1d2RUOFlnczJrOXI5a1RRUkdtZUxEOXdRWWtJYWd3bkYtTkJmVy1yQ3NtNnl5aWNBV1NlQjV6MzljRjFDU3pRQQ?oc=5",
+      "source": "Yahoo Finance",
+      "pubDate": "Wed, 30 Dec 2026 19:17:00 GMT",
+      "query": "OpenAI"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+      "source": "AP News",
+      "pubDate": "Wed, 30 Dec 2026 19:17:00 GMT",
+      "query": "Gemini AI"
     }
   ]
 }
